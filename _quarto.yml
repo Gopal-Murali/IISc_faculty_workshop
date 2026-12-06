@@ -1,0 +1,35 @@
+project:
+  type: website
+
+website:
+  title: "Macroecology Module"
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: schedule.qmd
+        text: Schedule
+      - text: Sessions
+        menu:
+          - href: session1.qmd
+            text: "1. What is macroecology?"
+          - href: session2.qmd
+            text: "2. Macroecological patterns"
+          - href: session3.qmd
+            text: "3. Hands-on"
+          - href: session4.qmd
+            text: "4. Macroevolution & conservation"
+      - href: resources.qmd
+        text: Resources
+  page-footer:
+    left: "CES, IISc · Faculty Training Workshop 2026"
+    right: "Material shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true

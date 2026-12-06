@@ -1,0 +1,30 @@
+/* Banner: light mode */
+.quarto-title-banner {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+    url("images/banner.jpg") !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+.quarto-title-banner .title,
+.quarto-title-banner .subtitle {
+  color: #1f2d3d !important;
+}
+
+/* Banner: dark mode */
+body.quarto-dark .quarto-title-banner {
+  background-image:
+    linear-gradient(rgba(34, 34, 34, 0.7), rgba(34, 34, 34, 0.7)),
+    url("images/banner.jpg") !important;
+}
+
+body.quarto-dark .quarto-title-banner .title,
+body.quarto-dark .quarto-title-banner .subtitle {
+  color: #f0f0f0 !important;
+}
+
+/* Menu bar title spacing */
+.navbar-brand {
+  margin-left: 1rem !important;
+}

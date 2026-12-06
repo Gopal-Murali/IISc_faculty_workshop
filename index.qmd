@@ -1,0 +1,51 @@
+---
+title: "Macroecology, Macroevolution and Conservation"
+subtitle: "Faculty training workshop for modernizing ecology and evolution education"
+title-block-banner: true
+---
+
+Centre for Ecological Sciences (CES), Indian Institute of Science (IISc), Bangalore
+
+-   **Workshop dates:** 7–16 December 2026
+-   **This module:** 16 December 2026
+-   **Instructor:** Gopal Murali, DST-INSPIRE Faculty Fellow, CES, IISc
+-   **Contact:** [gopalmurali\@iisc.ac.in](mailto:gopalmurali@iisc.ac.in){.email} · [goopaalmurali\@gmail.com](mailto:goopaalmurali@gmail.com){.email}
+
+## About this module
+
+Many questions in ecology and evolution only make sense at large scales: why some regions hold more species, why body size varies across continents, and where conservation effort matters most. This module introduces macroecology, macroevolution and their use in conservation, with a focus on how to teach them.
+
+All material on this site is meant for reuse. Adapt the slides, readings and exercises for your own students.
+
+## By the end of the day, you will be able to
+
+-   Explain what macroecology is and how it differs from local-scale ecology
+-   Describe key large-scale patterns, such as body-size distributions and range sizes
+-   Map species traits on a grid and relate them to the environment
+-   Discuss how evolutionary history shapes these patterns
+-   Use large-scale patterns to think about conservation priorities
+
+## Sessions at a glance
+
+| Session           | Topic                                    |
+|-------------------|------------------------------------------|
+| [1](session1.qmd) | What is macroecology?                    |
+| [2](session2.qmd) | Macroecological patterns                 |
+| [3](session3.qmd) | Hands-on: mapping traits and environment |
+| [4](session4.qmd) | Macroevolution and conservation          |
+
+See the [schedule](schedule.qmd) for timings.
+
+## What you need
+
+A laptop with an up-to-date web browser (Chrome or Firefox works best). The exercises run in the browser, so no software installation is needed.
+
+## How to use this site
+
+Each session page has:
+
+-   **Overview:** the core idea in a few sentences
+-   **Slides**
+-   **Teaching kit:** key terms, a worked example and discussion questions
+-   **Readings:** one for students, one for going deeper
+-   **Exercises:** with a simpler offline version for classes without laptops
