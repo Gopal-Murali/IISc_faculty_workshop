@@ -5,7 +5,7 @@ subtitle: "10:00–11:30 · Lecture and discussion"
 
 ## Overview
 
-Ecology has traditionally worked at small scales: a plot, a pond, a population. Macroecology steps back and asks questions about many species across large areas and long time spans. Instead of manipulating systems through experiments, it looks for statistical patterns in large datasets and asks what processes could produce them.
+Ecology has traditionally worked at small scales: a plot, a pond, a population. Macroecology steps back and asks questions about many species across large areas and long time spans. Instead of manipulating systems through experiments, it looks for statistical patterns in large datasets and asks what processes could produce them. The session ends with the paper that named the field, Brown and Maurer (1989).
 
 ::: callout-note
 ## Key idea
@@ -20,7 +20,7 @@ By the end of this session, you will be able to:
 -   Explain what macroecology is and how it differs from classical ecology
 -   Describe the two main views of macroecology
 -   Explain why scale matters, using grain and extent
--   Outline the general approach of a macroecological study
+-   Summarise the main finding of Brown and Maurer (1989) and why it depends on scale
 
 ## Slides
 
@@ -33,7 +33,6 @@ By the end of this session, you will be able to:
 -   **Two views.** Macroecology can be seen as the ecology of large scales, or as the study of emergent patterns that arise from many species combined (McGill 2019).
 -   **Breadth over depth.** Macroecology knows a little about many systems; classical ecology knows a lot about one. Both are needed.
 -   **Why do it?** Some patterns and questions only exist at large scales, and large scales allow more general conclusions.
--   **Pattern is not process.** Finding a pattern is the start; explaining it needs careful tests.
 
 ## Methods in focus: scale
 
@@ -49,24 +48,37 @@ By the end of this session, you will be able to:
 Students often mix up grain and extent. Show the same map at two cell sizes (grain) and then zoomed out to a larger region (extent). A picture makes the difference obvious.
 :::
 
+## The founding example: Brown & Maurer (1989)
+
+Using North American land mammals, Brown and Maurer compared the distribution of body sizes across a whole continent with the distribution in local communities, and related body size to range size and abundance. The shape of the distribution differed between the two scales. They named this large-scale, statistical approach "macroecology".
+
+The paper brings together the ideas from this session: many species, a large extent, compiled data, and a pattern that changes with scale. In Session 2, we use it to walk through the steps of a macroecological study.
+
 ## Discussion (about 25 minutes)
+
+**On macroecology**
 
 1.  Pick a pattern you have noticed locally, for example, that most bird species on your campus are small and only a few are large. Would you expect the same pattern across all of India, or across the whole world? Why or why not?
 2.  McGill describes two views of macroecology. Which one fits the way you would introduce it to students, and why?
 3.  Macroecology knows a little about many systems; classical ecology knows a lot about one. What can each tell us that the other can't?
-4.  What are the risks of drawing conclusions without experiments?
+
+**On Brown & Maurer (1989)**
+
+4.  What could limit how many large-bodied species live in one place?
+5.  How would you show this idea to undergraduates using species from India?
 
 ## Teaching kit
 
 **Key terms**
 
 | Term | Meaning |
-|-----------------------------|-------------------------------------------|
+|----|----|
 | Macroecology | The study of ecological patterns and processes across many species and large spatial or temporal scales |
 | Scale dependence | When a pattern changes with the scale of study |
 | Emergent pattern | A pattern that appears only when many species or individuals are combined |
 | Grain | The size of the unit of observation |
 | Extent | The total area, time span or group covered |
+| Body-size distribution | The number of species in each size class |
 
 **Worked example to use in class**
 
@@ -81,10 +93,11 @@ Print a map of India with a coarse grid and a fine grid. Give groups a short lis
 **Core reading**
 
 -   McGill, B. J. (2019). The what, how and why of doing macroecology. *Global Ecology and Biogeography*, 28, 6–17. [doi:10.1111/geb.12855](https://doi.org/10.1111/geb.12855)
+-   Brown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. *Science*, 243, 1145–1150. [doi:10.1126/science.243.4895.1145](https://doi.org/10.1126/science.243.4895.1145)
 
 **Further reading**
 
--   Lawton, J. H. (1996). Patterns in ecology. *Oikos*, 75, 145–147. <https://doi.org/10.2307/3546237>
+-   Lawton, J. H. (1996). Patterns in ecology. *Oikos*, 75, 145–147. [doi:10.2307/3546237](https://doi.org/10.2307/3546237)
 -   Gaston, K. J., & Blackburn, T. M. (1999). A critique for macroecology. *Oikos*, 84, 353–368. [doi:10.2307/3546417](https://doi.org/10.2307/3546417)
 -   Blackburn, T. M., & Gaston, K. J. (2002). Scale in macroecology. *Global Ecology and Biogeography*, 11, 185–189. [doi:10.1046/j.1466-822X.2002.00290.x](https://doi.org/10.1046/j.1466-822X.2002.00290.x)
 -   Beck, J., et al. (2012). What's on the horizon for macroecology? *Ecography*, 35, 673–683. [doi:10.1111/j.1600-0587.2012.07364.x](https://doi.org/10.1111/j.1600-0587.2012.07364.x)

@@ -19,10 +19,10 @@ All material on this site is meant for reuse. Adapt the slides, readings and exe
 
 ## By the end of the day, you will be able to
 
--   Explain what macroecology is and how it differs from local-scale ecology
--   Describe key large-scale patterns, such as body-size distributions and range sizes
+-   Explain what macroecology is and how it differs from classical ecology
+-   Explain how macroecologists move from patterns to explanations, and the common pitfalls
 -   Map species traits on a grid and relate them to the environment
--   Discuss how evolutionary history shapes these patterns
+-   Discuss how evolutionary history shapes large-scale patterns
 -   Use large-scale patterns to think about conservation priorities
 
 ## Sessions at a glance
@@ -30,11 +30,18 @@ All material on this site is meant for reuse. Adapt the slides, readings and exe
 | Session           | Topic                                    |
 |-------------------|------------------------------------------|
 | [1](session1.qmd) | What is macroecology?                    |
-| [2](session2.qmd) | Macroecological patterns                 |
+| [2](session2.qmd) | From pattern to process                  |
 | [3](session3.qmd) | Hands-on: mapping traits and environment |
 | [4](session4.qmd) | Macroevolution and conservation          |
 
 See the [schedule](schedule.qmd) for timings.
+
+## Before the workshop
+
+Please read these two papers before 16 December:
+
+-   McGill, B. J. (2019). The what, how and why of doing macroecology. *Global Ecology and Biogeography*, 28, 6–17. [doi:10.1111/geb.12855](https://doi.org/10.1111/geb.12855)
+-   Brown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. *Science*, 243, 1145–1150. [doi:10.1126/science.243.4895.1145](https://doi.org/10.1126/science.243.4895.1145)
 
 ## What you need
 
@@ -44,8 +51,11 @@ A laptop with an up-to-date web browser (Chrome or Firefox works best). The exer
 
 Each session page has:
 
--   **Overview:** the core idea in a few sentences
+-   **Overview and learning goals**
 -   **Slides**
--   **Teaching kit:** key terms, a worked example and discussion questions
--   **Readings:** one for students, one for going deeper
--   **Exercises:** with a simpler offline version for classes without laptops
+-   **Key ideas:** the main takeaways in a few lines
+-   **Discussion questions**
+-   **Teaching kit:** key terms, a teaching tip and an offline activity for classes without computers
+-   **Readings:** core reading and further reading
+
+The hands-on session also has exercises that run in your browser.
