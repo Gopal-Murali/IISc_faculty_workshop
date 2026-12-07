@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "Time\nSession\nFormat\n\n\n\n\n10:00–11:30\n1. What is macroecology?\nLecture and discussion\n\n\n11:30–12:00\nTea break\n\n\n\n12:00–13:00\n2. Macroecological patterns\nLecture and discussion\n\n\n13:00–14:00\nLunch\n\n\n\n14:00–16:00\n3. Hands-on\nExercises in the browser\n\n\n16:00–16:30\nHigh tea\n\n\n\n16:30–18:30\n4. Macroevolution and conservation\nLecture, discussion, Q&A, wrap-up"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "",
+    "text": "Centre for Ecological Sciences (CES), Indian Institute of Science (IISc), Bangalore"
+  },
+  {
+    "objectID": "index.html#about-this-module",
+    "href": "index.html#about-this-module",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "About this module",
+    "text": "About this module\nMany questions in ecology and evolution only make sense at large scales: why some regions hold more species, why body size varies across continents, and where conservation effort matters most. This module introduces macroecology, macroevolution and their use in conservation, with a focus on how to teach them.\nAll material on this site is meant for reuse. Adapt the slides, readings and exercises for your own students."
+  },
+  {
+    "objectID": "index.html#by-the-end-of-the-day-you-will-be-able-to",
+    "href": "index.html#by-the-end-of-the-day-you-will-be-able-to",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "By the end of the day, you will be able to",
+    "text": "By the end of the day, you will be able to\n\nExplain what macroecology is and how it differs from local-scale ecology\nDescribe key large-scale patterns, such as body-size distributions and range sizes\nMap species traits on a grid and relate them to the environment\nDiscuss how evolutionary history shapes these patterns\nUse large-scale patterns to think about conservation priorities"
+  },
+  {
+    "objectID": "index.html#sessions-at-a-glance",
+    "href": "index.html#sessions-at-a-glance",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "Sessions at a glance",
+    "text": "Sessions at a glance\n\n\n\nSession\nTopic\n\n\n\n\n1\nWhat is macroecology?\n\n\n2\nMacroecological patterns\n\n\n3\nHands-on: mapping traits and environment\n\n\n4\nMacroevolution and conservation\n\n\n\nSee the schedule for timings."
+  },
+  {
+    "objectID": "index.html#what-you-need",
+    "href": "index.html#what-you-need",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "What you need",
+    "text": "What you need\nA laptop with an up-to-date web browser (Chrome or Firefox works best). The exercises run in the browser, so no software installation is needed."
+  },
+  {
+    "objectID": "index.html#how-to-use-this-site",
+    "href": "index.html#how-to-use-this-site",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "How to use this site",
+    "text": "How to use this site\nEach session page has:\n\nOverview: the core idea in a few sentences\nSlides\nTeaching kit: key terms, a worked example and discussion questions\nReadings: one for students, one for going deeper\nExercises: with a simpler offline version for classes without laptops"
+  }
+]
