@@ -2,38 +2,91 @@
 title: "Resources"
 ---
 
-## All readings
+Everything you need to reuse this material with your own students.
 
-**Session 1–2: Macroecology**
+## Downloads
 
--   McGill, B. J. (2019). The what, how and why of doing macroecology. *Global Ecology and Biogeography*, 28, 6–17. [doi:10.1111/geb.12855](https://doi.org/10.1111/geb.12855)
--   Brown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. *Science*, 243, 1145–1150. [doi:10.1126/science.243.4895.1145](https://doi.org/10.1126/science.243.4895.1145)
+**Hands-on exercise (Session 3)**
 
-**Session 4: Macroevolution and conservation**
+-   [session3_exercise.R](session3_exercise.R): the whole exercise as
+    one commented script for RStudio
+-   Data: [grid_summary.csv](data/grid_summary.csv),
+    [species_traits.csv](data/species_traits.csv),
+    [local_assemblages.csv](data/local_assemblages.csv),
+    [land_cells.csv](data/land_cells.csv)
+-   [session3_helpers.R](session3_helpers.R): the functions behind the
+    styled figures on the Session 3 page
+-   [prepare_data.R](prepare_data.R): how the data files were built
+    from the original database
 
--   McGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. *Global Ecology and Biogeography*, 28, 1925–1936. [doi:10.1111/geb.13020](https://doi.org/10.1111/geb.13020)
--   Santini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. *Frontiers of Biogeography*, 13(4), e53025. [doi:10.21425/F5FBG53025](https://doi.org/10.21425/F5FBG53025)
--   Hortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. *Annual Review of Ecology, Evolution, and Systematics*, 46, 523–549. [doi:10.1146/annurev-ecolsys-112414-054400](https://doi.org/10.1146/annurev-ecolsys-112414-054400)
+To run the script, put it in a folder that also contains a `data`
+folder with the four files, then open it in RStudio.
 
-## Open datasets
+**Slides**
 
-Check each dataset's licence and citation requirements before using it in teaching material.
+*Slides for each session will be added here.*
+
+## Readings
+
+Each session page lists its own core and further readings:
+[Session 1](session1.qmd) · [Session 2](session2.qmd) ·
+[Session 3](session3.qmd) · [Session 4](session4.qmd)
+
+## Data used in this workshop
+
+-   **TetrapodTraits:** body size, range, climate and threat status for
+    more than 33,000 amphibians, reptiles, birds and mammals, with
+    species mapped on an equal-area grid. Shared under
+    [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+    Moura, M. R., et al. (2024). *PLOS Biology*, 22, e3002658.
+    [doi:10.1371/journal.pbio.3002658](https://doi.org/10.1371/journal.pbio.3002658)
+-   **VertLife:** phylogenies for amphibians, reptiles, birds and
+    mammals. [vertlife.org](https://vertlife.org)
+
+## Other open data for teaching
+
+Check each dataset's licence and citation requirements before using
+it in teaching material.
 
 | Dataset | What it contains | Link |
 |----|----|----|
-| GBIF | Species occurrence records worldwide | <https://www.gbif.org> |
-| WorldClim | Global climate layers | <https://www.worldclim.org> |
-| AVONET | Morphological traits for the world's birds | Search "AVONET bird traits" |
-| COMBINE | Trait data for mammals | Search "COMBINE mammal traits" |
-| IUCN Red List | Threat status and range maps | <https://www.iucnredlist.org> (range maps have reuse restrictions) |
+| GBIF | Species occurrence records worldwide | [gbif.org](https://www.gbif.org) |
+| eBird | Bird observations, with good coverage of India | [ebird.org](https://ebird.org) |
+| WorldClim | Global climate layers | [worldclim.org](https://www.worldclim.org) |
+| IUCN Red List | Threat status and range maps (range maps have reuse restrictions) | [iucnredlist.org](https://www.iucnredlist.org) |
 
 ## Tools
 
--   **R and RStudio:** <https://posit.co/download/rstudio-desktop/>
--   **webR:** run R in the browser, <https://webr.r-wasm.org>
--   **Quarto:** the tool used to build this website, <https://quarto.org>
--   **Useful R packages:** `sf` (spatial data), `terra` (rasters), `spdep` (spatial autocorrelation), `ape` (phylogenies)
+-   **R and RStudio:** [posit.co/download/rstudio-desktop](https://posit.co/download/rstudio-desktop/)
+-   **webR:** runs R in the browser, used for the Session 3 exercises.
+    [webr.r-wasm.org](https://webr.r-wasm.org)
+-   **Quarto:** the tool used to build this website.
+    [quarto.org](https://quarto.org)
+-   **R packages used:** `spdep` (neighbours and Moran's I),
+    `spatialreg` (spatial regression), `hexbin` (hexbin plots),
+    `data.table` (data preparation)
+
+## Learning more
+
+Free, beginner-friendly introductions to spatial data analysis in R:
+
+-   Pebesma, E., & Bivand, R. (2023). *Spatial Data Science: With
+    Applications in R*. Chapman & Hall/CRC. Free online:
+    [r-spatial.org/book](https://r-spatial.org/book/)
+-   Hijmans, R. J. *Spatial Data Analysis with R*. Free online:
+    [rspatial.org](https://rspatial.org/analysis/)
 
 ## Reusing this material
 
-All material on this site is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may adapt and share it for your own teaching, with credit.
+All material on this site is shared under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may
+adapt and share it for your own teaching, with credit. Suggested
+credit:
+
+> Murali, G. (2026). *Macroecology, Macroevolution and Conservation:
+> workshop materials.* Faculty training workshop, Centre for Ecological
+> Sciences, Indian Institute of Science, Bangalore.
+> <https://gopal-murali.github.io/IISc_faculty_workshop/>
+
+Data from TetrapodTraits should also be credited to Moura et al.
+(2024), as above.
