@@ -233,7 +233,8 @@ ul.task-list li input[type="checkbox"] {
       }
     };
     const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
       document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
       document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
@@ -247,6 +248,15 @@ ul.task-list li input[type="checkbox"] {
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -317,8 +327,17 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#all-readings" id="toc-all-readings" class="nav-link active" data-scroll-target="#all-readings">All readings</a></li>
+  <li><a href="#open-datasets" id="toc-open-datasets" class="nav-link" data-scroll-target="#open-datasets">Open datasets</a></li>
+  <li><a href="#tools" id="toc-tools" class="nav-link" data-scroll-target="#tools">Tools</a></li>
+  <li><a href="#reusing-this-material" id="toc-reusing-this-material" class="nav-link" data-scroll-target="#reusing-this-material">Reusing this material</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -343,8 +362,75 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="all-readings" class="level2">
+<h2 class="anchored" data-anchor-id="all-readings">All readings</h2>
+<p><strong>Session 1–2: Macroecology</strong></p>
+<ul>
+<li>McGill, B. J. (2019). The what, how and why of doing macroecology. <em>Global Ecology and Biogeography</em>, 28, 6–17. <a href="https://doi.org/10.1111/geb.12855">doi:10.1111/geb.12855</a></li>
+<li>Brown, J. H., &amp; Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. <em>Science</em>, 243, 1145–1150. <a href="https://doi.org/10.1126/science.243.4895.1145">doi:10.1126/science.243.4895.1145</a></li>
+</ul>
+<p><strong>Session 4: Macroevolution and conservation</strong></p>
+<ul>
+<li>McGill, B. J., et al.&nbsp;(2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. <em>Global Ecology and Biogeography</em>, 28, 1925–1936. <a href="https://doi.org/10.1111/geb.13020">doi:10.1111/geb.13020</a></li>
+<li>Santini, L., et al.&nbsp;(2021). The interface between macroecology and conservation: existing links and untapped opportunities. <em>Frontiers of Biogeography</em>, 13(4), e53025. <a href="https://doi.org/10.21425/F5FBG53025">doi:10.21425/F5FBG53025</a></li>
+<li>Hortal, J., et al.&nbsp;(2015). Seven shortfalls that beset large-scale knowledge of biodiversity. <em>Annual Review of Ecology, Evolution, and Systematics</em>, 46, 523–549. <a href="https://doi.org/10.1146/annurev-ecolsys-112414-054400">doi:10.1146/annurev-ecolsys-112414-054400</a></li>
+</ul>
+</section>
+<section id="open-datasets" class="level2">
+<h2 class="anchored" data-anchor-id="open-datasets">Open datasets</h2>
+<p>Check each dataset’s licence and citation requirements before using it in teaching material.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Dataset</th>
+<th>What it contains</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>GBIF</td>
+<td>Species occurrence records worldwide</td>
+<td><a href="https://www.gbif.org" class="uri">https://www.gbif.org</a></td>
+</tr>
+<tr class="even">
+<td>WorldClim</td>
+<td>Global climate layers</td>
+<td><a href="https://www.worldclim.org" class="uri">https://www.worldclim.org</a></td>
+</tr>
+<tr class="odd">
+<td>AVONET</td>
+<td>Morphological traits for the world’s birds</td>
+<td>Search “AVONET bird traits”</td>
+</tr>
+<tr class="even">
+<td>COMBINE</td>
+<td>Trait data for mammals</td>
+<td>Search “COMBINE mammal traits”</td>
+</tr>
+<tr class="odd">
+<td>IUCN Red List</td>
+<td>Threat status and range maps</td>
+<td><a href="https://www.iucnredlist.org" class="uri">https://www.iucnredlist.org</a> (range maps have reuse restrictions)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="tools" class="level2">
+<h2 class="anchored" data-anchor-id="tools">Tools</h2>
+<ul>
+<li><strong>R and RStudio:</strong> <a href="https://posit.co/download/rstudio-desktop/" class="uri">https://posit.co/download/rstudio-desktop/</a></li>
+<li><strong>webR:</strong> run R in the browser, <a href="https://webr.r-wasm.org" class="uri">https://webr.r-wasm.org</a></li>
+<li><strong>Quarto:</strong> the tool used to build this website, <a href="https://quarto.org" class="uri">https://quarto.org</a></li>
+<li><strong>Useful R packages:</strong> <code>sf</code> (spatial data), <code>terra</code> (rasters), <code>spdep</code> (spatial autocorrelation), <code>ape</code> (phylogenies)</li>
+</ul>
+</section>
+<section id="reusing-this-material" class="level2">
+<h2 class="anchored" data-anchor-id="reusing-this-material">Reusing this material</h2>
+<p>All material on this site is shared under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. You may adapt and share it for your own teaching, with credit.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

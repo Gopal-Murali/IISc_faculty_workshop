@@ -233,7 +233,8 @@ ul.task-list li input[type="checkbox"] {
       }
     };
     const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
       document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
       document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
@@ -247,6 +248,15 @@ ul.task-list li input[type="checkbox"] {
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -317,8 +327,21 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#learning-goals" id="toc-learning-goals" class="nav-link" data-scroll-target="#learning-goals">Learning goals</a></li>
+  <li><a href="#slides" id="toc-slides" class="nav-link" data-scroll-target="#slides">Slides</a></li>
+  <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
+  <li><a href="#methods-in-focus-scale" id="toc-methods-in-focus-scale" class="nav-link" data-scroll-target="#methods-in-focus-scale">Methods in focus: scale</a></li>
+  <li><a href="#discussion-about-25-minutes" id="toc-discussion-about-25-minutes" class="nav-link" data-scroll-target="#discussion-about-25-minutes">Discussion (about 25 minutes)</a></li>
+  <li><a href="#teaching-kit" id="toc-teaching-kit" class="nav-link" data-scroll-target="#teaching-kit">Teaching kit</a></li>
+  <li><a href="#readings" id="toc-readings" class="nav-link" data-scroll-target="#readings">Readings</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -327,6 +350,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Session 1: What is macroecology?</h1>
+<p class="subtitle lead">10:00–11:30 · Lecture and discussion</p>
 </div>
 
 
@@ -343,8 +367,139 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>Ecology has traditionally worked at small scales: a plot, a pond, a population. Macroecology steps back and asks questions about many species across large areas and long time spans. Instead of manipulating systems through experiments, it looks for statistical patterns in large datasets and asks what processes could produce them.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Key idea
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Some patterns only appear when you look at many species over large areas. They can’t be seen, or tested, in a single plot or experiment.</p>
+</div>
+</div>
+</section>
+<section id="learning-goals" class="level2">
+<h2 class="anchored" data-anchor-id="learning-goals">Learning goals</h2>
+<p>By the end of this session, you will be able to:</p>
+<ul>
+<li>Explain what macroecology is and how it differs from classical ecology</li>
+<li>Describe the two main views of macroecology</li>
+<li>Explain why scale matters, using grain and extent</li>
+<li>Outline the general approach of a macroecological study</li>
+</ul>
+</section>
+<section id="slides" class="level2">
+<h2 class="anchored" data-anchor-id="slides">Slides</h2>
+<p><em>Slides will be added here.</em></p>
+</section>
+<section id="key-ideas" class="level2">
+<h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
+<ul>
+<li><strong>Scale dependence.</strong> What we learn from one site or one experiment may not hold elsewhere. Our studies are limited in space, in time and in the number of species they cover.</li>
+<li><strong>A macroscope.</strong> Large-scale patterns are the closest thing ecologists have to an instrument for seeing nature as a whole.</li>
+<li><strong>Two views.</strong> Macroecology can be seen as the ecology of large scales, or as the study of emergent patterns that arise from many species combined (McGill 2019).</li>
+<li><strong>Breadth over depth.</strong> Macroecology knows a little about many systems; classical ecology knows a lot about one. Both are needed.</li>
+<li><strong>Why do it?</strong> Some patterns and questions only exist at large scales, and large scales allow more general conclusions.</li>
+<li><strong>Pattern is not process.</strong> Finding a pattern is the start; explaining it needs careful tests.</li>
+</ul>
+</section>
+<section id="methods-in-focus-scale" class="level2">
+<h2 class="anchored" data-anchor-id="methods-in-focus-scale">Methods in focus: scale</h2>
+<ul>
+<li><strong>Grain:</strong> the size of the unit you measure, such as a 1 km or a 100 km grid cell.</li>
+<li><strong>Extent:</strong> the total area, time span or group of species you study.</li>
+<li><strong>Dimensions of scale:</strong> space, time and phylogeny. “Large” is relative to the organism.</li>
+<li><strong>Compiled data:</strong> occurrence records, range maps, trait databases and climate layers, often gathered by many people over many years.</li>
+<li><strong>Comparative, not experimental:</strong> you can’t manipulate a continent, so macroecology compares many species or places.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Teaching tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Students often mix up grain and extent. Show the same map at two cell sizes (grain) and then zoomed out to a larger region (extent). A picture makes the difference obvious.</p>
+</div>
+</div>
+</section>
+<section id="discussion-about-25-minutes" class="level2">
+<h2 class="anchored" data-anchor-id="discussion-about-25-minutes">Discussion (about 25 minutes)</h2>
+<ol type="1">
+<li>Pick a pattern you have noticed locally, for example, that most bird species on your campus are small and only a few are large. Would you expect the same pattern across all of India, or across the whole world? Why or why not?</li>
+<li>McGill describes two views of macroecology. Which one fits the way you would introduce it to students, and why?</li>
+<li>Macroecology knows a little about many systems; classical ecology knows a lot about one. What can each tell us that the other can’t?</li>
+<li>What are the risks of drawing conclusions without experiments?</li>
+</ol>
+</section>
+<section id="teaching-kit" class="level2">
+<h2 class="anchored" data-anchor-id="teaching-kit">Teaching kit</h2>
+<p><strong>Key terms</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Macroecology</td>
+<td>The study of ecological patterns and processes across many species and large spatial or temporal scales</td>
+</tr>
+<tr class="even">
+<td>Scale dependence</td>
+<td>When a pattern changes with the scale of study</td>
+</tr>
+<tr class="odd">
+<td>Emergent pattern</td>
+<td>A pattern that appears only when many species or individuals are combined</td>
+</tr>
+<tr class="even">
+<td>Grain</td>
+<td>The size of the unit of observation</td>
+</tr>
+<tr class="odd">
+<td>Extent</td>
+<td>The total area, time span or group covered</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Worked example to use in class</strong></p>
+<p>Take a list of bird species recorded on your campus, in your district and in your state. Ask students to predict how the list changes with area, and what kinds of species are added at each step. This introduces scale without any equations.</p>
+<p><strong>Offline activity (no computers)</strong></p>
+<p>Print a map of India with a coarse grid and a fine grid. Give groups a short list of species with locations, and ask them to mark presence on both grids. Compare how “widespread” a species looks at each grain.</p>
+</section>
+<section id="readings" class="level2">
+<h2 class="anchored" data-anchor-id="readings">Readings</h2>
+<p><strong>Start here</strong></p>
+<ul>
+<li>McGill, B. J. (2019). The what, how and why of doing macroecology. <em>Global Ecology and Biogeography</em>, 28, 6–17. <a href="https://doi.org/10.1111/geb.12855">doi:10.1111/geb.12855</a></li>
+</ul>
+<p><strong>Go deeper</strong></p>
+<ul>
+<li>Lawton, J. H. (1996). Patterns in ecology. <em>Oikos</em>, 75, 145–147. <a href="https://doi.org/10.2307/3546237" class="uri">https://doi.org/10.2307/3546237</a></li>
+<li>Gaston, K. J., &amp; Blackburn, T. M. (1999). A critique for macroecology. <em>Oikos</em>, 84, 353–368. <a href="https://doi.org/10.2307/3546417">doi:10.2307/3546417</a></li>
+<li>Blackburn, T. M., &amp; Gaston, K. J. (2002). Scale in macroecology. <em>Global Ecology and Biogeography</em>, 11, 185–189. <a href="https://doi.org/10.1046/j.1466-822X.2002.00290.x">doi:10.1046/j.1466-822X.2002.00290.x</a></li>
+<li>Beck, J., et al.&nbsp;(2012). What’s on the horizon for macroecology? <em>Ecography</em>, 35, 673–683. <a href="https://doi.org/10.1111/j.1600-0587.2012.07364.x">doi:10.1111/j.1600-0587.2012.07364.x</a></li>
+<li>Currie, D. J. (2019). Where Newton might have taken ecology. <em>Global Ecology and Biogeography</em>, 28, 18–27. <a href="https://doi.org/10.1111/geb.12842">doi:10.1111/geb.12842</a></li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

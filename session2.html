@@ -233,7 +233,8 @@ ul.task-list li input[type="checkbox"] {
       }
     };
     const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
       document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
       document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
@@ -247,6 +248,15 @@ ul.task-list li input[type="checkbox"] {
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -317,8 +327,25 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#lecture-outline" id="toc-lecture-outline" class="nav-link" data-scroll-target="#lecture-outline">Lecture outline</a>
+  <ul class="collapse">
+  <li><a href="#body-size" id="toc-body-size" class="nav-link" data-scroll-target="#body-size">Body size</a></li>
+  <li><a href="#range-size" id="toc-range-size" class="nav-link" data-scroll-target="#range-size">Range size</a></li>
+  <li><a href="#abundance-and-distribution" id="toc-abundance-and-distribution" class="nav-link" data-scroll-target="#abundance-and-distribution">Abundance and distribution</a></li>
+  </ul></li>
+  <li><a href="#methods-in-focus-describing-patterns" id="toc-methods-in-focus-describing-patterns" class="nav-link" data-scroll-target="#methods-in-focus-describing-patterns">Methods in focus: describing patterns</a></li>
+  <li><a href="#discussion-brown-maurer-1989" id="toc-discussion-brown-maurer-1989" class="nav-link" data-scroll-target="#discussion-brown-maurer-1989">Discussion: Brown &amp; Maurer (1989)</a></li>
+  <li><a href="#teaching-kit" id="toc-teaching-kit" class="nav-link" data-scroll-target="#teaching-kit">Teaching kit</a></li>
+  <li><a href="#slides" id="toc-slides" class="nav-link" data-scroll-target="#slides">Slides</a></li>
+  <li><a href="#readings" id="toc-readings" class="nav-link" data-scroll-target="#readings">Readings</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -327,6 +354,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Session 2: Macroecological patterns</h1>
+<p class="subtitle lead">12:00–13:00 · Lecture and discussion</p>
 </div>
 
 
@@ -343,8 +371,143 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>Macroecology became a field around a small set of striking patterns: how species are spread across body sizes, how large their ranges are, and how common they are. This session introduces these patterns, the methods used to describe them, and the classic paper that named the field.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Key idea
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The same group of species can show a different pattern depending on the scale at which you look. A body-size distribution for a whole continent need not look like the one for a single site.</p>
+</div>
+</div>
+</section>
+<section id="lecture-outline" class="level2">
+<h2 class="anchored" data-anchor-id="lecture-outline">Lecture outline</h2>
+<section id="body-size" class="level3">
+<h3 class="anchored" data-anchor-id="body-size">Body size</h3>
+<ul>
+<li>Body size affects almost everything an organism does: how much energy it needs, how far it moves, how fast it reproduces.</li>
+<li>In many groups, most species are small to medium-sized and few are very large.</li>
+<li><strong>Bergmann’s rule:</strong> within related groups, species or populations in colder places tend to be larger.</li>
+</ul>
+</section>
+<section id="range-size" class="level3">
+<h3 class="anchored" data-anchor-id="range-size">Range size</h3>
+<ul>
+<li>Most species have small geographic ranges; a few are very widespread.</li>
+<li><strong>Rapoport’s rule:</strong> in some groups, range size increases towards higher latitudes. The pattern holds in some taxa and regions but not others, which makes it good for discussion.</li>
+</ul>
+</section>
+<section id="abundance-and-distribution" class="level3">
+<h3 class="anchored" data-anchor-id="abundance-and-distribution">Abundance and distribution</h3>
+<ul>
+<li>Species that are widespread also tend to be locally abundant. This is called the abundance–occupancy relationship.</li>
+<li>It matters for conservation: rare species are often rare in two ways at once.</li>
+</ul>
+</section>
+</section>
+<section id="methods-in-focus-describing-patterns" class="level2">
+<h2 class="anchored" data-anchor-id="methods-in-focus-describing-patterns">Methods in focus: describing patterns</h2>
+<ul>
+<li><strong>Frequency distributions.</strong> Plot how many species fall into each body-size class. Body mass is usually put on a log scale, because species range from grams to tonnes.</li>
+<li><strong>Comparing scales.</strong> Build the same distribution for a local site, a region and a continent, and compare the shapes.</li>
+<li><strong>Measuring range size.</strong> Two common measures are the <em>extent of occurrence</em> (the area enclosing all known records) and the <em>area of occupancy</em> (the area actually occupied, often counted as grid cells). The IUCN Red List uses both.</li>
+<li><strong>Two ways to test Bergmann’s rule.</strong> Across species (do species from colder places have larger bodies?) or across grid cells (do colder cells contain larger species on average?). These answer slightly different questions and can give different results.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Teaching tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The log scale is a common stumbling block. Plot the same body-mass data on a normal and a log axis side by side, and ask students what each version hides.</p>
+</div>
+</div>
+</section>
+<section id="discussion-brown-maurer-1989" class="level2">
+<h2 class="anchored" data-anchor-id="discussion-brown-maurer-1989">Discussion: Brown &amp; Maurer (1989)</h2>
+<p>This paper named the field of macroecology. Using North American land mammals, it compares body-size distributions at the continental scale with those of local communities, and looks at how body size relates to range size and abundance.</p>
+<ol type="1">
+<li>Why might the body-size distribution of a whole continent look different from that of one site?</li>
+<li>What processes could limit how many large species live in one place?</li>
+<li>The authors use observations, not experiments. How convincing is that for testing their explanations?</li>
+<li>How would you show this idea to undergraduates using species from India?</li>
+</ol>
+</section>
+<section id="teaching-kit" class="level2">
+<h2 class="anchored" data-anchor-id="teaching-kit">Teaching kit</h2>
+<p><strong>Key terms</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Body-size distribution</td>
+<td>The number of species in each size class</td>
+</tr>
+<tr class="even">
+<td>Bergmann’s rule</td>
+<td>Larger body size in colder climates within related groups</td>
+</tr>
+<tr class="odd">
+<td>Rapoport’s rule</td>
+<td>Larger range sizes at higher latitudes</td>
+</tr>
+<tr class="even">
+<td>Extent of occurrence</td>
+<td>The area enclosing all known records of a species</td>
+</tr>
+<tr class="odd">
+<td>Area of occupancy</td>
+<td>The area a species actually occupies within its range</td>
+</tr>
+<tr class="even">
+<td>Abundance–occupancy relationship</td>
+<td>Widespread species tend to be more abundant locally</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Worked example to use in class</strong></p>
+<p>Give students body masses for 30 to 40 mammal species from one region. Ask them to draw a histogram on a normal axis, then on a log axis, and describe the shape of each.</p>
+<p><strong>Offline activity (no computers)</strong></p>
+<p>Print species cards with body mass and range size. Groups sort the cards into size classes on a table to build the distribution by hand, then arrange them by range size to look for a relationship.</p>
+</section>
+<section id="slides" class="level2">
+<h2 class="anchored" data-anchor-id="slides">Slides</h2>
+<p><em>Slides will be added here.</em></p>
+</section>
+<section id="readings" class="level2">
+<h2 class="anchored" data-anchor-id="readings">Readings</h2>
+<p><strong>Start here</strong></p>
+<ul>
+<li>Brown, J. H., &amp; Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. <em>Science</em>, 243, 1145–1150. <a href="https://doi.org/10.1126/science.243.4895.1145">doi:10.1126/science.243.4895.1145</a></li>
+</ul>
+<p><strong>Go deeper</strong></p>
+<ul>
+<li>McGill, B. J. (2019). The what, how and why of doing macroecology. <em>Global Ecology and Biogeography</em>, 28, 6–17. <a href="https://doi.org/10.1111/geb.12855">doi:10.1111/geb.12855</a></li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

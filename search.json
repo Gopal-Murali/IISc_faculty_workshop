@@ -1,5 +1,124 @@
 [
   {
+    "objectID": "session4.html",
+    "href": "session4.html",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "",
+    "text": "The patterns from the morning have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+  },
+  {
+    "objectID": "session4.html#overview",
+    "href": "session4.html#overview",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "",
+    "text": "The patterns from the morning have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+  },
+  {
+    "objectID": "session4.html#lecture-outline",
+    "href": "session4.html#lecture-outline",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Lecture outline",
+    "text": "Lecture outline\n\nMacroevolution: where patterns come from\n\nOnly three processes add or remove species from a region: speciation, extinction and dispersal.\nShared ancestry. Closely related species tend to be similar, so they are not independent data points. This matters for any comparison across species.\nNiche conservatism. Lineages often stay in climates similar to those of their ancestors, which can shape where they are found today.\nBody size over evolutionary time. Body size evolves within lineages, and the distribution we see today reflects that history.\n\n\n\nConservation: why patterns matter\n\nSpecies with small ranges and large bodies are often at higher risk of extinction.\nRange size is central to the IUCN Red List, which uses extent of occurrence and area of occupancy (from Session 2) in its criteria.\nLarge-scale data help decide where to focus protection, but the data have gaps, especially for invertebrates and tropical regions."
+  },
+  {
+    "objectID": "session4.html#methods-in-focus",
+    "href": "session4.html#methods-in-focus",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Methods in focus",
+    "text": "Methods in focus\n\nPhylogenies. Evolutionary trees show how species are related and give the timing of splits between lineages.\nPhylogenetic signal. A measure of how much closely related species resemble each other in a trait.\nPhylogenetic comparative methods. Statistics, such as phylogenetic regression, that take shared ancestry into account when comparing species.\nExtinction risk models. Relating species’ threat status to their traits, such as body size and range size.\nKnowledge shortfalls. A framework for describing what we don’t know about species: their names, where they live, how abundant they are, and more.\n\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nShow students a small tree of five species with their body sizes. Ask whether five data points are really five independent observations if three of the species are close relatives."
+  },
+  {
+    "objectID": "session4.html#discussion",
+    "href": "session4.html#discussion",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Discussion",
+    "text": "Discussion\n\nCan a pattern like Bergmann’s rule be explained by ecology alone, or do we need evolutionary history?\nWhy might large-bodied species be more vulnerable to extinction?\nWhich gaps in data are largest for your region, and how do they limit what we can say?\nHow would you link these ideas to a conservation issue your students care about?"
+  },
+  {
+    "objectID": "session4.html#planning-for-your-own-teaching-about-30-minutes",
+    "href": "session4.html#planning-for-your-own-teaching-about-30-minutes",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Planning for your own teaching (about 30 minutes)",
+    "text": "Planning for your own teaching (about 30 minutes)\nIn pairs, pick one topic from today and sketch how you would teach it in a single class:\n\nWhat is the one idea students should leave with?\nWhich example or dataset would you use?\nWhat would students do: discuss, draw, calculate or code?\nHow would you check they understood?\n\nShare one plan with the group."
+  },
+  {
+    "objectID": "session4.html#teaching-kit",
+    "href": "session4.html#teaching-kit",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Teaching kit",
+    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nMacroevolution\nEvolution above the species level, over long timescales\n\n\nPhylogeny\nA tree showing how species are related\n\n\nPhylogenetic signal\nThe degree to which related species resemble each other\n\n\nNiche conservatism\nThe tendency of lineages to keep similar ecological niches over time\n\n\nKnowledge shortfall\nA gap in what is known about species\n\n\n\nOffline activity (no computers)\nGive groups a printed phylogeny of a familiar group with body sizes and threat status marked. Ask them to find whether threatened species cluster in particular parts of the tree."
+  },
+  {
+    "objectID": "session4.html#slides",
+    "href": "session4.html#slides",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Slides",
+    "text": "Slides\nSlides will be added here."
+  },
+  {
+    "objectID": "session4.html#readings",
+    "href": "session4.html#readings",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Readings",
+    "text": "Readings\nStart here\n\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. Open access. doi:10.21425/F5FBG53025\n\nGo deeper\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
+  },
+  {
+    "objectID": "session2.html",
+    "href": "session2.html",
+    "title": "Session 2: Macroecological patterns",
+    "section": "",
+    "text": "Macroecology became a field around a small set of striking patterns: how species are spread across body sizes, how large their ranges are, and how common they are. This session introduces these patterns, the methods used to describe them, and the classic paper that named the field.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe same group of species can show a different pattern depending on the scale at which you look. A body-size distribution for a whole continent need not look like the one for a single site."
+  },
+  {
+    "objectID": "session2.html#overview",
+    "href": "session2.html#overview",
+    "title": "Session 2: Macroecological patterns",
+    "section": "",
+    "text": "Macroecology became a field around a small set of striking patterns: how species are spread across body sizes, how large their ranges are, and how common they are. This session introduces these patterns, the methods used to describe them, and the classic paper that named the field.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe same group of species can show a different pattern depending on the scale at which you look. A body-size distribution for a whole continent need not look like the one for a single site."
+  },
+  {
+    "objectID": "session2.html#lecture-outline",
+    "href": "session2.html#lecture-outline",
+    "title": "Session 2: Macroecological patterns",
+    "section": "Lecture outline",
+    "text": "Lecture outline\n\nBody size\n\nBody size affects almost everything an organism does: how much energy it needs, how far it moves, how fast it reproduces.\nIn many groups, most species are small to medium-sized and few are very large.\nBergmann’s rule: within related groups, species or populations in colder places tend to be larger.\n\n\n\nRange size\n\nMost species have small geographic ranges; a few are very widespread.\nRapoport’s rule: in some groups, range size increases towards higher latitudes. The pattern holds in some taxa and regions but not others, which makes it good for discussion.\n\n\n\nAbundance and distribution\n\nSpecies that are widespread also tend to be locally abundant. This is called the abundance–occupancy relationship.\nIt matters for conservation: rare species are often rare in two ways at once."
+  },
+  {
+    "objectID": "session2.html#methods-in-focus-describing-patterns",
+    "href": "session2.html#methods-in-focus-describing-patterns",
+    "title": "Session 2: Macroecological patterns",
+    "section": "Methods in focus: describing patterns",
+    "text": "Methods in focus: describing patterns\n\nFrequency distributions. Plot how many species fall into each body-size class. Body mass is usually put on a log scale, because species range from grams to tonnes.\nComparing scales. Build the same distribution for a local site, a region and a continent, and compare the shapes.\nMeasuring range size. Two common measures are the extent of occurrence (the area enclosing all known records) and the area of occupancy (the area actually occupied, often counted as grid cells). The IUCN Red List uses both.\nTwo ways to test Bergmann’s rule. Across species (do species from colder places have larger bodies?) or across grid cells (do colder cells contain larger species on average?). These answer slightly different questions and can give different results.\n\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nThe log scale is a common stumbling block. Plot the same body-mass data on a normal and a log axis side by side, and ask students what each version hides."
+  },
+  {
+    "objectID": "session2.html#discussion-brown-maurer-1989",
+    "href": "session2.html#discussion-brown-maurer-1989",
+    "title": "Session 2: Macroecological patterns",
+    "section": "Discussion: Brown & Maurer (1989)",
+    "text": "Discussion: Brown & Maurer (1989)\nThis paper named the field of macroecology. Using North American land mammals, it compares body-size distributions at the continental scale with those of local communities, and looks at how body size relates to range size and abundance.\n\nWhy might the body-size distribution of a whole continent look different from that of one site?\nWhat processes could limit how many large species live in one place?\nThe authors use observations, not experiments. How convincing is that for testing their explanations?\nHow would you show this idea to undergraduates using species from India?"
+  },
+  {
+    "objectID": "session2.html#teaching-kit",
+    "href": "session2.html#teaching-kit",
+    "title": "Session 2: Macroecological patterns",
+    "section": "Teaching kit",
+    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nBody-size distribution\nThe number of species in each size class\n\n\nBergmann’s rule\nLarger body size in colder climates within related groups\n\n\nRapoport’s rule\nLarger range sizes at higher latitudes\n\n\nExtent of occurrence\nThe area enclosing all known records of a species\n\n\nArea of occupancy\nThe area a species actually occupies within its range\n\n\nAbundance–occupancy relationship\nWidespread species tend to be more abundant locally\n\n\n\nWorked example to use in class\nGive students body masses for 30 to 40 mammal species from one region. Ask them to draw a histogram on a normal axis, then on a log axis, and describe the shape of each.\nOffline activity (no computers)\nPrint species cards with body mass and range size. Groups sort the cards into size classes on a table to build the distribution by hand, then arrange them by range size to look for a relationship."
+  },
+  {
+    "objectID": "session2.html#slides",
+    "href": "session2.html#slides",
+    "title": "Session 2: Macroecological patterns",
+    "section": "Slides",
+    "text": "Slides\nSlides will be added here."
+  },
+  {
+    "objectID": "session2.html#readings",
+    "href": "session2.html#readings",
+    "title": "Session 2: Macroecological patterns",
+    "section": "Readings",
+    "text": "Readings\nStart here\n\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145\n\nGo deeper\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855"
+  },
+  {
     "objectID": "schedule.html",
     "href": "schedule.html",
     "title": "Schedule",
@@ -47,5 +166,173 @@
     "title": "Macroecology, Macroevolution and Conservation",
     "section": "How to use this site",
     "text": "How to use this site\nEach session page has:\n\nOverview: the core idea in a few sentences\nSlides\nTeaching kit: key terms, a worked example and discussion questions\nReadings: one for students, one for going deeper\nExercises: with a simpler offline version for classes without laptops"
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Session 1–2: Macroecology\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145\n\nSession 4: Macroevolution and conservation\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. doi:10.21425/F5FBG53025\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
+  },
+  {
+    "objectID": "resources.html#all-readings",
+    "href": "resources.html#all-readings",
+    "title": "Resources",
+    "section": "",
+    "text": "Session 1–2: Macroecology\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145\n\nSession 4: Macroevolution and conservation\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. doi:10.21425/F5FBG53025\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
+  },
+  {
+    "objectID": "resources.html#open-datasets",
+    "href": "resources.html#open-datasets",
+    "title": "Resources",
+    "section": "Open datasets",
+    "text": "Open datasets\nCheck each dataset’s licence and citation requirements before using it in teaching material.\n\n\n\nDataset\nWhat it contains\nLink\n\n\n\n\nGBIF\nSpecies occurrence records worldwide\nhttps://www.gbif.org\n\n\nWorldClim\nGlobal climate layers\nhttps://www.worldclim.org\n\n\nAVONET\nMorphological traits for the world’s birds\nSearch “AVONET bird traits”\n\n\nCOMBINE\nTrait data for mammals\nSearch “COMBINE mammal traits”\n\n\nIUCN Red List\nThreat status and range maps\nhttps://www.iucnredlist.org (range maps have reuse restrictions)"
+  },
+  {
+    "objectID": "resources.html#tools",
+    "href": "resources.html#tools",
+    "title": "Resources",
+    "section": "Tools",
+    "text": "Tools\n\nR and RStudio: https://posit.co/download/rstudio-desktop/\nwebR: run R in the browser, https://webr.r-wasm.org\nQuarto: the tool used to build this website, https://quarto.org\nUseful R packages: sf (spatial data), terra (rasters), spdep (spatial autocorrelation), ape (phylogenies)"
+  },
+  {
+    "objectID": "resources.html#reusing-this-material",
+    "href": "resources.html#reusing-this-material",
+    "title": "Resources",
+    "section": "Reusing this material",
+    "text": "Reusing this material\nAll material on this site is shared under CC BY 4.0. You may adapt and share it for your own teaching, with credit."
+  },
+  {
+    "objectID": "session1.html",
+    "href": "session1.html",
+    "title": "Session 1: What is macroecology?",
+    "section": "",
+    "text": "Ecology has traditionally worked at small scales: a plot, a pond, a population. Macroecology steps back and asks questions about many species across large areas and long time spans. Instead of manipulating systems through experiments, it looks for statistical patterns in large datasets and asks what processes could produce them.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nSome patterns only appear when you look at many species over large areas. They can’t be seen, or tested, in a single plot or experiment."
+  },
+  {
+    "objectID": "session1.html#overview",
+    "href": "session1.html#overview",
+    "title": "Session 1: What is macroecology?",
+    "section": "",
+    "text": "Ecology has traditionally worked at small scales: a plot, a pond, a population. Macroecology steps back and asks questions about many species across large areas and long time spans. Instead of manipulating systems through experiments, it looks for statistical patterns in large datasets and asks what processes could produce them.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nSome patterns only appear when you look at many species over large areas. They can’t be seen, or tested, in a single plot or experiment."
+  },
+  {
+    "objectID": "session1.html#learning-goals",
+    "href": "session1.html#learning-goals",
+    "title": "Session 1: What is macroecology?",
+    "section": "Learning goals",
+    "text": "Learning goals\nBy the end of this session, you will be able to:\n\nExplain what macroecology is and how it differs from classical ecology\nDescribe the two main views of macroecology\nExplain why scale matters, using grain and extent\nOutline the general approach of a macroecological study"
+  },
+  {
+    "objectID": "session1.html#slides",
+    "href": "session1.html#slides",
+    "title": "Session 1: What is macroecology?",
+    "section": "Slides",
+    "text": "Slides\nSlides will be added here."
+  },
+  {
+    "objectID": "session1.html#key-ideas",
+    "href": "session1.html#key-ideas",
+    "title": "Session 1: What is macroecology?",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nScale dependence. What we learn from one site or one experiment may not hold elsewhere. Our studies are limited in space, in time and in the number of species they cover.\nA macroscope. Large-scale patterns are the closest thing ecologists have to an instrument for seeing nature as a whole.\nTwo views. Macroecology can be seen as the ecology of large scales, or as the study of emergent patterns that arise from many species combined (McGill 2019).\nBreadth over depth. Macroecology knows a little about many systems; classical ecology knows a lot about one. Both are needed.\nWhy do it? Some patterns and questions only exist at large scales, and large scales allow more general conclusions.\nPattern is not process. Finding a pattern is the start; explaining it needs careful tests."
+  },
+  {
+    "objectID": "session1.html#methods-in-focus-scale",
+    "href": "session1.html#methods-in-focus-scale",
+    "title": "Session 1: What is macroecology?",
+    "section": "Methods in focus: scale",
+    "text": "Methods in focus: scale\n\nGrain: the size of the unit you measure, such as a 1 km or a 100 km grid cell.\nExtent: the total area, time span or group of species you study.\nDimensions of scale: space, time and phylogeny. “Large” is relative to the organism.\nCompiled data: occurrence records, range maps, trait databases and climate layers, often gathered by many people over many years.\nComparative, not experimental: you can’t manipulate a continent, so macroecology compares many species or places.\n\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nStudents often mix up grain and extent. Show the same map at two cell sizes (grain) and then zoomed out to a larger region (extent). A picture makes the difference obvious."
+  },
+  {
+    "objectID": "session1.html#discussion-about-25-minutes",
+    "href": "session1.html#discussion-about-25-minutes",
+    "title": "Session 1: What is macroecology?",
+    "section": "Discussion (about 25 minutes)",
+    "text": "Discussion (about 25 minutes)\n\nPick a pattern you have noticed locally, for example, that most bird species on your campus are small and only a few are large. Would you expect the same pattern across all of India, or across the whole world? Why or why not?\nMcGill describes two views of macroecology. Which one fits the way you would introduce it to students, and why?\nMacroecology knows a little about many systems; classical ecology knows a lot about one. What can each tell us that the other can’t?\nWhat are the risks of drawing conclusions without experiments?"
+  },
+  {
+    "objectID": "session1.html#teaching-kit",
+    "href": "session1.html#teaching-kit",
+    "title": "Session 1: What is macroecology?",
+    "section": "Teaching kit",
+    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nMacroecology\nThe study of ecological patterns and processes across many species and large spatial or temporal scales\n\n\nScale dependence\nWhen a pattern changes with the scale of study\n\n\nEmergent pattern\nA pattern that appears only when many species or individuals are combined\n\n\nGrain\nThe size of the unit of observation\n\n\nExtent\nThe total area, time span or group covered\n\n\n\nWorked example to use in class\nTake a list of bird species recorded on your campus, in your district and in your state. Ask students to predict how the list changes with area, and what kinds of species are added at each step. This introduces scale without any equations.\nOffline activity (no computers)\nPrint a map of India with a coarse grid and a fine grid. Give groups a short list of species with locations, and ask them to mark presence on both grids. Compare how “widespread” a species looks at each grain."
+  },
+  {
+    "objectID": "session1.html#readings",
+    "href": "session1.html#readings",
+    "title": "Session 1: What is macroecology?",
+    "section": "Readings",
+    "text": "Readings\nStart here\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\n\nGo deeper\n\nLawton, J. H. (1996). Patterns in ecology. Oikos, 75, 145–147. https://doi.org/10.2307/3546237\nGaston, K. J., & Blackburn, T. M. (1999). A critique for macroecology. Oikos, 84, 353–368. doi:10.2307/3546417\nBlackburn, T. M., & Gaston, K. J. (2002). Scale in macroecology. Global Ecology and Biogeography, 11, 185–189. doi:10.1046/j.1466-822X.2002.00290.x\nBeck, J., et al. (2012). What’s on the horizon for macroecology? Ecography, 35, 673–683. doi:10.1111/j.1600-0587.2012.07364.x\nCurrie, D. J. (2019). Where Newton might have taken ecology. Global Ecology and Biogeography, 28, 18–27. doi:10.1111/geb.12842"
+  },
+  {
+    "objectID": "session3.html",
+    "href": "session3.html",
+    "title": "Session 3: Hands-on",
+    "section": "",
+    "text": "In this session you will follow the full workflow of a macroecological study, using data that have already been collected by others: where species occur, what their traits are, and what the environment is like. You will put these on a grid, map a trait, and test whether it is related to climate.\nAll code runs in your browser. Click Run Code on each cell, and wait for the first cell to finish loading before moving on.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe answer you get can depend on how you set up the analysis: the size of the grid, how you handle neighbouring cells, and where the data came from."
+  },
+  {
+    "objectID": "session3.html#overview",
+    "href": "session3.html#overview",
+    "title": "Session 3: Hands-on",
+    "section": "",
+    "text": "In this session you will follow the full workflow of a macroecological study, using data that have already been collected by others: where species occur, what their traits are, and what the environment is like. You will put these on a grid, map a trait, and test whether it is related to climate.\nAll code runs in your browser. Click Run Code on each cell, and wait for the first cell to finish loading before moving on.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe answer you get can depend on how you set up the analysis: the size of the grid, how you handle neighbouring cells, and where the data came from."
+  },
+  {
+    "objectID": "session3.html#the-workflow",
+    "href": "session3.html#the-workflow",
+    "title": "Session 3: Hands-on",
+    "section": "The workflow",
+    "text": "The workflow\n\nPredict. Write down what you expect before running anything.\nDistribution data. Load where each species has been recorded.\nTrait data. Join a trait, such as body mass, to each species.\nGrid. Summarise species and traits per grid cell.\nEnvironment. Join climate values to each cell.\nCorrelate. Test the relationship between the trait and climate.\nCheck. Repeat at a second grid size, test for spatial autocorrelation, and map how well each cell was sampled."
+  },
+  {
+    "objectID": "session3.html#step-0-test-that-r-runs-in-your-browser",
+    "href": "session3.html#step-0-test-that-r-runs-in-your-browser",
+    "title": "Session 3: Hands-on",
+    "section": "Step 0: Test that R runs in your browser",
+    "text": "Step 0: Test that R runs in your browser\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nIf you see 2, you are ready."
+  },
+  {
+    "objectID": "session3.html#step-1-your-prediction",
+    "href": "session3.html#step-1-your-prediction",
+    "title": "Session 3: Hands-on",
+    "section": "Step 1: Your prediction",
+    "text": "Step 1: Your prediction\n\n\n\n\n\n\nTipWrite it down\n\n\n\nBefore looking at the data, write one sentence: what do you expect the relationship between body size and temperature to be, and why?"
+  },
+  {
+    "objectID": "session3.html#steps-27",
+    "href": "session3.html#steps-27",
+    "title": "Session 3: Hands-on",
+    "section": "Steps 2–7",
+    "text": "Steps 2–7\nExercise code and data will be added here."
+  },
+  {
+    "objectID": "session3.html#methods-in-focus",
+    "href": "session3.html#methods-in-focus",
+    "title": "Session 3: Hands-on",
+    "section": "Methods in focus",
+    "text": "Methods in focus\n\nUsing existing data. Occurrence records, range maps, trait databases and climate layers are collected for other purposes. Each has gaps and biases.\nGridding. Choosing a cell size is choosing a grain. There is no single correct size.\nSpatial autocorrelation. Neighbouring cells tend to be similar, so they are not independent data points. Ignoring this can make a relationship look stronger than it is. Moran’s I measures how similar neighbouring values are.\nSampling effort. Some places have many more records than others. A map of record counts shows where results are least reliable."
+  },
+  {
+    "objectID": "session3.html#discussion",
+    "href": "session3.html#discussion",
+    "title": "Session 3: Hands-on",
+    "section": "Discussion",
+    "text": "Discussion\n\nDid the result match your prediction?\nDid the result change when you changed the grid size? Why?\nWhere on the map is the data weakest, and how might that affect the result?\nWhich part of this workflow could your students do in one class?"
+  },
+  {
+    "objectID": "session3.html#teaching-kit",
+    "href": "session3.html#teaching-kit",
+    "title": "Session 3: Hands-on",
+    "section": "Teaching kit",
+    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nOccurrence record\nA record of a species at a place and time\n\n\nTrait\nA measurable property of a species, such as body mass\n\n\nSpatial autocorrelation\nThe tendency for nearby places to have similar values\n\n\nMoran’s I\nA measure of spatial autocorrelation\n\n\nSampling bias\nUneven effort in where data were collected\n\n\n\nOffline activity (no computers)\nGive groups a printed grid map with species records and a table of body masses. Each group calculates the average body mass for a few cells, then compares cells in the north and south of the map."
+  },
+  {
+    "objectID": "session3.html#data-sources",
+    "href": "session3.html#data-sources",
+    "title": "Session 3: Hands-on",
+    "section": "Data sources",
+    "text": "Data sources\nDetails of the datasets used will be added here."
   }
 ]
