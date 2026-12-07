@@ -7,6 +7,7 @@
 
 grid_data    <- read.csv("data/grid_summary.csv")
 species_data <- read.csv("data/species_traits.csv")
+species_data$marine_only[is.na(species_data$marine_only)] <- 0
 local_data   <- read.csv("data/local_assemblages.csv")
 
 # Only use grid cells with at least 5 species, so averages are stable,
@@ -52,8 +53,6 @@ plot_distribution <- function(group, place) {
 # projection: every cell has the same area on the map.
 behrmann_x <- function(lon) 6378.137 * lon * pi / 180 * cos(pi / 6)
 behrmann_y <- function(lat) 6378.137 * sin(lat * pi / 180) / cos(pi / 6)
-cell_w <- 96.5    # width of one cell on the map (km)
-cell_h <- 129.3   # height of one cell on the map (km)
 
 draw_cells <- function(d, values, grain, title, legend_title,
                        diverging = FALSE, n_classes = 9) {
@@ -72,22 +71,28 @@ draw_cells <- function(d, values, grain, title, legend_title,
   }
   fill <- cols[cut(values, breaks, include.lowest = TRUE, labels = FALSE)]
 
+  # Build the map as an image: one pixel per grid cell (or block of cells).
+  # Drawing it as an image avoids thin gaps between neighbouring cells.
+  n_col <- ceiling(360 / k); n_row <- ceiling(113 / k)
+  img <- matrix(NA_character_, nrow = n_row, ncol = n_col)
+  place <- function(blocks, colours) {
+    rc <- do.call(rbind, strsplit(blocks, " "))
+    img[cbind(as.integer(rc[, 2]) + 1, as.integer(rc[, 1]) + 1)] <<- colours
+  }
+  land <- unique(grid_data$block[grid_data$grain_km == grain])
+  place(setdiff(land, d$block), land_grey)
+  place(d$block, fill)
+  img[is.na(img)] <- "white"
+
   op <- par(no.readonly = TRUE)
   layout(matrix(1:2), heights = c(5, 1))
   par(mar = c(0.5, 3, 3, 0.5))
-  plot(NA, xlim = range(behrmann_x(c(-180, 180))),
-       ylim = range(behrmann_y(c(-90, 90))), asp = 1, axes = FALSE,
+  x_lim <- c(-17367.53, 17367.53)                 # map extent in km
+  y_top <- 7265.75; y_bottom <- y_top - n_row * k * 128.13
+  plot(NA, xlim = x_lim, ylim = c(-7213, y_top), asp = 1, axes = FALSE,
        xlab = "", ylab = "", main = title)
-  # Land cells without data for this group, in grey
-  land <- unique(grid_data[grid_data$grain_km == grain, c("block", "lon", "lat")])
-  land <- land[!land$block %in% d$block, ]
-  draw_rect <- function(lon, lat, col) {
-    x <- behrmann_x(lon); y <- behrmann_y(lat)
-    rect(x - cell_w * k / 2, y - cell_h * k / 2,
-         x + cell_w * k / 2, y + cell_h * k / 2, col = col, border = NA)
-  }
-  draw_rect(land$lon, land$lat, land_grey)
-  draw_rect(d$lon, d$lat, fill)
+  rasterImage(as.raster(img), x_lim[1], y_bottom, x_lim[1] + n_col * k * 96.486,
+              y_top, interpolate = FALSE)
   axis(2, at = behrmann_y(c(-60, -30, 0, 30, 60)),
        labels = c("60S", "30S", "0", "30N", "60N"), las = 1, cex.axis = 0.8)
   box()
@@ -97,7 +102,7 @@ draw_cells <- function(d, values, grain, title, legend_title,
   nb <- length(cols)
   plot(NA, xlim = c(0, nb), ylim = c(0, 1), axes = FALSE, xlab = "", ylab = "",
        main = legend_title, cex.main = 0.9, font.main = 1)
-  rect(0:(nb - 1), 0, 1:nb, 1, col = cols, border = "white")
+  rect(0:(nb - 1), 0, 1:nb, 1, col = cols, border = NA)
   axis(1, at = 0:nb, labels = round(breaks, 2), tick = FALSE,
        cex.axis = 0.75, line = -0.8)
   par(op)
