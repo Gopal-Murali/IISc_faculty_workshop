@@ -374,11 +374,11 @@ globalThis.qwebrCustomizedWebROptions = {
   "baseURL": "https://webr.r-wasm.org/v0.6.1/",
   "serviceWorkerUrl": "",
   "homedir": "/home/web_user", 
-  "channelType": "ChannelType.Automatic"
+  "channelType": "ChannelType.PostMessage"
 };
 
 // Store cell data
-globalThis.qwebrCellDetails = [{"code":"1 + 1","id":1,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-1","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}}];
+globalThis.qwebrCellDetails = [{"code":"# Download the data and helper functions into the browser, then load them\nbase_url \u003c- \"https://gopal-murali.github.io/IISc_faculty_workshop/\"\ndir.create(\"data\", showWarnings = FALSE)\nfiles \u003c- c(\"data/grid_summary.csv\", \"data/species_traits.csv\",\n           \"data/local_assemblages.csv\", \"session3_helpers.R\")\nfor (f in files) download.file(paste0(base_url, f), f, quiet = TRUE)\nsource(\"session3_helpers.R\")","id":1,"options":{"autorun":"true","classes":"","comment":"","context":"setup","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-1","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"nrow(species_data)","id":2,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-2","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"latitude \u003c- c(0, 15, 30, 45, 60, 75)\ndata.frame(latitude, area_km2 = round(111.32^2 * cos(latitude * pi / 180)))","id":3,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-3","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"my_group \u003c- \"Birds\"\nmy_group","id":4,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-4","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_distribution(my_group, place = \"Bengaluru\")","id":5,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-5","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_map(my_group, grain = 110)","id":6,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-6","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"test_bergmann(my_group, grain = 110)","id":7,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-7","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"compare_grains(my_group)","id":8,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-8","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"check_autocorrelation(my_group, grain = 440)","id":9,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-9","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"account_autocorrelation(my_group, grain = 440)","id":10,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-10","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_map(my_group, grain = 110, variable = \"prop_estimated\",\n         title = \"Share of body masses estimated, not measured\")","id":11,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-11","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"test_species(my_group)","id":12,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-12","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}}];
 
 </script>
 <script type="module">
@@ -1886,14 +1886,22 @@ globalThis.qwebrExecuteCode = async function (
    
   <ul>
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
-  <li><a href="#the-workflow" id="toc-the-workflow" class="nav-link" data-scroll-target="#the-workflow">The workflow</a></li>
-  <li><a href="#step-0-test-that-r-runs-in-your-browser" id="toc-step-0-test-that-r-runs-in-your-browser" class="nav-link" data-scroll-target="#step-0-test-that-r-runs-in-your-browser">Step 0: Test that R runs in your browser</a></li>
-  <li><a href="#step-1-your-prediction" id="toc-step-1-your-prediction" class="nav-link" data-scroll-target="#step-1-your-prediction">Step 1: Your prediction</a></li>
-  <li><a href="#steps-27" id="toc-steps-27" class="nav-link" data-scroll-target="#steps-27">Steps 2–7</a></li>
-  <li><a href="#methods-in-focus" id="toc-methods-in-focus" class="nav-link" data-scroll-target="#methods-in-focus">Methods in focus</a></li>
-  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
-  <li><a href="#teaching-kit" id="toc-teaching-kit" class="nav-link" data-scroll-target="#teaching-kit">Teaching kit</a></li>
-  <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">Data sources</a></li>
+  <li><a href="#learning-goals" id="toc-learning-goals" class="nav-link" data-scroll-target="#learning-goals">Learning goals</a></li>
+  <li><a href="#how-this-page-works" id="toc-how-this-page-works" class="nav-link" data-scroll-target="#how-this-page-works">How this page works</a></li>
+  <li><a href="#step-0-check-that-r-is-running-2-min" id="toc-step-0-check-that-r-is-running-2-min" class="nav-link" data-scroll-target="#step-0-check-that-r-is-running-2-min">Step 0: Check that R is running (2 min)</a></li>
+  <li><a href="#why-an-equal-area-grid-5-min" id="toc-why-an-equal-area-grid-5-min" class="nav-link" data-scroll-target="#why-an-equal-area-grid-5-min">Why an equal-area grid? (5 min)</a></li>
+  <li><a href="#step-1-choose-your-animals-and-predict-8-min" id="toc-step-1-choose-your-animals-and-predict-8-min" class="nav-link" data-scroll-target="#step-1-choose-your-animals-and-predict-8-min">Step 1: Choose your animals and predict (8 min)</a></li>
+  <li><a href="#step-2-warm-up-one-place-versus-the-whole-world-8-min" id="toc-step-2-warm-up-one-place-versus-the-whole-world-8-min" class="nav-link" data-scroll-target="#step-2-warm-up-one-place-versus-the-whole-world-8-min">Step 2: Warm-up: one place versus the whole world (8 min)</a></li>
+  <li><a href="#step-3-map-body-size-8-min" id="toc-step-3-map-body-size-8-min" class="nav-link" data-scroll-target="#step-3-map-body-size-8-min">Step 3: Map body size (8 min)</a></li>
+  <li><a href="#step-4-test-bergmanns-rule-8-min" id="toc-step-4-test-bergmanns-rule-8-min" class="nav-link" data-scroll-target="#step-4-test-bergmanns-rule-8-min">Step 4: Test Bergmann’s rule (8 min)</a></li>
+  <li><a href="#step-5-change-the-grid-size-8-min" id="toc-step-5-change-the-grid-size-8-min" class="nav-link" data-scroll-target="#step-5-change-the-grid-size-8-min">Step 5: Change the grid size (8 min)</a></li>
+  <li><a href="#step-6-are-neighbouring-cells-independent-8-min" id="toc-step-6-are-neighbouring-cells-independent-8-min" class="nav-link" data-scroll-target="#step-6-are-neighbouring-cells-independent-8-min">Step 6: Are neighbouring cells independent? (8 min)</a></li>
+  <li><a href="#step-7-account-for-spatial-autocorrelation-8-min" id="toc-step-7-account-for-spatial-autocorrelation-8-min" class="nav-link" data-scroll-target="#step-7-account-for-spatial-autocorrelation-8-min">Step 7: Account for spatial autocorrelation (8 min)</a></li>
+  <li><a href="#step-8-where-are-the-data-weakest-5-min" id="toc-step-8-where-are-the-data-weakest-5-min" class="nav-link" data-scroll-target="#step-8-where-are-the-data-weakest-5-min">Step 8: Where are the data weakest? (5 min)</a></li>
+  <li><a href="#step-9-compare-species-instead-of-places-7-min" id="toc-step-9-compare-species-instead-of-places-7-min" class="nav-link" data-scroll-target="#step-9-compare-species-instead-of-places-7-min">Step 9: Compare species instead of places (7 min)</a></li>
+  <li><a href="#compare-across-groups-25-min" id="toc-compare-across-groups-25-min" class="nav-link" data-scroll-target="#compare-across-groups-25-min">Compare across groups (25 min)</a></li>
+  <li><a href="#teaching-with-this-exercise-10-min" id="toc-teaching-with-this-exercise-10-min" class="nav-link" data-scroll-target="#teaching-with-this-exercise-10-min">Teaching with this exercise (10 min)</a></li>
+  <li><a href="#take-it-home" id="toc-take-it-home" class="nav-link" data-scroll-target="#take-it-home">Take it home</a></li>
   </ul>
 </nav>
     </div>
@@ -2207,8 +2215,8 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>In this session you will follow the full workflow of a macroecological study, using data that have already been collected by others: where species occur, what their traits are, and what the environment is like. You will put these on a grid, map a trait, and test whether it is related to climate.</p>
-<p>All code runs in your browser. Click <strong>Run Code</strong> on each cell, and wait for the first cell to finish loading before moving on.</p>
+<p>Do larger animals live in colder places? This is <strong>Bergmann’s rule</strong>, one of the oldest patterns in ecology. In this session you will test it for the world’s amphibians, birds, mammals or reptiles, using a published database of more than 33,000 species.</p>
+<p>You won’t need to write code. At each step you make a scientific choice, such as which animals, which grid size or which model, run it, and see what changes.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -2219,109 +2227,325 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The answer you get can depend on how you set up the analysis: the size of the grid, how you handle neighbouring cells, and where the data came from.</p>
+<p>The answer to a macroecological question can depend on how you ask it: which group, which scale, and how you deal with the fact that nearby places, and related species, are not independent.</p>
 </div>
 </div>
 </section>
-<section id="the-workflow" class="level2">
-<h2 class="anchored" data-anchor-id="the-workflow">The workflow</h2>
-<ol type="1">
-<li><strong>Predict.</strong> Write down what you expect before running anything.</li>
-<li><strong>Distribution data.</strong> Load where each species has been recorded.</li>
-<li><strong>Trait data.</strong> Join a trait, such as body mass, to each species.</li>
-<li><strong>Grid.</strong> Summarise species and traits per grid cell.</li>
-<li><strong>Environment.</strong> Join climate values to each cell.</li>
-<li><strong>Correlate.</strong> Test the relationship between the trait and climate.</li>
-<li><strong>Check.</strong> Repeat at a second grid size, test for spatial autocorrelation, and map how well each cell was sampled.</li>
-</ol>
+<section id="learning-goals" class="level2">
+<h2 class="anchored" data-anchor-id="learning-goals">Learning goals</h2>
+<p>By the end of this session, you will be able to:</p>
+<ul>
+<li>Describe the workflow of a macroecological study, from species ranges to a tested pattern</li>
+<li>Explain how grid size can change a result</li>
+<li>Detect spatial autocorrelation and account for it in a model</li>
+<li>Recognise data gaps in a real dataset</li>
+</ul>
 </section>
-<section id="step-0-test-that-r-runs-in-your-browser" class="level2">
-<h2 class="anchored" data-anchor-id="step-0-test-that-r-runs-in-your-browser">Step 0: Test that R runs in your browser</h2>
-<div id="qwebr-insertion-location-1"></div>
-<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
-<p>If you see <code>2</code>, you are ready.</p>
-</section>
-<section id="step-1-your-prediction" class="level2">
-<h2 class="anchored" data-anchor-id="step-1-your-prediction">Step 1: Your prediction</h2>
+<section id="how-this-page-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-this-page-works">How this page works</h2>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Write it down
+<span class="screen-reader-only">Tip</span>Three ways to use this page
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Before looking at the data, write one sentence: what do you expect the relationship between body size and temperature to be, and why?</p>
-</div>
-</div>
-</section>
-<section id="steps-27" class="level2">
-<h2 class="anchored" data-anchor-id="steps-27">Steps 2–7</h2>
-<p><em>Exercise code and data will be added here.</em></p>
-</section>
-<section id="methods-in-focus" class="level2">
-<h2 class="anchored" data-anchor-id="methods-in-focus">Methods in focus</h2>
 <ul>
-<li><strong>Using existing data.</strong> Occurrence records, range maps, trait databases and climate layers are collected for other purposes. Each has gaps and biases.</li>
-<li><strong>Gridding.</strong> Choosing a cell size is choosing a grain. There is no single correct size.</li>
-<li><strong>Spatial autocorrelation.</strong> Neighbouring cells tend to be similar, so they are not independent data points. Ignoring this can make a relationship look stronger than it is. Moran’s I measures how similar neighbouring values are.</li>
-<li><strong>Sampling effort.</strong> Some places have many more records than others. A map of record counts shows where results are least reliable.</li>
+<li><strong>Explore:</strong> click <strong>Run Code</strong> on each box. Change the words or numbers in quotes where the box says so, and run again.</li>
+<li><strong>Look inside:</strong> every box calls a short function. To see how it works, open the <a href="session3_helpers.R">helper functions</a>.</li>
+<li><strong>Take it home:</strong> download the <a href="#take-it-home">data and code</a> to run everything in RStudio.</li>
+</ul>
+</div>
+</div>
+<p>The first box takes a little while to load, because R is starting in your browser. After that, most boxes run in a few seconds.</p>
+</section>
+<section id="step-0-check-that-r-is-running-2-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-0-check-that-r-is-running-2-min">Step 0: Check that R is running (2 min)</h2>
+<div id="qwebr-insertion-location-1"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<div id="qwebr-insertion-location-2"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<p>If you see a number above 33,000, you’re ready.</p>
+</section>
+<section id="why-an-equal-area-grid-5-min" class="level2">
+<h2 class="anchored" data-anchor-id="why-an-equal-area-grid-5-min">Why an equal-area grid? (5 min)</h2>
+<p>To compare places, every grid cell should cover the same area. A grid of 1° × 1° squares doesn’t: lines of longitude get closer together towards the poles. Run this to see the area of a 1° × 1° cell at different latitudes.</p>
+<div id="qwebr-insertion-location-3"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<p>A cell at 60° covers about half the area of one at the equator, so it would hold fewer species just because it is smaller. The data here use an <strong>equal-area grid</strong> (the Behrmann projection), where every cell covers the same area, about 110 × 110 km at the equator. All maps on this page are drawn in that projection.</p>
+</section>
+<section id="step-1-choose-your-animals-and-predict-8-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-1-choose-your-animals-and-predict-8-min">Step 1: Choose your animals and predict (8 min)</h2>
+<p>Each group takes one class of animals. Type your group’s choice between the quotes: <code>"Amphibians"</code>, <code>"Birds"</code>, <code>"Mammals"</code> or <code>"Reptiles"</code>.</p>
+<div id="qwebr-insertion-location-4"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Before you go on: write down a prediction
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Will your animals be larger, on average, in colder places? Will the pattern be strong or weak? Write one sentence with your reasoning.</p>
+</div>
+</div>
+</section>
+<section id="step-2-warm-up-one-place-versus-the-whole-world-8-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-2-warm-up-one-place-versus-the-whole-world-8-min">Step 2: Warm-up: one place versus the whole world (8 min)</h2>
+<p>Brown and Maurer (1989) found that the body-size distribution of a whole continent looked different from that of a single community. Compare the world’s species with those in one 110 km grid cell. Try <code>"Bengaluru"</code>, <code>"Manaus (Amazon)"</code> or <code>"London"</code>.</p>
+<div id="qwebr-insertion-location-5"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<ul>
+<li>What is missing from the local community compared with the world?</li>
+<li>Does the shape change between places?</li>
 </ul>
 </section>
-<section id="discussion" class="level2">
-<h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
-<ol type="1">
-<li>Did the result match your prediction?</li>
-<li>Did the result change when you changed the grid size? Why?</li>
-<li>Where on the map is the data weakest, and how might that affect the result?</li>
-<li>Which part of this workflow could your students do in one class?</li>
-</ol>
+<section id="step-3-map-body-size-8-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-3-map-body-size-8-min">Step 3: Map body size (8 min)</h2>
+<p>The data come from the range maps of every species, overlaid on the grid. For each cell, we take the average body mass of all species of your group that occur there. Grey cells have too few species of your group to calculate an average.</p>
+<div id="qwebr-insertion-location-6"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<ul>
+<li>Where are the cells with the largest average body size?</li>
+<li>Does it look like a gradient from the equator to the poles?</li>
+</ul>
+<p>Each colour holds the same number of cells, so the map shows where a cell ranks relative to others, not how big the differences are.</p>
 </section>
-<section id="teaching-kit" class="level2">
-<h2 class="anchored" data-anchor-id="teaching-kit">Teaching kit</h2>
-<p><strong>Key terms</strong></p>
+<section id="step-4-test-bergmanns-rule-8-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-4-test-bergmanns-rule-8-min">Step 4: Test Bergmann’s rule (8 min)</h2>
+<p>Plot average body mass against distance from the equator. The correlation, <em>r</em>, runs from −1 to 1. Positive values mean larger animals further from the equator.</p>
+<p>With thousands of grid cells, points would pile on top of each other. This <strong>hexbin plot</strong> counts how many cells fall in each hexagon instead: darker hexagons hold more cells.</p>
+<div id="qwebr-insertion-location-7"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Record your result
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Write down <em>r</em> for your group. Did it match your prediction?</p>
+</div>
+</div>
+</section>
+<section id="step-5-change-the-grid-size-8-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-5-change-the-grid-size-8-min">Step 5: Change the grid size (8 min)</h2>
+<p>In Session 1 we saw that grain can change a pattern. Here the same data are summarised at 110, 220, 440 and 880 km.</p>
+<div id="qwebr-insertion-location-8"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<ul>
+<li>Does <em>r</em> get stronger or weaker with larger cells? Why might that be?</li>
+<li>You can also map a coarser grid: change <code>110</code> to <code>440</code> in Step 3 and run it again.</li>
+</ul>
+</section>
+<section id="step-6-are-neighbouring-cells-independent-8-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-6-are-neighbouring-cells-independent-8-min">Step 6: Are neighbouring cells independent? (8 min)</h2>
+<p>A correlation assumes each data point is independent. But neighbouring grid cells share many of the same species, so they are similar for reasons that have nothing to do with latitude. This is <strong>spatial autocorrelation</strong>.</p>
+<p>The map shows what latitude does <em>not</em> explain (the residuals): green where animals are larger than latitude predicts, purple where they are smaller. <strong>Moran’s I</strong> measures how similar neighbouring cells are: near 0 means no spatial pattern, near 1 means strong clustering. This step uses 440 km cells to keep it fast.</p>
+<div id="qwebr-insertion-location-9"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<ul>
+<li>Are the residuals clustered on the map?</li>
+<li>What does this mean for how much we can trust the result from Step 4?</li>
+</ul>
+</section>
+<section id="step-7-account-for-spatial-autocorrelation-8-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-7-account-for-spatial-autocorrelation-8-min">Step 7: Account for spatial autocorrelation (8 min)</h2>
+<p>A <strong>spatial error model</strong> runs the same regression but allows neighbouring cells to share variation that latitude doesn’t explain. Compare it with the ordinary regression.</p>
+<div id="qwebr-insertion-location-10"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<ul>
+<li>Does the slope change? Does the pattern survive?</li>
+<li>How much does the p-value change? What does that tell you about the ordinary regression?</li>
+<li>Is there still spatial autocorrelation left in the residuals?</li>
+</ul>
+<p>This box may take a little longer the first time, as it installs a package.</p>
+</section>
+<section id="step-8-where-are-the-data-weakest-5-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-8-where-are-the-data-weakest-5-min">Step 8: Where are the data weakest? (5 min)</h2>
+<p>Not every body mass in the database was measured. Many were estimated from close relatives. This map shows the share of estimated values in each cell.</p>
+<div id="qwebr-insertion-location-11"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<ul>
+<li>Which regions rely most on estimated values?</li>
+<li>How could this affect the results? (We return to data gaps in Session 4.)</li>
+</ul>
+</section>
+<section id="step-9-compare-species-instead-of-places-7-min" class="level2">
+<h2 class="anchored" data-anchor-id="step-9-compare-species-instead-of-places-7-min">Step 9: Compare species instead of places (7 min)</h2>
+<p>So far we have compared <strong>grid cells</strong>. Now compare <strong>species</strong> directly: each point is one species, plotted by the average temperature across its range. Here, Bergmann’s rule predicts a <em>negative</em> correlation: smaller species in warmer places.</p>
+<div id="qwebr-insertion-location-12"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+<ul>
+<li>Is the pattern as clear as at the grid level?</li>
+<li>Why might comparing places and comparing species give different answers? (Think back to the ecological fallacy in Session 2.)</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>To be continued in Session 4
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Species are not independent either: closely related species tend to have similar body sizes and live in similar places. In Session 4 we return to this comparison and account for shared ancestry using a phylogeny.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>If the code won’t run: expected results
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>These are the results for birds, except Step 5 (reptiles) and Step 8 (amphibians).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/session3/step2_distribution.png" class="img-fluid figure-img"></p>
+<figcaption>Step 2: world versus Bengaluru</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/session3/step3_map.png" class="img-fluid figure-img"></p>
+<figcaption>Step 3: average body mass per cell</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/session3/step4_bergmann.png" class="img-fluid figure-img"></p>
+<figcaption>Step 4: body mass against distance from the equator</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/session3/step5_grains.png" class="img-fluid figure-img"></p>
+<figcaption>Step 5: reptiles at four grid sizes</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/session3/step6_moran.png" class="img-fluid figure-img"></p>
+<figcaption>Step 6: residuals and Moran’s I</figcaption>
+</figure>
+</div>
+<p><strong>Step 7 (birds, 440 km):</strong> the ordinary regression gives a slope of 0.0066 (p = 2 × 10⁻⁹⁴) and Moran’s I in the residuals of 0.76. The spatial error model gives a slope of 0.0063 (p = 9 × 10⁻¹²) and Moran’s I of 0.08.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/session3/step8_gaps.png" class="img-fluid figure-img"></p>
+<figcaption>Step 8: estimated body masses, amphibians</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/session3/step9_species.png" class="img-fluid figure-img"></p>
+<figcaption>Step 9: the species-level comparison</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="compare-across-groups-25-min" class="level2">
+<h2 class="anchored" data-anchor-id="compare-across-groups-25-min">Compare across groups (25 min)</h2>
+<p>Each group reports its results in the shared table:</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Term</th>
-<th>Meaning</th>
+<th>Group</th>
+<th>Prediction</th>
+<th><em>r</em> at 110 km</th>
+<th><em>r</em> at 880 km</th>
+<th>Moran’s I: before → after</th>
+<th><em>r</em> for species</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Occurrence record</td>
-<td>A record of a species at a place and time</td>
+<td>Amphibians</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr class="even">
-<td>Trait</td>
-<td>A measurable property of a species, such as body mass</td>
+<td>Birds</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>Spatial autocorrelation</td>
-<td>The tendency for nearby places to have similar values</td>
+<td>Mammals</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr class="even">
-<td>Moran’s I</td>
-<td>A measure of spatial autocorrelation</td>
-</tr>
-<tr class="odd">
-<td>Sampling bias</td>
-<td>Uneven effort in where data were collected</td>
+<td>Reptiles</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Offline activity (no computers)</strong></p>
-<p>Give groups a printed grid map with species records and a table of body masses. Each group calculates the average body mass for a few cells, then compares cells in the north and south of the map.</p>
+<p><strong>Discussion</strong></p>
+<ol type="1">
+<li>Bergmann’s rule was described for warm-blooded animals. Do birds and mammals differ from amphibians and reptiles? What could explain it?</li>
+<li>Which choice changed the answer most: the group, the grid size, the model, or comparing species instead of places?</li>
+<li>Is Bergmann’s rule a law, or a contingent rule (Session 2)?</li>
+</ol>
 </section>
-<section id="data-sources" class="level2">
-<h2 class="anchored" data-anchor-id="data-sources">Data sources</h2>
-<p><em>Details of the datasets used will be added here.</em></p>
+<section id="teaching-with-this-exercise-10-min" class="level2">
+<h2 class="anchored" data-anchor-id="teaching-with-this-exercise-10-min">Teaching with this exercise (10 min)</h2>
+<ul>
+<li><strong>One class period:</strong> use Steps 1, 3 and 4 with one group of animals, and finish with the prediction discussion.</li>
+<li><strong>Two class periods:</strong> add Steps 5 to 7, and have student groups take different classes of animals.</li>
+<li><strong>Offline version:</strong> print the map from Step 3 and the plot from Step 4. Students describe the pattern, propose explanations, and suggest what else they would need to test them.</li>
+</ul>
+</section>
+<section id="take-it-home" class="level2">
+<h2 class="anchored" data-anchor-id="take-it-home">Take it home</h2>
+<ul>
+<li><strong>Data for the exercise:</strong> <a href="data/grid_summary.csv">grid_summary.csv</a>, <a href="data/species_traits.csv">species_traits.csv</a>, <a href="data/local_assemblages.csv">local_assemblages.csv</a></li>
+<li><strong>Helper functions:</strong> <a href="session3_helpers.R">session3_helpers.R</a>. Put it in the same folder as a <code>data</code> folder containing the three files, then run <code>source("session3_helpers.R")</code> in RStudio.</li>
+<li><strong>How the data were made:</strong> <a href="prepare_data.R">prepare_data.R</a> builds the three files from the original database.</li>
+</ul>
+<p><strong>Data source.</strong> All data come from the TetrapodTraits database, shared under a <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence:</p>
+<ul>
+<li>Moura, M. R., et al.&nbsp;(2024). A phylogeny-informed characterisation of global tetrapod traits addresses data gaps and biases. <em>PLOS Biology</em>, 22, e3002658. <a href="https://doi.org/10.1371/journal.pbio.3002658">doi:10.1371/journal.pbio.3002658</a></li>
+</ul>
+<p>Body masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg). Marine-only species, humans and domestic species are excluded. Only grid cells that are mostly land, with at least five species, are used, and Antarctica is left out.</p>
 
 
 </section>

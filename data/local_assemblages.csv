@@ -1,0 +1,1756 @@
+place,group,species,log_mass
+London,Birds,Accipiter gentilis,3.179
+London,Birds,Acrocephalus schoenobaenus,1.073
+London,Birds,Acrocephalus scirpaceus,1.09
+London,Birds,Actitis hypoleucos,1.681
+London,Birds,Aegithalos caudatus,0.934
+London,Birds,Aix galericulata,2.699
+London,Birds,Alauda arvensis,1.74
+London,Birds,Alcedo atthis,1.663
+London,Amphibians,Alytes obstetricans,1.127
+London,Birds,Anas clypeata,3
+London,Birds,Anas crecca,2.534
+London,Birds,Anas platyrhynchos,3.199
+London,Birds,Anas querquedula,2.513
+London,Birds,Anas strepera,2.962
+London,Reptiles,Anguis fragilis,1.902
+London,Birds,Anser anser,3.519
+London,Birds,Anthus pratensis,1.265
+London,Birds,Anthus trivialis,1.368
+London,Mammals,Apodemus flavicollis,1.699
+London,Mammals,Apodemus sylvaticus,1.591
+London,Birds,Apus apus,1.716
+London,Birds,Ardea cinerea,3.322
+London,Mammals,Arvicola amphibius,2.431
+London,Birds,Asio flammeus,2.699
+London,Birds,Asio otus,2.472
+London,Birds,Athene noctua,2.228
+London,Birds,Aythya ferina,2.915
+London,Birds,Aythya fuligula,2.846
+London,Mammals,Barbastella barbastellus,1.13
+London,Birds,Botaurus stellaris,3.279
+London,Amphibians,Bufo bufo,2.217
+London,Birds,Burhinus oedicnemus,2.662
+London,Birds,Buteo buteo,2.88
+London,Mammals,Capreolus capreolus,4.544
+London,Birds,Caprimulgus europaeus,2.004
+London,Birds,Carduelis cannabina,1.291
+London,Birds,Carduelis carduelis,1.204
+London,Birds,Carduelis chloris,1.415
+London,Birds,Carduelis flavirostris,1.188
+London,Birds,Carduelis spinus,1.122
+London,Birds,Cepphus grylle,2.74
+London,Birds,Certhia familiaris,0.954
+London,Mammals,Cervus elaphus,5.398
+London,Birds,Cettia cetti,1.255
+London,Birds,Charadrius dubius,1.588
+London,Birds,Charadrius hiaticula,1.875
+London,Birds,Chrysolophus amherstiae,2.865
+London,Birds,Chrysolophus pictus,2.744
+London,Birds,Circus aeruginosus,2.848
+London,Birds,Circus pygargus,2.492
+London,Birds,Columba livia,2.55
+London,Birds,Columba oenas,2.464
+London,Birds,Columba palumbus,2.69
+London,Birds,Corvus corax,3.193
+London,Birds,Corvus corone,2.813
+London,Birds,Corvus frugilegus,2.725
+London,Birds,Corvus monedula,2.423
+London,Birds,Coturnix coturnix,1.984
+London,Birds,Cuculus canorus,2.061
+London,Birds,Cygnus olor,4.176
+London,Mammals,Dama dama,5.176
+London,Birds,Delichon urbicum,1.161
+London,Birds,Dendrocopos minor,1.297
+London,Reptiles,Dermochelys coriacea,5.81
+London,Birds,Emberiza citrinella,1.491
+London,Birds,Emberiza schoeniclus,1.342
+London,Amphibians,Epidalea calamita,1.729
+London,Mammals,Eptesicus serotinus,1.519
+London,Mammals,Erinaceus europaeus,3.301
+London,Birds,Erithacus rubecula,1.248
+London,Birds,Falco columbarius,2.275
+London,Birds,Falco peregrinus,3.176
+London,Birds,Falco subbuteo,2.318
+London,Birds,Falco tinnunculus,2.263
+London,Birds,Ficedula hypoleuca,1.14
+London,Birds,Fringilla coelebs,1.398
+London,Birds,Fulica atra,2.856
+London,Birds,Fulmarus glacialis,2.787
+London,Birds,Gallinago gallinago,2.053
+London,Birds,Gallinula chloropus,2.531
+London,Birds,Garrulus glandarius,2.272
+London,Mammals,Glis glis,2.398
+London,Birds,Haematopus ostralegus,2.721
+London,Mammals,Halichoerus grypus,5.491
+London,Birds,Hirundo rustica,1.23
+London,Reptiles,Lacerta agilis,1.526
+London,Birds,Lagopus lagopus,2.9
+London,Birds,Larus argentatus,3.176
+London,Birds,Larus canus,2.615
+London,Birds,Larus fuscus,2.882
+London,Birds,Larus melanocephalus,2.408
+London,Birds,Larus ridibundus,2.512
+London,Mammals,Lepus europaeus,3.845
+London,Birds,Limosa limosa,2.46
+London,Amphibians,Lissotriton helveticus,0.255
+London,Amphibians,Lissotriton vulgaris,0.531
+London,Birds,Locustella luscinioides,1.143
+London,Birds,Locustella naevia,1.255
+London,Birds,Loxia curvirostra,1.602
+London,Birds,Lullula arborea,1.544
+London,Birds,Luscinia megarhynchos,1.38
+London,Mammals,Lutra lutra,4.176
+London,Mammals,Meles meles,4.238
+London,Mammals,Micromys minutus,1.114
+London,Mammals,Microtus agrestis,1.778
+London,Birds,Miliaria calandra,1.699
+London,Birds,Milvus milvus,3.03
+London,Birds,Motacilla alba,1.379
+London,Birds,Motacilla cinerea,1.342
+London,Birds,Motacilla flava,1.247
+London,Mammals,Muntiacus reevesi,4.342
+London,Mammals,Mus musculus,1.301
+London,Mammals,Muscardinus avellanarius,1.633
+London,Birds,Muscicapa striata,1.201
+London,Mammals,Mustela erminea,2.648
+London,Mammals,Mustela nivalis,2.301
+London,Mammals,Mustela putorius,3.23
+London,Mammals,Myodes glareolus,1.602
+London,Mammals,Myotis bechsteinii,1.146
+London,Mammals,Myotis brandtii,0.845
+London,Mammals,Myotis mystacinus,0.903
+London,Mammals,Myotis nattereri,1.079
+London,Reptiles,Natrix natrix,3.447
+London,Mammals,Neomys fodiens,1.243
+London,Mammals,Nyctalus leisleri,1.301
+London,Mammals,Nyctalus noctula,1.602
+London,Birds,Oenanthe oenanthe,1.447
+London,Mammals,Oryctolagus cuniculus,3.398
+London,Birds,Oxyura jamaicensis,2.784
+London,Birds,Panurus biarmicus,1.141
+London,Birds,Parus ater,0.964
+London,Birds,Parus caeruleus,1.045
+London,Birds,Parus major,1.342
+London,Birds,Parus montanus,1.045
+London,Birds,Parus palustris,1.047
+London,Birds,Passer domesticus,1.602
+London,Birds,Passer montanus,1.447
+London,Birds,Perdix perdix,2.778
+London,Birds,Pernis apivorus,2.878
+London,Birds,Phalacrocorax carbo,3.362
+London,Birds,Phasianus colchicus,3.079
+London,Birds,Philomachus pugnax,2.405
+London,Mammals,Phoca vitulina,5.176
+London,Birds,Phoenicurus ochruros,1.301
+London,Birds,Phoenicurus phoenicurus,1.164
+London,Birds,Phylloscopus collybita,1.079
+London,Birds,Phylloscopus sibilatrix,0.964
+London,Birds,Phylloscopus trochilus,0.94
+London,Birds,Pica pica,2.439
+London,Birds,Picus viridis,2.246
+London,Mammals,Pipistrellus nathusii,1.19
+London,Mammals,Pipistrellus pipistrellus,0.929
+London,Mammals,Pipistrellus pygmaeus,0.756
+London,Mammals,Plecotus auritus,1.079
+London,Birds,Podiceps cristatus,3.173
+London,Birds,Porzana porzana,1.94
+London,Birds,Prunella modularis,1.279
+London,Birds,Psittacula krameri,2.143
+London,Birds,Pyrrhula pyrrhula,1.477
+London,Birds,Rallus aquaticus,2.044
+London,Amphibians,Rana temporaria,1.82
+London,Mammals,Rattus norvegicus,2.716
+London,Birds,Recurvirostra avosetta,2.599
+London,Birds,Regulus ignicapilla,0.748
+London,Birds,Regulus regulus,0.744
+London,Birds,Riparia riparia,1.146
+London,Birds,Saxicola rubetra,1.22
+London,Birds,Saxicola torquatus,1.23
+London,Birds,Scolopax rusticola,2.623
+London,Birds,Sitta europaea,1.309
+London,Birds,Somateria mollissima,3.314
+London,Mammals,Sorex araneus,1.146
+London,Mammals,Sorex minutus,0.799
+London,Birds,Sterna albifrons,1.756
+London,Birds,Sterna dougallii,2.049
+London,Birds,Sterna hirundo,2.114
+London,Birds,Sterna paradisaea,2.041
+London,Birds,Sterna sandvicensis,2.301
+London,Birds,Streptopelia turtur,2.176
+London,Birds,Strix aluco,2.743
+London,Birds,Sturnus vulgaris,2.021
+London,Birds,Sylvia atricapilla,1.322
+London,Birds,Sylvia borin,1.26
+London,Birds,Sylvia communis,1.38
+London,Birds,Sylvia curruca,1.058
+London,Birds,Sylvia undata,1.033
+London,Birds,Tachybaptus ruficollis,2.382
+London,Birds,Tadorna tadorna,3.059
+London,Mammals,Talpa europaea,2.107
+London,Birds,Tetrao tetrix,3.029
+London,Birds,Tringa totanus,2.111
+London,Amphibians,Triturus cristatus,1.176
+London,Birds,Troglodytes troglodytes,1.041
+London,Birds,Turdus merula,2.173
+London,Birds,Turdus philomelos,1.831
+London,Birds,Turdus viscivorus,2.07
+London,Birds,Tyto alba,2.845
+London,Birds,Vanellus vanellus,2.447
+London,Reptiles,Vipera berus,2.357
+London,Mammals,Vulpes vulpes,4
+London,Reptiles,Zootoca vivipara,1.025
+Bengaluru,Birds,Accipiter badius,2.118
+Bengaluru,Birds,Accipiter trivirgatus,2.423
+Bengaluru,Birds,Accipiter virgatus,2.068
+Bengaluru,Birds,Acridotheres fuscus,1.918
+Bengaluru,Birds,Acridotheres tristis,2.155
+Bengaluru,Birds,Acrocephalus stentoreus,1.384
+Bengaluru,Birds,Aegithina tiphia,1.13
+Bengaluru,Reptiles,Ahaetulla nasuta,2.833
+Bengaluru,Birds,Alauda gulgula,1.42
+Bengaluru,Birds,Alcedo atthis,1.663
+Bengaluru,Birds,Alcippe poioicephala,1.316
+Bengaluru,Birds,Amaurornis akool,2.119
+Bengaluru,Birds,Amaurornis phoenicurus,2.516
+Bengaluru,Birds,Ammomanes phoenicura,1.408
+Bengaluru,Reptiles,Amphiesma stolatum,2.133
+Bengaluru,Birds,Anas poecilorhyncha,3
+Bengaluru,Birds,Anastomus oscitans,3.201
+Bengaluru,Mammals,Anathana ellioti,2.204
+Bengaluru,Birds,Anhinga melanogaster,3.17
+Bengaluru,Birds,Anthus rufulus,1.31
+Bengaluru,Birds,Anthus similis,1.403
+Bengaluru,Mammals,Antilope cervicapra,4.574
+Bengaluru,Mammals,Aonyx cinerea,3.602
+Bengaluru,Birds,Apus affinis,1.354
+Bengaluru,Birds,Aquila fasciatus,3.287
+Bengaluru,Birds,Aquila hastata,3.133
+Bengaluru,Birds,Aquila rapax,3.349
+Bengaluru,Birds,Ardea cinerea,3.322
+Bengaluru,Birds,Ardea purpurea,3.027
+Bengaluru,Birds,Ardeola grayii,2.403
+Bengaluru,Reptiles,Argyrogena fasciolata,2.397
+Bengaluru,Birds,Artamus fuscus,1.6
+Bengaluru,Birds,Athene brama,2.049
+Bengaluru,Reptiles,Atretium schistosum,2.453
+Bengaluru,Birds,Aviceda jerdoni,2.56
+Bengaluru,Mammals,Axis axis,4.875
+Bengaluru,Mammals,Bandicota bengalensis,2.602
+Bengaluru,Mammals,Bandicota indica,3
+Bengaluru,Reptiles,Boiga forsteni,2.994
+Bengaluru,Reptiles,Boiga trigonata,2.315
+Bengaluru,Mammals,Bos gaurus,5.954
+Bengaluru,Mammals,Boselaphus tragocamelus,5.486
+Bengaluru,Birds,Bubo bengalensis,3.041
+Bengaluru,Birds,Bubo coromandus,3.176
+Bengaluru,Birds,Bubulcus ibis,2.591
+Bengaluru,Birds,Buceros bicornis,3.531
+Bengaluru,Reptiles,Bungarus caeruleus,2.987
+Bengaluru,Birds,Burhinus oedicnemus,2.662
+Bengaluru,Birds,Butastur teesa,2.512
+Bengaluru,Birds,Butorides striata,2.304
+Bengaluru,Birds,Cacomantis passerinus,1.403
+Bengaluru,Birds,Cacomantis sonneratii,1.568
+Bengaluru,Reptiles,Calliophis melanurus,1.305
+Bengaluru,Reptiles,Calotes rouxii,1.262
+Bengaluru,Reptiles,Calotes versicolor,2.071
+Bengaluru,Mammals,Canis aureus,4.176
+Bengaluru,Mammals,Canis lupus,4.699
+Bengaluru,Birds,Caprimulgus affinis,1.769
+Bengaluru,Birds,Caprimulgus asiaticus,1.623
+Bengaluru,Birds,Caprimulgus indicus,2.029
+Bengaluru,Birds,Casmerodius albus,3.176
+Bengaluru,Birds,Celeus brachyurus,2.057
+Bengaluru,Birds,Centropus bengalensis,2.173
+Bengaluru,Birds,Centropus sinensis,2.428
+Bengaluru,Birds,Ceryle rudis,2.041
+Bengaluru,Mammals,Chaerephon plicatus,1.491
+Bengaluru,Birds,Chalcophaps indica,2.204
+Bengaluru,Reptiles,Chamaeleo zeylanicus,2.358
+Bengaluru,Birds,Charadrius dubius,1.588
+Bengaluru,Reptiles,Chitra indica,5.079
+Bengaluru,Birds,Chloropsis aurifrons,1.509
+Bengaluru,Birds,Chloropsis jerdoni,1.389
+Bengaluru,Birds,Chrysocolaptes festivus,2.328
+Bengaluru,Birds,Chrysomma sinense,1.235
+Bengaluru,Reptiles,Chrysopelea ornata,2.686
+Bengaluru,Birds,Ciconia episcopus,3.314
+Bengaluru,Birds,Circaetus gallicus,3.23
+Bengaluru,Birds,Cisticola exilis,0.848
+Bengaluru,Birds,Cisticola juncidis,1.079
+Bengaluru,Birds,Clamator jacobinus,1.9
+Bengaluru,Reptiles,Cnemaspis jerdonii,0.279
+Bengaluru,Reptiles,Cnemaspis mysoriensis,-0.155
+Bengaluru,Reptiles,Cnemaspis tropidogaster,0.785
+Bengaluru,Reptiles,Coelognathus helena,2.641
+Bengaluru,Reptiles,Coelognathus radiatus,2.987
+Bengaluru,Birds,Columba livia,2.55
+Bengaluru,Birds,Copsychus saularis,1.623
+Bengaluru,Birds,Coracias benghalensis,2.197
+Bengaluru,Birds,Coracina macei,2.021
+Bengaluru,Birds,Coracina melanoptera,1.468
+Bengaluru,Birds,Corvus macrorhynchos,2.71
+Bengaluru,Birds,Corvus splendens,2.569
+Bengaluru,Birds,Coturnix chinensis,1.681
+Bengaluru,Birds,Coturnix coromandelica,1.868
+Bengaluru,Mammals,Cremnomys cutchicus,1.777
+Bengaluru,Reptiles,Crocodylus palustris,5.29
+Bengaluru,Reptiles,Crocodylus porosus,6
+Bengaluru,Birds,Cuculus micropterus,1.948
+Bengaluru,Birds,Cuculus varius,2.017
+Bengaluru,Birds,Culicicapa ceylonensis,1.041
+Bengaluru,Mammals,Cuon alpinus,4.301
+Bengaluru,Birds,Cursorius coromandelicus,2.076
+Bengaluru,Mammals,Cynopterus brachyotis,1.875
+Bengaluru,Mammals,Cynopterus sphinx,1.756
+Bengaluru,Birds,Cyornis tickelliae,1.21
+Bengaluru,Birds,Cypsiurus balasiensis,0.96
+Bengaluru,Reptiles,Cyrtodactylus collegalensis,0.568
+Bengaluru,Reptiles,Daboia russelii,3.494
+Bengaluru,Reptiles,Dendrelaphis bifrenalis,1.953
+Bengaluru,Reptiles,Dendrelaphis tristis,2.648
+Bengaluru,Birds,Dendrocitta leucogastra,1.997
+Bengaluru,Birds,Dendrocitta vagabunda,2.114
+Bengaluru,Birds,Dendrocopos mahrattensis,1.535
+Bengaluru,Birds,Dendrocopos nanus,1.208
+Bengaluru,Birds,Dendrocygna bicolor,2.879
+Bengaluru,Birds,Dendrocygna javanica,2.716
+Bengaluru,Birds,Dicaeum agile,0.954
+Bengaluru,Birds,Dicaeum erythrorhynchos,0.799
+Bengaluru,Birds,Dicrurus aeneus,1.415
+Bengaluru,Birds,Dicrurus caerulescens,1.602
+Bengaluru,Birds,Dicrurus macrocercus,1.778
+Bengaluru,Birds,Dinopium benghalense,2.124
+Bengaluru,Reptiles,Draco dussumieri,0.94
+Bengaluru,Reptiles,Dryocalamus nympha,1.378
+Bengaluru,Birds,Ducula aenea,2.736
+Bengaluru,Birds,Ducula badia,2.687
+Bengaluru,Birds,Dumetia hyperythra,1.111
+Bengaluru,Amphibians,Duttaphrynus melanostictus,2.293
+Bengaluru,Amphibians,Duttaphrynus scaber,0.706
+Bengaluru,Amphibians,Duttaphrynus stomaticus,1.568
+Bengaluru,Reptiles,Echis carinatus,2.435
+Bengaluru,Birds,Egretta garzetta,2.805
+Bengaluru,Birds,Elanus caeruleus,2.415
+Bengaluru,Mammals,Elephas maximus,6.699
+Bengaluru,Birds,Ephippiorhynchus asiaticus,3.613
+Bengaluru,Birds,Eremopterix griseus,1.204
+Bengaluru,Reptiles,Eryx conicus,2.682
+Bengaluru,Reptiles,Eryx johnii,2.682
+Bengaluru,Birds,Esacus recurvirostris,2.898
+Bengaluru,Birds,Eudynamys scolopaceus,2.515
+Bengaluru,Amphibians,Euphlyctis cyanophlyctis,1.672
+Bengaluru,Amphibians,Euphlyctis hexadactylus,2.477
+Bengaluru,Reptiles,Eutropis beddomii,0.613
+Bengaluru,Reptiles,Eutropis carinata,1.992
+Bengaluru,Reptiles,Eutropis macularia,0.968
+Bengaluru,Reptiles,Eutropis trivittata,1.589
+Bengaluru,Birds,Falco chicquera,2.318
+Bengaluru,Birds,Falco jugger,2.878
+Bengaluru,Birds,Falco peregrinus,3.176
+Bengaluru,Birds,Falco tinnunculus,2.263
+Bengaluru,Amphibians,Fejervarya limnocharis,1.613
+Bengaluru,Mammals,Felis chaus,4.121
+Bengaluru,Birds,Ficedula nigrorufa,0.971
+Bengaluru,Birds,Francolinus pictus,2.458
+Bengaluru,Birds,Francolinus pondicerianus,2.398
+Bengaluru,Birds,Fulica atra,2.856
+Bengaluru,Mammals,Funambulus palmarum,2.135
+Bengaluru,Birds,Gallicrex cinerea,2.591
+Bengaluru,Birds,Gallinula chloropus,2.531
+Bengaluru,Birds,Gallirallus striatus,2.064
+Bengaluru,Birds,Galloperdix lunulata,2.406
+Bengaluru,Birds,Galloperdix spadicea,2.555
+Bengaluru,Birds,Gallus sonneratii,2.925
+Bengaluru,Birds,Garrulax delesserti,1.892
+Bengaluru,Reptiles,Geochelone elegans,3.431
+Bengaluru,Birds,Glareola lactea,1.6
+Bengaluru,Birds,Glaucidium radiatum,2.004
+Bengaluru,Mammals,Golunda ellioti,1.813
+Bengaluru,Birds,Gorsachius melanolophus,2.615
+Bengaluru,Reptiles,Grypotyphlops acutus,1.188
+Bengaluru,Birds,Gyps bengalensis,3.778
+Bengaluru,Birds,Gyps indicus,3.742
+Bengaluru,Birds,Halcyon pileata,1.924
+Bengaluru,Birds,Halcyon smyrnensis,1.961
+Bengaluru,Birds,Haliaeetus leucogaster,3.451
+Bengaluru,Birds,Haliastur indus,2.723
+Bengaluru,Reptiles,Hemidactylus brookii,1.086
+Bengaluru,Reptiles,Hemidactylus flaviviridis,1.22
+Bengaluru,Reptiles,Hemidactylus frenatus,0.799
+Bengaluru,Reptiles,Hemidactylus giganteus,1.519
+Bengaluru,Reptiles,Hemidactylus graniticolus,1.401
+Bengaluru,Reptiles,Hemidactylus leschenaultii,1.179
+Bengaluru,Reptiles,Hemidactylus platyurus,0.833
+Bengaluru,Reptiles,Hemidactylus reticulatus,0.672
+Bengaluru,Reptiles,Hemidactylus treutleri,0.857
+Bengaluru,Reptiles,Hemiphyllodactylus aurantiacus,0.114
+Bengaluru,Birds,Hemiprocne coronata,1.415
+Bengaluru,Mammals,Herpestes edwardsii,3.114
+Bengaluru,Mammals,Herpestes smithii,3.251
+Bengaluru,Birds,Himantopus himantopus,2.312
+Bengaluru,Mammals,Hipposideros ater,0.924
+Bengaluru,Mammals,Hipposideros fulvus,0.946
+Bengaluru,Mammals,Hipposideros hypophyllus,1.176
+Bengaluru,Mammals,Hipposideros lankadiva,1.719
+Bengaluru,Mammals,Hipposideros speoris,1.018
+Bengaluru,Birds,Hirundapus giganteus,2.104
+Bengaluru,Birds,Hirundo concolor,1.113
+Bengaluru,Birds,Hirundo daurica,1.346
+Bengaluru,Birds,Hirundo smithii,1.093
+Bengaluru,Amphibians,Hoplobatrachus crassus,2.31
+Bengaluru,Amphibians,Hoplobatrachus tigerinus,2.778
+Bengaluru,Mammals,Hyaena hyaena,4.653
+Bengaluru,Birds,Hydrophasianus chirurgus,2.364
+Bengaluru,Amphibians,Hylarana malabarica,1.489
+Bengaluru,Birds,Hypothymis azurea,1.045
+Bengaluru,Mammals,Hystrix indica,4.301
+Bengaluru,Birds,Ichthyophaga ichthyaetus,3.201
+Bengaluru,Birds,Ictinaetus malayensis,3.012
+Bengaluru,Reptiles,Indotyphlops braminus,0.322
+Bengaluru,Reptiles,Indotyphlops khoratensis,-0.097
+Bengaluru,Reptiles,Indotyphlops porrectus,1.053
+Bengaluru,Birds,Ixobrychus cinnamomeus,2.102
+Bengaluru,Birds,Ixobrychus flavicollis,2.507
+Bengaluru,Birds,Ixobrychus sinensis,1.974
+Bengaluru,Amphibians,Kaloula pulchra,1.504
+Bengaluru,Amphibians,Kaloula taprobanica,0.833
+Bengaluru,Birds,Ketupa zeylonensis,3.043
+Bengaluru,Birds,Lanius schach,1.724
+Bengaluru,Birds,Lanius vittatus,1.318
+Bengaluru,Reptiles,Lepidodactylus lugubris,0.477
+Bengaluru,Birds,Leptoptilos javanicus,3.668
+Bengaluru,Mammals,Lepus nigricollis,3.361
+Bengaluru,Reptiles,Liopeltis calamaria,1.079
+Bengaluru,Reptiles,Lissemys punctata,3.845
+Bengaluru,Birds,Lonchura malabarica,1.079
+Bengaluru,Birds,Lonchura malacca,1.1
+Bengaluru,Birds,Lonchura punctulata,1.134
+Bengaluru,Birds,Lonchura striata,1.09
+Bengaluru,Birds,Lophotriorchis kienerii,2.903
+Bengaluru,Birds,Loriculus vernalis,1.553
+Bengaluru,Mammals,Loris lydekkerianus,2.453
+Bengaluru,Mammals,Lutra lutra,4.176
+Bengaluru,Mammals,Lutrogale perspicillata,4.079
+Bengaluru,Reptiles,Lycodon aulicus,1.823
+Bengaluru,Reptiles,Lycodon striatus,1.279
+Bengaluru,Reptiles,Lygosoma guentheri,1.467
+Bengaluru,Reptiles,Lygosoma punctata,1.201
+Bengaluru,Mammals,Macaca radiata,3.84
+Bengaluru,Reptiles,Macropisthodon plumbicolor,2.364
+Bengaluru,Mammals,Madromys blanfordi,2.149
+Bengaluru,Mammals,Manis crassicaudata,3.978
+Bengaluru,Mammals,Megaderma lyra,1.716
+Bengaluru,Birds,Megalaima haemacephala,1.716
+Bengaluru,Birds,Megalaima viridis,1.906
+Bengaluru,Birds,Megalaima zeylanica,2.076
+Bengaluru,Reptiles,Melanochelys trijuga,2.873
+Bengaluru,Mammals,Mellivora capensis,4.161
+Bengaluru,Mammals,Melursus ursinus,5
+Bengaluru,Birds,Merops leschenaulti,1.435
+Bengaluru,Birds,Merops orientalis,1.301
+Bengaluru,Birds,Mesophoyx intermedia,2.662
+Bengaluru,Birds,Metopidius indicus,2.19
+Bengaluru,Amphibians,Microhyla ornata,0.248
+Bengaluru,Amphibians,Microhyla rubra,0.114
+Bengaluru,Mammals,Millardia meltada,1.845
+Bengaluru,Birds,Milvus migrans,2.978
+Bengaluru,Birds,Mirafra affinis,1.418
+Bengaluru,Birds,Mirafra assamica,1.418
+Bengaluru,Birds,Mirafra cantillans,1.272
+Bengaluru,Birds,Mirafra erythroptera,1.328
+Bengaluru,Mammals,Moschiola indica,3.477
+Bengaluru,Birds,Motacilla madaraspatensis,1.484
+Bengaluru,Mammals,Muntiacus vaginalis,4.455
+Bengaluru,Mammals,Mus booduga,1.176
+Bengaluru,Mammals,Mus musculus,1.301
+Bengaluru,Mammals,Mus phillipsi,1.248
+Bengaluru,Mammals,Mus platythrix,1.464
+Bengaluru,Mammals,Mus saxicola,1.33
+Bengaluru,Mammals,Mus terricolor,0.954
+Bengaluru,Birds,Mycteria leucocephala,3.544
+Bengaluru,Mammals,Myotis montivagus,0.919
+Bengaluru,Reptiles,Naja naja,3.226
+Bengaluru,Birds,Nectarinia asiatica,1.041
+Bengaluru,Birds,Nectarinia lotenia,0.943
+Bengaluru,Birds,Nectarinia zeylonica,0.943
+Bengaluru,Birds,Neophron percnopterus,3.342
+Bengaluru,Birds,Nettapus coromandelianus,2.593
+Bengaluru,Reptiles,Nilssonia leithii,4.47
+Bengaluru,Birds,Ninox scutulata,2.281
+Bengaluru,Birds,Nisaetus cirrhatus,3.169
+Bengaluru,Birds,Nisaetus nipalensis,3.478
+Bengaluru,Birds,Nycticorax nycticorax,2.903
+Bengaluru,Birds,Ocyceros birostris,2.574
+Bengaluru,Reptiles,Oligodon arnensis,1.676
+Bengaluru,Reptiles,Oligodon taeniolatus,1.487
+Bengaluru,Reptiles,Ophisops jerdonii,0.447
+Bengaluru,Reptiles,Ophisops leschenaultii,0.643
+Bengaluru,Reptiles,Ophisops minor,0.477
+Bengaluru,Birds,Oriolus xanthornus,1.751
+Bengaluru,Birds,Orthotomus sutorius,1
+Bengaluru,Birds,Otus bakkamoena,2.141
+Bengaluru,Birds,Otus sunia,1.893
+Bengaluru,Mammals,Panthera pardus,4.954
+Bengaluru,Mammals,Paradoxurus hermaphroditus,3.602
+Bengaluru,Birds,Parus major,1.342
+Bengaluru,Birds,Parus nuchalis,1.161
+Bengaluru,Birds,Passer domesticus,1.602
+Bengaluru,Birds,Pavo cristatus,3.619
+Bengaluru,Birds,Pelargopsis capensis,2.352
+Bengaluru,Birds,Pellorneum ruficeps,1.415
+Bengaluru,Birds,Perdicula argoondah,1.782
+Bengaluru,Birds,Perdicula asiatica,1.835
+Bengaluru,Birds,Perdicula erythrorhyncha,1.83
+Bengaluru,Birds,Pericrocotus cinnamomeus,0.934
+Bengaluru,Birds,Pericrocotus flammeus,1.367
+Bengaluru,Birds,Pernis ptilorhyncus,3.057
+Bengaluru,Birds,Petronia xanthocollis,1.258
+Bengaluru,Birds,Phaenicophaeus leschenaultii,2.242
+Bengaluru,Birds,Phaenicophaeus viridirostris,1.826
+Bengaluru,Birds,Phalacrocorax carbo,3.362
+Bengaluru,Birds,Phalacrocorax fuscicollis,2.849
+Bengaluru,Birds,Phalacrocorax niger,2.63
+Bengaluru,Birds,Phodilus badius,2.489
+Bengaluru,Birds,Picumnus innominatus,1.009
+Bengaluru,Birds,Picus chlorolophus,1.816
+Bengaluru,Birds,Picus xanthopygaeus,1.999
+Bengaluru,Mammals,Pipistrellus ceylonicus,0.903
+Bengaluru,Mammals,Pipistrellus coromandra,0.531
+Bengaluru,Mammals,Pipistrellus tenuis,0.602
+Bengaluru,Birds,Platalea leucorodia,3.176
+Bengaluru,Birds,Ploceus manyar,1.241
+Bengaluru,Birds,Ploceus philippinus,1.447
+Bengaluru,Amphibians,Polypedates maculatus,1.551
+Bengaluru,Birds,Pomatorhinus horsfieldii,1.633
+Bengaluru,Birds,Porphyrio porphyrio,2.889
+Bengaluru,Birds,Porzana fusca,1.758
+Bengaluru,Birds,Prinia hodgsonii,0.806
+Bengaluru,Birds,Prinia inornata,0.845
+Bengaluru,Birds,Prinia socialis,0.903
+Bengaluru,Birds,Prinia sylvatica,1.207
+Bengaluru,Mammals,Prionailurus bengalensis,3.74
+Bengaluru,Mammals,Prionailurus rubiginosus,3.152
+Bengaluru,Reptiles,Psammophilus blanfordanus,1.576
+Bengaluru,Reptiles,Psammophilus dorsalis,1.978
+Bengaluru,Birds,Psittacula cyanocephala,1.819
+Bengaluru,Birds,Psittacula eupatria,2.33
+Bengaluru,Birds,Psittacula krameri,2.143
+Bengaluru,Birds,Pterocles exustus,2.453
+Bengaluru,Birds,Pterocles indicus,2.251
+Bengaluru,Mammals,Pteropus giganteus,3.07
+Bengaluru,Reptiles,Ptyas mucosa,3.512
+Bengaluru,Birds,Pycnonotus cafer,1.771
+Bengaluru,Birds,Pycnonotus jocosus,1.491
+Bengaluru,Birds,Pycnonotus luteolus,1.54
+Bengaluru,Birds,Pycnonotus xantholaemus,1.449
+Bengaluru,Reptiles,Python molurus,5.079
+Bengaluru,Birds,Rallina eurizonoides,2.037
+Bengaluru,Amphibians,Ramanella variegata,0.114
+Bengaluru,Mammals,Rhinolophus lepidus,0.903
+Bengaluru,Mammals,Rhinolophus rouxii,1.088
+Bengaluru,Mammals,Rhinopoma hardwickii,1.152
+Bengaluru,Birds,Rhipidura aureola,1.049
+Bengaluru,Birds,Rostratula benghalensis,2.279
+Bengaluru,Mammals,Rousettus leschenaultii,2
+Bengaluru,Mammals,Rusa unicolor,5.415
+Bengaluru,Birds,Sarcogyps calvus,3.65
+Bengaluru,Birds,Sarkidiornis melanotos,3.417
+Bengaluru,Birds,Saxicola caprata,1.182
+Bengaluru,Birds,Saxicoloides fulicatus,1.22
+Bengaluru,Birds,Schoenicola platyurus,1.301
+Bengaluru,Mammals,Scotophilus heathii,1.724
+Bengaluru,Mammals,Scotophilus kuhlii,1.415
+Bengaluru,Mammals,Semnopithecus priam,4.31
+Bengaluru,Reptiles,Sibynophis subpunctatus,1.212
+Bengaluru,Reptiles,Sitana ponticeriana,0.591
+Bengaluru,Birds,Sitta castanea,1.293
+Bengaluru,Birds,Sitta frontalis,1.217
+Bengaluru,Amphibians,Sphaerotheca breviceps,0.613
+Bengaluru,Birds,Spilornis cheela,2.777
+Bengaluru,Birds,Sterna acuticauda,2.024
+Bengaluru,Birds,Sterna aurantia,2.31
+Bengaluru,Birds,Stigmatopelia chinensis,2.201
+Bengaluru,Birds,Stigmatopelia senegalensis,1.915
+Bengaluru,Birds,Streptopelia decaocto,2.173
+Bengaluru,Birds,Streptopelia orientalis,2.367
+Bengaluru,Birds,Streptopelia tranquebarica,2.013
+Bengaluru,Birds,Strix ocellata,2.843
+Bengaluru,Birds,Sturnus pagodarum,1.689
+Bengaluru,Mammals,Suncus etruscus,0.505
+Bengaluru,Mammals,Suncus murinus,1.699
+Bengaluru,Birds,Surniculus lugubris,1.544
+Bengaluru,Mammals,Sus scrofa,5.505
+Bengaluru,Birds,Tachybaptus ruficollis,2.382
+Bengaluru,Birds,Tachymarptis melba,2.079
+Bengaluru,Mammals,Tadarida aegyptiaca,1.342
+Bengaluru,Mammals,Taphozous longimanus,1.43
+Bengaluru,Mammals,Tatera indica,2.221
+Bengaluru,Birds,Tephrodornis pondicerianus,1.305
+Bengaluru,Birds,Terpsiphone paradisi,1.284
+Bengaluru,Mammals,Tetracerus quadricornis,4.285
+Bengaluru,Birds,Threskiornis melanocephalus,3.115
+Bengaluru,Birds,Todiramphus chloris,2
+Bengaluru,Birds,Treron bicinctus,2.241
+Bengaluru,Birds,Treron phoenicopterus,2.371
+Bengaluru,Birds,Treron pompadora,2.369
+Bengaluru,Reptiles,Trimeresurus gramineus,2.877
+Bengaluru,Birds,Turdoides affinis,1.801
+Bengaluru,Birds,Turdoides caudata,1.593
+Bengaluru,Birds,Turdoides malcolmi,1.879
+Bengaluru,Birds,Turdoides striata,1.819
+Bengaluru,Birds,Turdoides subrufa,1.824
+Bengaluru,Birds,Turnix suscitator,1.833
+Bengaluru,Birds,Turnix sylvaticus,1.732
+Bengaluru,Birds,Turnix tanki,2.053
+Bengaluru,Birds,Tyto alba,2.845
+Bengaluru,Birds,Tyto longimembris,2.765
+Bengaluru,Amphibians,Uperodon globulosus,1.845
+Bengaluru,Amphibians,Uperodon systoma,1.494
+Bengaluru,Birds,Upupa epops,1.949
+Bengaluru,Reptiles,Uropeltis ceylanicus,1.665
+Bengaluru,Reptiles,Uropeltis ellioti,0.929
+Bengaluru,Mammals,Vandeleuria oleracea,1.301
+Bengaluru,Birds,Vanellus indicus,2.258
+Bengaluru,Birds,Vanellus malarbaricus,2.146
+Bengaluru,Reptiles,Varanus bengalensis,4.256
+Bengaluru,Mammals,Viverricula indica,3.602
+Bengaluru,Mammals,Vulpes bengalensis,3.436
+Bengaluru,Reptiles,Xenochrophis piscator,3.256
+Bengaluru,Birds,Zoonavena sylvatica,1.114
+Bengaluru,Birds,Zoothera citrina,1.727
+Bengaluru,Birds,Zoothera dauma,2.29
+Bengaluru,Birds,Zosterops palpebrosus,0.934
+Manaus (Amazon),Birds,Accipiter bicolor,2.459
+Manaus (Amazon),Birds,Accipiter poliogaster,2.498
+Manaus (Amazon),Birds,Accipiter superciliosus,1.984
+Manaus (Amazon),Amphibians,Adenomera andreae,0.415
+Manaus (Amazon),Amphibians,Adenomera hylaedactyla,0.398
+Manaus (Amazon),Birds,Agamia agami,2.754
+Manaus (Amazon),Amphibians,Allobates femoralis,0.267
+Manaus (Amazon),Amphibians,Allobates marchesianus,-0.244
+Manaus (Amazon),Amphibians,Allobates paleovarzensis,0.146
+Manaus (Amazon),Amphibians,Allophryne ruthveni,0.076
+Manaus (Amazon),Reptiles,Alopoglossus angulatus,0.785
+Manaus (Amazon),Reptiles,Alopoglossus atriventris,0.568
+Manaus (Amazon),Mammals,Alouatta juara,3.838
+Manaus (Amazon),Mammals,Alouatta macconnelli,3.878
+Manaus (Amazon),Mammals,Alouatta puruensis,3.81
+Manaus (Amazon),Birds,Amaurolimnas concolor,2.124
+Manaus (Amazon),Birds,Amazilia fimbriata,0.69
+Manaus (Amazon),Birds,Amazilia versicolor,0.613
+Manaus (Amazon),Birds,Amazona amazonica,2.568
+Manaus (Amazon),Birds,Amazona autumnalis,2.619
+Manaus (Amazon),Birds,Amazona farinosa,2.797
+Manaus (Amazon),Birds,Amazona festiva,2.633
+Manaus (Amazon),Birds,Amazona ochrocephala,2.749
+Manaus (Amazon),Amphibians,Amazophrynella manaos,0
+Manaus (Amazon),Amphibians,Amazophrynella minuta,-0.194
+Manaus (Amazon),Amphibians,Ameerega hahneli,-0.032
+Manaus (Amazon),Amphibians,Ameerega trivittata,0.908
+Manaus (Amazon),Reptiles,Ameiva ameiva,2.475
+Manaus (Amazon),Reptiles,Amerotyphlops brongersmianus,1.265
+Manaus (Amazon),Reptiles,Amerotyphlops minuisquamus,1.433
+Manaus (Amazon),Reptiles,Amerotyphlops reticulatus,2.024
+Manaus (Amazon),Mammals,Ametrida centurio,1.1
+Manaus (Amazon),Birds,Ammodramus aurifrons,1.25
+Manaus (Amazon),Reptiles,Amphisbaena alba,3.007
+Manaus (Amazon),Reptiles,Amphisbaena amazonica,1.507
+Manaus (Amazon),Reptiles,Amphisbaena fuliginosa,2.168
+Manaus (Amazon),Reptiles,Amphisbaena slevini,-0.301
+Manaus (Amazon),Birds,Anhima cornuta,3.498
+Manaus (Amazon),Birds,Anhinga anhinga,3.092
+Manaus (Amazon),Reptiles,Anilius scytale,2.532
+Manaus (Amazon),Reptiles,Anolis auratus,0.591
+Manaus (Amazon),Reptiles,Anolis chrysolepis,0.924
+Manaus (Amazon),Reptiles,Anolis eewi,0.959
+Manaus (Amazon),Reptiles,Anolis fuscoauratus,0.477
+Manaus (Amazon),Reptiles,Anolis ortonii,0.591
+Manaus (Amazon),Reptiles,Anolis philopunctatus,0.949
+Manaus (Amazon),Reptiles,Anolis phyllorhinus,1.13
+Manaus (Amazon),Reptiles,Anolis planiceps,0.959
+Manaus (Amazon),Reptiles,Anolis punctatus,1.204
+Manaus (Amazon),Reptiles,Anolis transversalis,1.283
+Manaus (Amazon),Amphibians,Anomaloglossus baeobatrachus,-0.187
+Manaus (Amazon),Amphibians,Anomaloglossus stepheni,-0.187
+Manaus (Amazon),Birds,Anthracothorax nigricollis,0.845
+Manaus (Amazon),Birds,Anurolimnas viridis,1.808
+Manaus (Amazon),Mammals,Aotus nigriceps,3.025
+Manaus (Amazon),Mammals,Aotus trivirgatus,3.009
+Manaus (Amazon),Mammals,Aotus vociferans,2.941
+Manaus (Amazon),Reptiles,Apostolepis nigrolineata,1.146
+Manaus (Amazon),Reptiles,Apostolepis pymi,1.176
+Manaus (Amazon),Birds,Ara ararauna,3.051
+Manaus (Amazon),Birds,Ara chloropterus,3.084
+Manaus (Amazon),Birds,Ara macao,3.05
+Manaus (Amazon),Birds,Ara severus,2.535
+Manaus (Amazon),Birds,Aramides cajanea,2.599
+Manaus (Amazon),Birds,Aramus guarauna,3.033
+Manaus (Amazon),Birds,Aratinga leucophthalma,2.199
+Manaus (Amazon),Birds,Aratinga pertinax,2.009
+Manaus (Amazon),Birds,Ardea cocoi,3.244
+Manaus (Amazon),Birds,Arremon taciturnus,1.394
+Manaus (Amazon),Reptiles,Arthrosaura reticulata,0.934
+Manaus (Amazon),Mammals,Artibeus concolor,1.294
+Manaus (Amazon),Mammals,Artibeus lituratus,1.846
+Manaus (Amazon),Mammals,Artibeus obscurus,1.846
+Manaus (Amazon),Mammals,Artibeus planirostris,1.672
+Manaus (Amazon),Birds,Arundinicola leucocephala,1.14
+Manaus (Amazon),Birds,Asio stygius,2.752
+Manaus (Amazon),Mammals,Ateles chamek,3.939
+Manaus (Amazon),Mammals,Ateles paniscus,3.939
+Manaus (Amazon),Mammals,Atelocynus microtis,3.978
+Manaus (Amazon),Amphibians,Atelopus spumarius,0.554
+Manaus (Amazon),Reptiles,Atractus alphonsehogei,0.708
+Manaus (Amazon),Reptiles,Atractus elaps,1.72
+Manaus (Amazon),Reptiles,Atractus latifrons,1.72
+Manaus (Amazon),Reptiles,Atractus major,1.981
+Manaus (Amazon),Reptiles,Atractus natans,1.322
+Manaus (Amazon),Reptiles,Atractus poeppigi,1.47
+Manaus (Amazon),Reptiles,Atractus schach,1.274
+Manaus (Amazon),Reptiles,Atractus snethlageae,1.862
+Manaus (Amazon),Reptiles,Atractus torquatus,1.916
+Manaus (Amazon),Reptiles,Atractus trilineatus,1.072
+Manaus (Amazon),Birds,Atticora fasciata,1.114
+Manaus (Amazon),Birds,Atticora melanoleuca,1.033
+Manaus (Amazon),Birds,Attila cinnamomeus,1.589
+Manaus (Amazon),Birds,Attila spadiceus,1.592
+Manaus (Amazon),Birds,Automolus infuscatus,1.517
+Manaus (Amazon),Birds,Automolus ochrolaemus,1.604
+Manaus (Amazon),Birds,Automolus rubiginosus,1.6
+Manaus (Amazon),Birds,Automolus rufipileatus,1.542
+Manaus (Amazon),Reptiles,Bachia flavescens,0.491
+Manaus (Amazon),Reptiles,Bachia panoplia,0.568
+Manaus (Amazon),Birds,Bartramia longicauda,2.201
+Manaus (Amazon),Birds,Baryphthengus martii,2.218
+Manaus (Amazon),Mammals,Bassaricyon alleni,3.097
+Manaus (Amazon),Birds,Berlepschia rikeri,1.568
+Manaus (Amazon),Reptiles,Boa constrictor,4.548
+Manaus (Amazon),Reptiles,Bothrocophias hyoprora,2.482
+Manaus (Amazon),Reptiles,Bothrops atrox,3.256
+Manaus (Amazon),Reptiles,Bothrops bilineata,2.672
+Manaus (Amazon),Reptiles,Bothrops brazili,3.142
+Manaus (Amazon),Reptiles,Bothrops taeniata,3.106
+Manaus (Amazon),Mammals,Bradypus tridactylus,3.641
+Manaus (Amazon),Mammals,Bradypus variegatus,3.687
+Manaus (Amazon),Amphibians,Brasilotyphlus braziliensis,1.383
+Manaus (Amazon),Birds,Brotogeris chrysoptera,1.736
+Manaus (Amazon),Birds,Brotogeris sanctithomae,1.771
+Manaus (Amazon),Birds,Brotogeris versicolurus,1.854
+Manaus (Amazon),Birds,Bubulcus ibis,2.591
+Manaus (Amazon),Birds,Bucco capensis,1.792
+Manaus (Amazon),Birds,Bucco macrodactylus,1.398
+Manaus (Amazon),Birds,Bucco tamatia,1.55
+Manaus (Amazon),Birds,Busarellus nigricollis,2.884
+Manaus (Amazon),Birds,Buteo albicaudatus,2.947
+Manaus (Amazon),Birds,Buteo brachyurus,2.695
+Manaus (Amazon),Birds,Buteo magnirostris,2.43
+Manaus (Amazon),Birds,Buteo nitidus,2.715
+Manaus (Amazon),Birds,Buteogallus meridionalis,2.907
+Manaus (Amazon),Birds,Buteogallus urubitinga,3.062
+Manaus (Amazon),Birds,Butorides striata,2.304
+Manaus (Amazon),Mammals,Cabassous unicinctus,3.681
+Manaus (Amazon),Mammals,Cacajao melanocephalus,3.494
+Manaus (Amazon),Birds,Cacicus cela,2.083
+Manaus (Amazon),Birds,Cacicus haemorrhous,1.923
+Manaus (Amazon),Birds,Cacicus solitarius,1.902
+Manaus (Amazon),Amphibians,Caecilia tentaculata,1.998
+Manaus (Amazon),Reptiles,Caiman crocodilus,4.602
+Manaus (Amazon),Birds,Cairina moschata,3.383
+Manaus (Amazon),Birds,Calidris alba,1.714
+Manaus (Amazon),Birds,Calidris fuscicollis,1.634
+Manaus (Amazon),Mammals,Callicebus caligatus,2.997
+Manaus (Amazon),Mammals,Callicebus torquatus,3.083
+Manaus (Amazon),Mammals,Caluromys philander,2.591
+Manaus (Amazon),Birds,Campephilus melanoleucos,2.408
+Manaus (Amazon),Birds,Campephilus rubricollis,2.324
+Manaus (Amazon),Birds,Camptostoma obsoletum,0.908
+Manaus (Amazon),Birds,Campylopterus largipennis,0.919
+Manaus (Amazon),Birds,Campylorhamphus procurvoides,1.525
+Manaus (Amazon),Birds,Campylorhamphus trochilirostris,1.611
+Manaus (Amazon),Birds,Capito auratus,1.759
+Manaus (Amazon),Birds,Capito aurovirens,1.75
+Manaus (Amazon),Birds,Capito niger,1.398
+Manaus (Amazon),Birds,Caprimulgus nigrescens,1.553
+Manaus (Amazon),Birds,Caprimulgus rufus,1.974
+Manaus (Amazon),Mammals,Carollia brevicauda,1.172
+Manaus (Amazon),Mammals,Carollia perspicillata,1.284
+Manaus (Amazon),Birds,Caryothraustes canadensis,1.538
+Manaus (Amazon),Birds,Casmerodius albus,3.176
+Manaus (Amazon),Birds,Cathartes aura,3.301
+Manaus (Amazon),Birds,Cathartes burrovianus,3.176
+Manaus (Amazon),Birds,Cathartes melambrotus,3.217
+Manaus (Amazon),Birds,Catharus fuscescens,1.504
+Manaus (Amazon),Mammals,Cebus albifrons,3.42
+Manaus (Amazon),Birds,Celeus elegans,2.13
+Manaus (Amazon),Birds,Celeus flavus,2.168
+Manaus (Amazon),Birds,Celeus grammicus,1.866
+Manaus (Amazon),Birds,Celeus torquatus,2.127
+Manaus (Amazon),Birds,Celeus undatus,1.81
+Manaus (Amazon),Mammals,Centronycteris maximiliani,1.362
+Manaus (Amazon),Birds,Cephalopterus ornatus,2.872
+Manaus (Amazon),Amphibians,Ceratophrys cornuta,1.724
+Manaus (Amazon),Birds,Cercomacra cinerascens,1.155
+Manaus (Amazon),Birds,Cercomacra laeta,1.203
+Manaus (Amazon),Birds,Cercomacra nigrescens,1.217
+Manaus (Amazon),Birds,Cercomacra tyrannina,1.212
+Manaus (Amazon),Reptiles,Cercosaura argulus,0.431
+Manaus (Amazon),Reptiles,Cercosaura ocellata,0.806
+Manaus (Amazon),Birds,Certhiaxis cinnamomeus,1.182
+Manaus (Amazon),Birds,Certhiaxis mustelinus,1.175
+Manaus (Amazon),Birds,Chaetura brachyura,1.262
+Manaus (Amazon),Birds,Chaetura chapmani,1.377
+Manaus (Amazon),Birds,Chaetura cinereiventris,1.143
+Manaus (Amazon),Birds,Chaetura spinicaudus,1.196
+Manaus (Amazon),Birds,Chamaeza nobilis,2.09
+Manaus (Amazon),Birds,Charadrius collaris,1.452
+Manaus (Amazon),Reptiles,Chatogekko amazonicus,-0.222
+Manaus (Amazon),Birds,Chelidoptera tenebrosa,1.618
+Manaus (Amazon),Reptiles,Chelonoidis carbonarius,3.954
+Manaus (Amazon),Reptiles,Chelonoidis denticulatus,4
+Manaus (Amazon),Reptiles,Chelus fimbriata,4.114
+Manaus (Amazon),Amphibians,Chiasmocleis shudikarensis,0.491
+Manaus (Amazon),Mammals,Chiroderma trinitatum,1.143
+Manaus (Amazon),Mammals,Chiroderma villosum,1.377
+Manaus (Amazon),Reptiles,Chironius carinatus,2.863
+Manaus (Amazon),Reptiles,Chironius exoletus,2.549
+Manaus (Amazon),Reptiles,Chironius fuscus,2.585
+Manaus (Amazon),Reptiles,Chironius multiventris,3.127
+Manaus (Amazon),Reptiles,Chironius scurrulus,3.048
+Manaus (Amazon),Mammals,Chiropotes chiropotes,3.502
+Manaus (Amazon),Birds,Chiroxiphia pareola,1.226
+Manaus (Amazon),Birds,Chlorestes notata,0.623
+Manaus (Amazon),Birds,Chloroceryle aenea,1.138
+Manaus (Amazon),Birds,Chloroceryle amazona,2.146
+Manaus (Amazon),Birds,Chloroceryle americana,1.528
+Manaus (Amazon),Birds,Chloroceryle inda,1.717
+Manaus (Amazon),Birds,Chlorophanes spiza,1.279
+Manaus (Amazon),Birds,Chlorostilbon mellisugus,0.417
+Manaus (Amazon),Mammals,Choeroniscus minor,1.079
+Manaus (Amazon),Mammals,Choloepus didactylus,3.823
+Manaus (Amazon),Birds,Chondrohierax uncinatus,2.556
+Manaus (Amazon),Birds,Chordeiles pusillus,1.486
+Manaus (Amazon),Birds,Chordeiles rupestris,1.719
+Manaus (Amazon),Mammals,Chrotopterus auritus,1.983
+Manaus (Amazon),Birds,Chrysolampis mosquitus,0.699
+Manaus (Amazon),Birds,Chrysomus icterocephalus,1.602
+Manaus (Amazon),Birds,Claravis pretiosa,1.834
+Manaus (Amazon),Reptiles,Clelia clelia,3.236
+Manaus (Amazon),Reptiles,Cnemidophorus lemniscatus,1.638
+Manaus (Amazon),Birds,Cnemotriccus fuscatus,1.134
+Manaus (Amazon),Birds,Cnipodectes subbrunneus,1.365
+Manaus (Amazon),Birds,Coccycua minuta,1.594
+Manaus (Amazon),Birds,Coccyzus euleri,1.719
+Manaus (Amazon),Birds,Coccyzus melacoryphus,1.696
+Manaus (Amazon),Birds,Cochlearius cochlearius,2.808
+Manaus (Amazon),Mammals,Coendou melanurus,3.312
+Manaus (Amazon),Mammals,Coendou prehensilis,3.643
+Manaus (Amazon),Birds,Coereba flaveola,1
+Manaus (Amazon),Birds,Colaptes punctigula,1.792
+Manaus (Amazon),Reptiles,Coluber mentovarius,2.833
+Manaus (Amazon),Birds,Columba livia,2.55
+Manaus (Amazon),Birds,Columbina minuta,1.513
+Manaus (Amazon),Birds,Columbina passerina,1.544
+Manaus (Amazon),Birds,Columbina talpacoti,1.663
+Manaus (Amazon),Birds,Conirostrum bicolor,1.021
+Manaus (Amazon),Birds,Conirostrum margaritae,0.987
+Manaus (Amazon),Birds,Conirostrum speciosum,0.944
+Manaus (Amazon),Birds,Conopias parvus,1.322
+Manaus (Amazon),Birds,Conopias trivirgatus,1.153
+Manaus (Amazon),Birds,Conopophaga aurita,1.42
+Manaus (Amazon),Reptiles,Copeoglossum nigropunctatum,1.504
+Manaus (Amazon),Birds,Coragyps atratus,3.279
+Manaus (Amazon),Reptiles,Corallus batesii,3.819
+Manaus (Amazon),Reptiles,Corallus caninus,3.507
+Manaus (Amazon),Reptiles,Corallus hortulanus,3.594
+Manaus (Amazon),Mammals,Cormura brevirostris,0.967
+Manaus (Amazon),Birds,Corythopis torquatus,1.155
+Manaus (Amazon),Birds,Cotinga cayana,1.881
+Manaus (Amazon),Birds,Cotinga cotinga,1.845
+Manaus (Amazon),Birds,Cotinga maynana,1.845
+Manaus (Amazon),Birds,Cranioleuca gutturata,1.173
+Manaus (Amazon),Birds,Cranioleuca vulpecula,1.276
+Manaus (Amazon),Birds,Cranioleuca vulpina,1.196
+Manaus (Amazon),Birds,Crax alector,3.458
+Manaus (Amazon),Birds,Crax globulosa,3.398
+Manaus (Amazon),Reptiles,Crocodilurus amazonicus,3.044
+Manaus (Amazon),Reptiles,Crotalus durissus,3.46
+Manaus (Amazon),Birds,Crotophaga ani,2.042
+Manaus (Amazon),Birds,Crotophaga major,2.161
+Manaus (Amazon),Amphibians,Cruziohyla craspedopus,1.176
+Manaus (Amazon),Birds,Crypturellus brevirostris,2.344
+Manaus (Amazon),Birds,Crypturellus cinereus,2.705
+Manaus (Amazon),Birds,Crypturellus erythropus,2.686
+Manaus (Amazon),Birds,Crypturellus soui,2.335
+Manaus (Amazon),Birds,Crypturellus undulatus,2.752
+Manaus (Amazon),Birds,Crypturellus variegatus,2.58
+Manaus (Amazon),Amphibians,Ctenophryne geayi,0.58
+Manaus (Amazon),Mammals,Cuniculus paca,3.962
+Manaus (Amazon),Birds,Cyanerpes caeruleus,1.079
+Manaus (Amazon),Birds,Cyanerpes cyaneus,1.146
+Manaus (Amazon),Birds,Cyanerpes nitidus,0.954
+Manaus (Amazon),Birds,Cyanicterus cyanicterus,1.531
+Manaus (Amazon),Birds,Cyanocompsa cyanoides,1.512
+Manaus (Amazon),Birds,Cyanocorax cayanus,2.243
+Manaus (Amazon),Birds,Cyclarhis gujanensis,1.459
+Manaus (Amazon),Mammals,Cyclopes didactylus,2.518
+Manaus (Amazon),Birds,Cymbilaimus lineatus,1.554
+Manaus (Amazon),Mammals,Cynomops abrasus,1.613
+Manaus (Amazon),Mammals,Cynomops greenhalli,1.201
+Manaus (Amazon),Mammals,Cynomops paranus,1.21
+Manaus (Amazon),Mammals,Cynomops planirostris,1.109
+Manaus (Amazon),Birds,Cyphorhinus arada,1.32
+Manaus (Amazon),Birds,Dacnis cayana,1.114
+Manaus (Amazon),Birds,Dacnis flaviventer,1.114
+Manaus (Amazon),Birds,Dacnis lineata,1.041
+Manaus (Amazon),Mammals,Dactylomys dactylinus,2.813
+Manaus (Amazon),Birds,Daptrius ater,2.546
+Manaus (Amazon),Mammals,Dasyprocta leporina,3.771
+Manaus (Amazon),Mammals,Dasypus kappleri,4.006
+Manaus (Amazon),Mammals,Dasypus novemcinctus,3.903
+Manaus (Amazon),Birds,Deconychura longicauda,1.377
+Manaus (Amazon),Birds,Deconychura stictolaema,1.267
+Manaus (Amazon),Birds,Dendrexetastes rufigula,1.843
+Manaus (Amazon),Birds,Dendrocincla fuliginosa,1.588
+Manaus (Amazon),Birds,Dendrocincla merula,1.699
+Manaus (Amazon),Birds,Dendrocolaptes certhia,1.837
+Manaus (Amazon),Birds,Dendrocolaptes picumnus,1.884
+Manaus (Amazon),Birds,Dendrocygna autumnalis,2.878
+Manaus (Amazon),Reptiles,Dendrophidion dendrophis,2.254
+Manaus (Amazon),Birds,Dendroplex kienerii,1.653
+Manaus (Amazon),Birds,Dendroplex picus,1.616
+Manaus (Amazon),Amphibians,Dendropsophus brevifrons,-0.097
+Manaus (Amazon),Amphibians,Dendropsophus leucophyllatus,0.875
+Manaus (Amazon),Amphibians,Dendropsophus marmoratus,0.851
+Manaus (Amazon),Amphibians,Dendropsophus microcephalus,-0.174
+Manaus (Amazon),Amphibians,Dendropsophus minutus,0.477
+Manaus (Amazon),Amphibians,Dendropsophus miyatai,0.041
+Manaus (Amazon),Amphibians,Dendropsophus nanus,-0.155
+Manaus (Amazon),Amphibians,Dendropsophus parviceps,0.322
+Manaus (Amazon),Amphibians,Dendropsophus riveroi,0
+Manaus (Amazon),Amphibians,Dendropsophus rossalleni,-0.056
+Manaus (Amazon),Amphibians,Dendropsophus triangulum,0.342
+Manaus (Amazon),Amphibians,Dendropsophus walfordi,-0.301
+Manaus (Amazon),Mammals,Dermanura anderseni,2.14
+Manaus (Amazon),Mammals,Dermanura cinereus,1.101
+Manaus (Amazon),Mammals,Dermanura gnomus,1.003
+Manaus (Amazon),Birds,Deroptyus accipitrinus,2.391
+Manaus (Amazon),Mammals,Desmodus rotundus,1.521
+Manaus (Amazon),Mammals,Diaemus youngi,1.653
+Manaus (Amazon),Birds,Dichrozona cincta,1.204
+Manaus (Amazon),Mammals,Diclidurus albus,1.38
+Manaus (Amazon),Mammals,Diclidurus ingens,1.217
+Manaus (Amazon),Mammals,Diclidurus isabellus,1.146
+Manaus (Amazon),Mammals,Didelphis marsupialis,3.274
+Manaus (Amazon),Reptiles,Dipsas catesbyi,1.842
+Manaus (Amazon),Reptiles,Dipsas indica,2.257
+Manaus (Amazon),Reptiles,Dipsas neivai,1.802
+Manaus (Amazon),Reptiles,Dipsas pavonina,1.932
+Manaus (Amazon),Reptiles,Dipsas petersi,2.388
+Manaus (Amazon),Reptiles,Dipsas variegata,2.125
+Manaus (Amazon),Birds,Discosura longicaudus,0.531
+Manaus (Amazon),Birds,Dolospingus fringilloides,1.103
+Manaus (Amazon),Birds,Donacobius atricapilla,1.623
+Manaus (Amazon),Reptiles,Dracaena guianensis,3.385
+Manaus (Amazon),Reptiles,Drepanoides anomalus,2.031
+Manaus (Amazon),Birds,Dromococcyx pavoninus,1.667
+Manaus (Amazon),Birds,Dromococcyx phasianellus,1.255
+Manaus (Amazon),Reptiles,Drymarchon corais,3.135
+Manaus (Amazon),Reptiles,Drymobius rhombifer,2.333
+Manaus (Amazon),Reptiles,Drymoluber dichrous,2.358
+Manaus (Amazon),Birds,Dryocopus lineatus,2.263
+Manaus (Amazon),Mammals,Echimys chrysurus,2.815
+Manaus (Amazon),Birds,Egretta caerulea,2.53
+Manaus (Amazon),Birds,Egretta thula,2.569
+Manaus (Amazon),Mammals,Eira barbara,3.653
+Manaus (Amazon),Amphibians,Elachistocleis helianneae,0.58
+Manaus (Amazon),Amphibians,Elachistocleis ovalis,0.869
+Manaus (Amazon),Birds,Elaenia chiriquensis,1.188
+Manaus (Amazon),Birds,Elaenia pelzelni,1.477
+Manaus (Amazon),Birds,Elanoides forficatus,2.619
+Manaus (Amazon),Birds,Empidonomus varius,1.433
+Manaus (Amazon),Reptiles,Epicrates cenchria,3.66
+Manaus (Amazon),Reptiles,Epictia diaplocia,0.415
+Manaus (Amazon),Reptiles,Epictia tenella,0.568
+Manaus (Amazon),Birds,Epinecrophylla haematonota,0.94
+Manaus (Amazon),Mammals,Eptesicus brasiliensis,0.978
+Manaus (Amazon),Mammals,Eptesicus furinalis,0.889
+Manaus (Amazon),Reptiles,Erythrolamprus aesculapii,2.144
+Manaus (Amazon),Reptiles,Erythrolamprus breviceps,1.678
+Manaus (Amazon),Reptiles,Erythrolamprus miliaris,2.041
+Manaus (Amazon),Reptiles,Erythrolamprus poecilogyrus,1.834
+Manaus (Amazon),Reptiles,Erythrolamprus pygmaeus,0.69
+Manaus (Amazon),Reptiles,Erythrolamprus reginae,1.995
+Manaus (Amazon),Reptiles,Erythrolamprus taeniogaster,2.126
+Manaus (Amazon),Reptiles,Erythrolamprus typhlus,2.052
+Manaus (Amazon),Birds,Estrilda astrild,0.919
+Manaus (Amazon),Birds,Eucometis penicillata,1.431
+Manaus (Amazon),Mammals,Eumops auripendulus,1.455
+Manaus (Amazon),Mammals,Eumops glaucinus,1.668
+Manaus (Amazon),Mammals,Eumops hansae,1.189
+Manaus (Amazon),Mammals,Eumops perotis,1.845
+Manaus (Amazon),Mammals,Eumops trumbulli,1.863
+Manaus (Amazon),Reptiles,Eunectes murinus,5.356
+Manaus (Amazon),Birds,Euphonia cayennensis,1.155
+Manaus (Amazon),Birds,Euphonia chlorotica,1.041
+Manaus (Amazon),Birds,Euphonia chrysopasta,1.146
+Manaus (Amazon),Birds,Euphonia laniirostris,1.176
+Manaus (Amazon),Birds,Euphonia minuta,1
+Manaus (Amazon),Birds,Euphonia plumbea,0.949
+Manaus (Amazon),Birds,Euphonia rufiventris,1.146
+Manaus (Amazon),Mammals,Euryoryzomys macconnelli,1.763
+Manaus (Amazon),Birds,Eurypyga helias,2.322
+Manaus (Amazon),Birds,Falco deiroleucus,2.662
+Manaus (Amazon),Birds,Falco rufigularis,2.214
+Manaus (Amazon),Birds,Florisuga mellivora,0.869
+Manaus (Amazon),Birds,Fluvicola albiventer,1.064
+Manaus (Amazon),Birds,Formicarius analis,1.794
+Manaus (Amazon),Birds,Formicarius colma,1.672
+Manaus (Amazon),Birds,Formicivora grisea,1.015
+Manaus (Amazon),Birds,Forpus modestus,1.435
+Manaus (Amazon),Birds,Forpus xanthopterygius,1.491
+Manaus (Amazon),Birds,Frederickena unduligera,1.919
+Manaus (Amazon),Birds,Frederickena viridis,1.881
+Manaus (Amazon),Mammals,Furipterus horrens,0.505
+Manaus (Amazon),Birds,Furnarius figulus,1.447
+Manaus (Amazon),Birds,Furnarius leucopus,1.739
+Manaus (Amazon),Birds,Furnarius minor,1.412
+Manaus (Amazon),Birds,Galbula albirostris,1.344
+Manaus (Amazon),Birds,Galbula cyanicollis,1.366
+Manaus (Amazon),Birds,Galbula dea,1.438
+Manaus (Amazon),Birds,Galbula galbula,1.362
+Manaus (Amazon),Birds,Galbula leucogastra,1.201
+Manaus (Amazon),Birds,Galbula tombacea,1.365
+Manaus (Amazon),Mammals,Galictis vittata,3.505
+Manaus (Amazon),Birds,Gallinago paraguaiae,2.039
+Manaus (Amazon),Birds,Gampsonyx swainsonii,1.968
+Manaus (Amazon),Birds,Geothlypis aequinoctialis,1.117
+Manaus (Amazon),Birds,Geotrygon montana,2.127
+Manaus (Amazon),Birds,Geranospiza caerulescens,2.481
+Manaus (Amazon),Birds,Glaucidium brasilianum,1.801
+Manaus (Amazon),Birds,Glaucidium hardyi,1.766
+Manaus (Amazon),Birds,Glaucis hirsutus,0.903
+Manaus (Amazon),Mammals,Glironia venusta,2.398
+Manaus (Amazon),Mammals,Glossophaga soricina,1.398
+Manaus (Amazon),Mammals,Glyphonycteris daviesi,1.27
+Manaus (Amazon),Mammals,Glyphonycteris sylvestris,0.95
+Manaus (Amazon),Birds,Glyphorynchus spirurus,1.164
+Manaus (Amazon),Reptiles,Gonatodes hasemani,0.38
+Manaus (Amazon),Reptiles,Gonatodes humeralis,0.415
+Manaus (Amazon),Birds,Grallaria varia,2.076
+Manaus (Amazon),Birds,Granatellus pelzelni,1.049
+Manaus (Amazon),Birds,Graydidascalus brachyurus,2.201
+Manaus (Amazon),Birds,Gymnoderus foetidus,2.44
+Manaus (Amazon),Birds,Gymnomystax mexicanus,1.968
+Manaus (Amazon),Birds,Gymnopithys leucaspis,1.435
+Manaus (Amazon),Birds,Gymnopithys rufigula,1.464
+Manaus (Amazon),Birds,Gymnopithys salvini,1.413
+Manaus (Amazon),Birds,Habia rubica,1.511
+Manaus (Amazon),Birds,Haematoderus militaris,2.356
+Manaus (Amazon),Amphibians,Hamptophryne boliviana,0.785
+Manaus (Amazon),Birds,Harpagus bidentatus,2.333
+Manaus (Amazon),Birds,Harpagus diodon,2.301
+Manaus (Amazon),Birds,Harpia harpyja,3.954
+Manaus (Amazon),Birds,Helicolestes hamatus,2.629
+Manaus (Amazon),Reptiles,Helicops angulatus,2.254
+Manaus (Amazon),Reptiles,Helicops hagmanni,2.165
+Manaus (Amazon),Reptiles,Helicops leopardinus,1.995
+Manaus (Amazon),Reptiles,Helicops polylepis,2.283
+Manaus (Amazon),Birds,Heliodoxa aurescens,0.806
+Manaus (Amazon),Birds,Heliomaster longirostris,0.82
+Manaus (Amazon),Birds,Heliornis fulica,2.176
+Manaus (Amazon),Birds,Heliothryx auritus,0.732
+Manaus (Amazon),Reptiles,Hemidactylus mabouia,1.155
+Manaus (Amazon),Reptiles,Hemidactylus palaichthus,0.869
+Manaus (Amazon),Birds,Hemithraupis flavicollis,1.107
+Manaus (Amazon),Birds,Hemithraupis guira,1.079
+Manaus (Amazon),Birds,Hemitriccus josephinae,1.033
+Manaus (Amazon),Birds,Hemitriccus minor,0.869
+Manaus (Amazon),Birds,Hemitriccus striaticollis,0.934
+Manaus (Amazon),Birds,Hemitriccus zosterops,0.941
+Manaus (Amazon),Mammals,Herpailurus yagouaroundi,3.903
+Manaus (Amazon),Birds,Herpetotheres cachinnans,2.903
+Manaus (Amazon),Birds,Herpsilochmus dorsimaculatus,0.996
+Manaus (Amazon),Birds,Heterocercus flavivertex,1.328
+Manaus (Amazon),Birds,Heterocercus linteatus,1.326
+Manaus (Amazon),Birds,Himantopus himantopus,2.312
+Manaus (Amazon),Birds,Himantopus mexicanus,2.248
+Manaus (Amazon),Mammals,Holochilus sciureus,2.298
+Manaus (Amazon),Mammals,Hsunycteris thomasi,0.954
+Manaus (Amazon),Mammals,Hydrochoerus hydrochaeris,4.875
+Manaus (Amazon),Reptiles,Hydrodynastes bicinctus,2.674
+Manaus (Amazon),Reptiles,Hydrodynastes gigas,3.341
+Manaus (Amazon),Amphibians,Hydrolaetare schmidti,2.154
+Manaus (Amazon),Reptiles,Hydrops martii,2.428
+Manaus (Amazon),Reptiles,Hydrops triangularis,1.853
+Manaus (Amazon),Birds,Hydropsalis climacocerca,1.663
+Manaus (Amazon),Mammals,Hyladelphys kalinowskii,1.255
+Manaus (Amazon),Mammals,Hylaeamys megacephalus,1.762
+Manaus (Amazon),Mammals,Hylaeamys perenensis,1.782
+Manaus (Amazon),Mammals,Hylaeamys yunganus,1.782
+Manaus (Amazon),Birds,Hylexetastes perrotii,2.013
+Manaus (Amazon),Birds,Hylexetastes stresemanni,2.045
+Manaus (Amazon),Birds,Hylocharis cyanus,0.519
+Manaus (Amazon),Birds,Hylocharis sapphirina,0.643
+Manaus (Amazon),Birds,Hyloctistes subulatus,1.459
+Manaus (Amazon),Birds,Hylopezus macularius,1.645
+Manaus (Amazon),Birds,Hylophilus hypoxanthus,1.23
+Manaus (Amazon),Birds,Hylophilus muscicapinus,1.068
+Manaus (Amazon),Birds,Hylophilus ochraceiceps,1.064
+Manaus (Amazon),Birds,Hylophilus semicinereus,1.114
+Manaus (Amazon),Birds,Hylophilus thoracicus,1.14
+Manaus (Amazon),Birds,Hylophylax naevius,1.152
+Manaus (Amazon),Birds,Hylophylax punctulatus,1.093
+Manaus (Amazon),Birds,Hypocnemis cantator,1.09
+Manaus (Amazon),Birds,Hypocnemis flavescens,1.09
+Manaus (Amazon),Birds,Hypocnemis hypoxantha,1.062
+Manaus (Amazon),Birds,Hypocnemoides melanopogon,1.149
+Manaus (Amazon),Amphibians,Hypsiboas boans,1.929
+Manaus (Amazon),Amphibians,Hypsiboas calcaratus,0.929
+Manaus (Amazon),Amphibians,Hypsiboas cinerascens,0.512
+Manaus (Amazon),Amphibians,Hypsiboas fasciatus,0.833
+Manaus (Amazon),Amphibians,Hypsiboas geographicus,0.892
+Manaus (Amazon),Amphibians,Hypsiboas lanciformis,0.954
+Manaus (Amazon),Amphibians,Hypsiboas punctatus,0.602
+Manaus (Amazon),Amphibians,Hypsiboas raniceps,1.399
+Manaus (Amazon),Amphibians,Hypsiboas wavrini,2.041
+Manaus (Amazon),Birds,Ibycter americanus,2.795
+Manaus (Amazon),Birds,Icterus cayanensis,1.549
+Manaus (Amazon),Birds,Icterus croconotus,1.648
+Manaus (Amazon),Birds,Ictinia plumbea,2.398
+Manaus (Amazon),Reptiles,Iguana iguana,3.915
+Manaus (Amazon),Reptiles,Imantodes cenchoa,2.712
+Manaus (Amazon),Reptiles,Imantodes lentiferus,2.428
+Manaus (Amazon),Birds,Inezia subflava,0.924
+Manaus (Amazon),Mammals,Inia geoffrensis,5.111
+Manaus (Amazon),Birds,Iodopleura isabellae,1.301
+Manaus (Amazon),Reptiles,Iphisa elegans,0.23
+Manaus (Amazon),Mammals,Isothrix negrensis,2.67
+Manaus (Amazon),Mammals,Isothrix pagurus,2.322
+Manaus (Amazon),Birds,Ixobrychus exilis,1.936
+Manaus (Amazon),Birds,Jabiru mycteria,3.903
+Manaus (Amazon),Birds,Jacamerops aureus,1.799
+Manaus (Amazon),Birds,Jacana jacana,2.026
+Manaus (Amazon),Reptiles,Kentropyx altamazonica,1.65
+Manaus (Amazon),Reptiles,Kentropyx calcarata,1.708
+Manaus (Amazon),Reptiles,Kentropyx pelviceps,1.827
+Manaus (Amazon),Reptiles,Kinosternon scorpioides,2.959
+Manaus (Amazon),Birds,Knipolegus orenocensis,1.279
+Manaus (Amazon),Birds,Knipolegus poecilocercus,1.155
+Manaus (Amazon),Reptiles,Lachesis muta,4.336
+Manaus (Amazon),Mammals,Lagothrix cana,3.884
+Manaus (Amazon),Mammals,Lampronycteris brachyotis,1.041
+Manaus (Amazon),Birds,Lampropsar tanagrinus,1.758
+Manaus (Amazon),Birds,Lamprospiza melanoleuca,1.531
+Manaus (Amazon),Birds,Lanio fulvus,1.38
+Manaus (Amazon),Birds,Lanio versicolor,1.23
+Manaus (Amazon),Birds,Laniocera hypopyrra,1.708
+Manaus (Amazon),Mammals,Lasiurus ega,1.176
+Manaus (Amazon),Birds,Laterallus exilis,1.525
+Manaus (Amazon),Birds,Laterallus melanophaius,1.717
+Manaus (Amazon),Birds,Lathrotriccus euleri,1.054
+Manaus (Amazon),Birds,Legatus leucophaius,1.346
+Manaus (Amazon),Mammals,Leontocebus fuscicollis,2.588
+Manaus (Amazon),Mammals,Leopardus pardalis,4.176
+Manaus (Amazon),Mammals,Leopardus tigrinus,3.352
+Manaus (Amazon),Mammals,Leopardus wiedii,3.477
+Manaus (Amazon),Reptiles,Lepidoblepharis festae,0.415
+Manaus (Amazon),Reptiles,Lepidoblepharis heyerorum,0.041
+Manaus (Amazon),Birds,Lepidocolaptes albolineatus,1.307
+Manaus (Amazon),Birds,Lepidothrix coronata,0.921
+Manaus (Amazon),Reptiles,Leposoma ferreirai,-0.097
+Manaus (Amazon),Reptiles,Leposoma guianense,0.079
+Manaus (Amazon),Reptiles,Leposoma percarinatum,0
+Manaus (Amazon),Amphibians,Leptodactylus bolivianus,2.152
+Manaus (Amazon),Amphibians,Leptodactylus fuscus,0.959
+Manaus (Amazon),Amphibians,Leptodactylus knudseni,2.342
+Manaus (Amazon),Amphibians,Leptodactylus latrans,1.302
+Manaus (Amazon),Amphibians,Leptodactylus leptodactyloides,1.071
+Manaus (Amazon),Amphibians,Leptodactylus mystaceus,0.778
+Manaus (Amazon),Amphibians,Leptodactylus pentadactylus,0.851
+Manaus (Amazon),Amphibians,Leptodactylus petersii,0.845
+Manaus (Amazon),Amphibians,Leptodactylus rhodomystax,1.74
+Manaus (Amazon),Amphibians,Leptodactylus riveroi,1.681
+Manaus (Amazon),Amphibians,Leptodactylus stenodema,2.369
+Manaus (Amazon),Reptiles,Leptodeira annulata,2.268
+Manaus (Amazon),Birds,Leptodon cayanensis,2.676
+Manaus (Amazon),Reptiles,Leptophis ahaetulla,2.963
+Manaus (Amazon),Birds,Leptotila rufaxilla,2.196
+Manaus (Amazon),Birds,Leptotila verreauxi,2.167
+Manaus (Amazon),Birds,Leucippus chlorocercus,0.663
+Manaus (Amazon),Birds,Leucopternis albicollis,2.847
+Manaus (Amazon),Birds,Leucopternis melanops,2.494
+Manaus (Amazon),Birds,Leucopternis schistaceus,3
+Manaus (Amazon),Mammals,Lichonycteris obscura,0.813
+Manaus (Amazon),Mammals,Lionycteris spurrelli,0.947
+Manaus (Amazon),Birds,Lipaugus vociferans,1.877
+Manaus (Amazon),Amphibians,Lithodytes lineatus,0.699
+Manaus (Amazon),Mammals,Lonchophylla thomasi,1.146
+Manaus (Amazon),Mammals,Lonchorhina aurita,1.204
+Manaus (Amazon),Mammals,Lonchorhina inusitata,1.27
+Manaus (Amazon),Mammals,Lontra longicaudis,3.875
+Manaus (Amazon),Mammals,Lophostoma brasiliense,0.989
+Manaus (Amazon),Mammals,Lophostoma silvicolum,1.509
+Manaus (Amazon),Birds,Lophostrix cristata,2.731
+Manaus (Amazon),Birds,Lophotriccus galeatus,0.82
+Manaus (Amazon),Birds,Lophotriccus vitiosus,0.826
+Manaus (Amazon),Birds,Lurocalis semitorquatus,1.88
+Manaus (Amazon),Mammals,Macrophyllum macrophyllum,1.041
+Manaus (Amazon),Mammals,Makalata macrura,2.642
+Manaus (Amazon),Birds,Malacoptila fusca,1.657
+Manaus (Amazon),Birds,Malacoptila rufa,1.677
+Manaus (Amazon),Birds,Manacus manacus,1.223
+Manaus (Amazon),Reptiles,Marinussaurus curupira,0.602
+Manaus (Amazon),Mammals,Marmosa demerarae,1.88
+Manaus (Amazon),Mammals,Marmosa lepida,1.623
+Manaus (Amazon),Mammals,Marmosa murina,3.155
+Manaus (Amazon),Mammals,Marmosops noctivagus,1.653
+Manaus (Amazon),Mammals,Marmosops parvidens,1.431
+Manaus (Amazon),Reptiles,Mastigodryas bifossatus,2.654
+Manaus (Amazon),Reptiles,Mastigodryas boddaerti,2.52
+Manaus (Amazon),Reptiles,Mastigodryas pleei,2.44
+Manaus (Amazon),Mammals,Mazama americana,4.658
+Manaus (Amazon),Mammals,Mazama nemorivaga,4.176
+Manaus (Amazon),Birds,Megaceryle torquata,2.501
+Manaus (Amazon),Birds,Megarynchus pitangua,1.845
+Manaus (Amazon),Birds,Megascops choliba,2.121
+Manaus (Amazon),Birds,Megascops watsonii,2.111
+Manaus (Amazon),Birds,Melanerpes cruentatus,1.764
+Manaus (Amazon),Reptiles,Melanosuchus niger,5.699
+Manaus (Amazon),Birds,Mesembrinibis cayennensis,2.879
+Manaus (Amazon),Reptiles,Mesoclemmys raniceps,3.282
+Manaus (Amazon),Mammals,Mesomys hispidus,2.243
+Manaus (Amazon),Mammals,Mesophylla macconnelli,0.84
+Manaus (Amazon),Mammals,Metachirus nudicaudatus,2.681
+Manaus (Amazon),Birds,Micrastur gilvicollis,2.32
+Manaus (Amazon),Birds,Micrastur mirandollei,2.74
+Manaus (Amazon),Birds,Micrastur ruficollis,2.25
+Manaus (Amazon),Birds,Micrastur semitorquatus,2.794
+Manaus (Amazon),Birds,Microbates collaris,1.009
+Manaus (Amazon),Birds,Microcerculus bambla,1.281
+Manaus (Amazon),Mammals,Micronycteris hirsuta,1.11
+Manaus (Amazon),Mammals,Micronycteris megalotis,0.806
+Manaus (Amazon),Mammals,Micronycteris microtis,0.813
+Manaus (Amazon),Mammals,Micronycteris minuta,0.839
+Manaus (Amazon),Mammals,Micronycteris schmidtorum,0.888
+Manaus (Amazon),Birds,Microrhopias quixensis,0.898
+Manaus (Amazon),Reptiles,Micrurus albicinctus,1.82
+Manaus (Amazon),Reptiles,Micrurus averyi,2.051
+Manaus (Amazon),Reptiles,Micrurus collaris,1.868
+Manaus (Amazon),Reptiles,Micrurus filiformis,1.89
+Manaus (Amazon),Reptiles,Micrurus hemprichii,2.311
+Manaus (Amazon),Reptiles,Micrurus lemniscatus,2.746
+Manaus (Amazon),Reptiles,Micrurus paraensis,1.738
+Manaus (Amazon),Reptiles,Micrurus spixii,2.895
+Manaus (Amazon),Reptiles,Micrurus surinamensis,2.696
+Manaus (Amazon),Birds,Milvago chimachima,2.499
+Manaus (Amazon),Mammals,Mimon crenulatum,1.143
+Manaus (Amazon),Birds,Mionectes macconnelli,1.13
+Manaus (Amazon),Birds,Mionectes oleagineus,1.048
+Manaus (Amazon),Birds,Mitu tomentosum,3.34
+Manaus (Amazon),Birds,Mitu tuberosum,3.442
+Manaus (Amazon),Mammals,Molossops mattogrossensis,0.874
+Manaus (Amazon),Mammals,Molossops temminckii,0.771
+Manaus (Amazon),Mammals,Molossus coibensis,1.193
+Manaus (Amazon),Mammals,Molossus currentium,1.25
+Manaus (Amazon),Mammals,Molossus molossus,1.193
+Manaus (Amazon),Mammals,Molossus rufus,1.501
+Manaus (Amazon),Birds,Molothrus bonariensis,1.618
+Manaus (Amazon),Birds,Molothrus oryzivorus,2.26
+Manaus (Amazon),Birds,Momotus momota,2.17
+Manaus (Amazon),Birds,Monasa atra,1.956
+Manaus (Amazon),Birds,Monasa morphoeus,1.944
+Manaus (Amazon),Birds,Monasa nigrifrons,1.991
+Manaus (Amazon),Mammals,Monodelphis arlindoi,1.903
+Manaus (Amazon),Mammals,Monodelphis brevicaudata,2.176
+Manaus (Amazon),Birds,Morphnus guianensis,3.243
+Manaus (Amazon),Mammals,Mustela africana,2.73
+Manaus (Amazon),Birds,Mycteria americana,3.477
+Manaus (Amazon),Birds,Myiarchus ferox,1.439
+Manaus (Amazon),Birds,Myiarchus swainsoni,1.4
+Manaus (Amazon),Birds,Myiarchus tuberculifer,1.248
+Manaus (Amazon),Birds,Myiobius atricaudus,1
+Manaus (Amazon),Birds,Myiobius barbatus,1.041
+Manaus (Amazon),Birds,Myiodynastes maculatus,1.635
+Manaus (Amazon),Birds,Myiopagis caniceps,1.021
+Manaus (Amazon),Birds,Myiopagis flavivertex,1.073
+Manaus (Amazon),Birds,Myiopagis gaimardii,1.08
+Manaus (Amazon),Birds,Myiornis ecaudatus,0.72
+Manaus (Amazon),Birds,Myiozetetes cayanensis,1.413
+Manaus (Amazon),Birds,Myiozetetes luteiventris,1.279
+Manaus (Amazon),Birds,Myiozetetes similis,1.447
+Manaus (Amazon),Mammals,Myoprocta acouchy,3.161
+Manaus (Amazon),Mammals,Myoprocta pratti,3.079
+Manaus (Amazon),Mammals,Myotis albescens,0.755
+Manaus (Amazon),Mammals,Myotis nigricans,0.755
+Manaus (Amazon),Mammals,Myotis riparius,0.908
+Manaus (Amazon),Mammals,Myotis simus,0.914
+Manaus (Amazon),Birds,Myrmeciza atrothorax,1.207
+Manaus (Amazon),Birds,Myrmeciza ferruginea,1.417
+Manaus (Amazon),Birds,Myrmeciza fortis,1.662
+Manaus (Amazon),Birds,Myrmeciza hemimelaena,1.204
+Manaus (Amazon),Mammals,Myrmecophaga tridactyla,4.597
+Manaus (Amazon),Birds,Myrmoborus lugubris,1.331
+Manaus (Amazon),Birds,Myrmoborus myotherinus,1.274
+Manaus (Amazon),Birds,Myrmochanes hemileucus,1.096
+Manaus (Amazon),Birds,Myrmornis torquata,1.669
+Manaus (Amazon),Birds,Myrmothera campanisona,1.672
+Manaus (Amazon),Birds,Myrmotherula assimilis,0.968
+Manaus (Amazon),Birds,Myrmotherula axillaris,0.908
+Manaus (Amazon),Birds,Myrmotherula brachyura,0.806
+Manaus (Amazon),Birds,Myrmotherula cherriei,0.914
+Manaus (Amazon),Birds,Myrmotherula guttata,1.041
+Manaus (Amazon),Birds,Myrmotherula gutturalis,0.964
+Manaus (Amazon),Birds,Myrmotherula hauxwelli,1.029
+Manaus (Amazon),Birds,Myrmotherula klagesi,0.892
+Manaus (Amazon),Birds,Myrmotherula longipennis,0.973
+Manaus (Amazon),Birds,Myrmotherula menetriesii,0.934
+Manaus (Amazon),Birds,Myrmotherula multostriata,0.903
+Manaus (Amazon),Birds,Myrmotherula sclateri,0.924
+Manaus (Amazon),Birds,Nasica longirostris,1.964
+Manaus (Amazon),Mammals,Nasua nasua,3.677
+Manaus (Amazon),Mammals,Neacomys paracou,1.161
+Manaus (Amazon),Mammals,Nectomys rattus,2.462
+Manaus (Amazon),Birds,Nemosia pileata,1.204
+Manaus (Amazon),Birds,Neochelidon tibialis,1.025
+Manaus (Amazon),Birds,Neochen jubata,3.097
+Manaus (Amazon),Birds,Neopelma chrysocephalum,1.19
+Manaus (Amazon),Birds,Neopipo cinnamomea,0.886
+Manaus (Amazon),Reptiles,Neusticurus bicarinatus,1.651
+Manaus (Amazon),Mammals,Noctilio albiventris,1.892
+Manaus (Amazon),Mammals,Noctilio leporinus,1.892
+Manaus (Amazon),Birds,Nonnula amaurocephala,1.19
+Manaus (Amazon),Birds,Nonnula rubecula,1.265
+Manaus (Amazon),Birds,Notharchus hyperrhynchus,1.982
+Manaus (Amazon),Birds,Notharchus macrorhynchos,2.025
+Manaus (Amazon),Birds,Notharchus tectus,1.428
+Manaus (Amazon),Birds,Nothocrax urumutum,3.23
+Manaus (Amazon),Birds,Nyctibius aethereus,2.644
+Manaus (Amazon),Birds,Nyctibius grandis,2.795
+Manaus (Amazon),Birds,Nyctibius griseus,2.305
+Manaus (Amazon),Birds,Nyctibius leucopterus,1.937
+Manaus (Amazon),Birds,Nyctidromus albicollis,1.762
+Manaus (Amazon),Mammals,Nyctinomops laticaudatus,1.146
+Manaus (Amazon),Mammals,Nyctinomops macrotis,1.477
+Manaus (Amazon),Birds,Nyctiphrynus ocellatus,1.598
+Manaus (Amazon),Birds,Nyctiprogne leucopyga,1.436
+Manaus (Amazon),Birds,Ochthornis littoralis,1.127
+Manaus (Amazon),Birds,Odontophorus gujanensis,2.497
+Manaus (Amazon),Birds,Odontophorus stellatus,2.526
+Manaus (Amazon),Mammals,Oecomys auyantepui,1.681
+Manaus (Amazon),Mammals,Oecomys bicolor,1.568
+Manaus (Amazon),Mammals,Oecomys concolor,1.826
+Manaus (Amazon),Mammals,Oecomys roberti,1.82
+Manaus (Amazon),Mammals,Oecomys rutilus,1.255
+Manaus (Amazon),Mammals,Oligoryzomys fulvescens,1.398
+Manaus (Amazon),Mammals,Oligoryzomys microtis,1.489
+Manaus (Amazon),Birds,Onychorhynchus coronatus,1.146
+Manaus (Amazon),Birds,Opisthocomus hoazin,2.843
+Manaus (Amazon),Birds,Ornithion inerme,0.845
+Manaus (Amazon),Birds,Ortalis guttata,2.739
+Manaus (Amazon),Birds,Ortalis motmot,2.716
+Manaus (Amazon),Birds,Orthopsittaca manilata,2.571
+Manaus (Amazon),Birds,Oryzoborus angolensis,1.114
+Manaus (Amazon),Amphibians,Osteocephalus buckleyi,1.255
+Manaus (Amazon),Amphibians,Osteocephalus cabrerai,0.875
+Manaus (Amazon),Amphibians,Osteocephalus leprieurii,0.94
+Manaus (Amazon),Amphibians,Osteocephalus oophagus,0.648
+Manaus (Amazon),Amphibians,Osteocephalus taurinus,1.699
+Manaus (Amazon),Reptiles,Oxybelis aeneus,2.534
+Manaus (Amazon),Reptiles,Oxybelis fulgidus,2.918
+Manaus (Amazon),Reptiles,Oxyrhopus formosus,2.256
+Manaus (Amazon),Reptiles,Oxyrhopus melanogenys,2.247
+Manaus (Amazon),Reptiles,Oxyrhopus occipitalis,2.34
+Manaus (Amazon),Reptiles,Oxyrhopus petolarius,3.095
+Manaus (Amazon),Reptiles,Oxyrhopus vanidicus,2.144
+Manaus (Amazon),Birds,Pachyramphus castaneus,1.29
+Manaus (Amazon),Birds,Pachyramphus marginatus,1.265
+Manaus (Amazon),Birds,Pachyramphus minor,1.563
+Manaus (Amazon),Birds,Pachyramphus polychopterus,1.318
+Manaus (Amazon),Birds,Pachyramphus rufus,1.274
+Manaus (Amazon),Birds,Pachyramphus surinamus,1.295
+Manaus (Amazon),Reptiles,Paleosuchus palpebrosus,4.255
+Manaus (Amazon),Reptiles,Paleosuchus trigonatus,4.176
+Manaus (Amazon),Mammals,Panthera onca,5
+Manaus (Amazon),Birds,Panyptila cayennensis,1.324
+Manaus (Amazon),Birds,Paroaria gularis,1.373
+Manaus (Amazon),Birds,Patagioenas cayennensis,2.36
+Manaus (Amazon),Birds,Patagioenas plumbea,2.252
+Manaus (Amazon),Birds,Patagioenas speciosa,2.412
+Manaus (Amazon),Birds,Patagioenas subvinacea,2.211
+Manaus (Amazon),Mammals,Pecari tajacu,4.623
+Manaus (Amazon),Reptiles,Peltocephalus dumerilianus,3.759
+Manaus (Amazon),Birds,Penelope jacquacu,3.173
+Manaus (Amazon),Birds,Penelope marail,2.944
+Manaus (Amazon),Birds,Percnostola rufifrons,1.378
+Manaus (Amazon),Birds,Perissocephalus tricolor,2.53
+Manaus (Amazon),Mammals,Peropteryx kappleri,0.993
+Manaus (Amazon),Mammals,Peropteryx leucoptera,0.944
+Manaus (Amazon),Mammals,Peropteryx macrotis,0.964
+Manaus (Amazon),Birds,Phaeomyias murina,1
+Manaus (Amazon),Birds,Phaeothlypis rivularis,1.13
+Manaus (Amazon),Birds,Phaethornis bourcieri,0.633
+Manaus (Amazon),Birds,Phaethornis malaris,0.771
+Manaus (Amazon),Birds,Phaethornis philippii,0.699
+Manaus (Amazon),Birds,Phaethornis ruber,0.38
+Manaus (Amazon),Birds,Phaethornis rupurumii,0.568
+Manaus (Amazon),Birds,Phaethornis superciliosus,0.799
+Manaus (Amazon),Birds,Phaetusa simplex,2.371
+Manaus (Amazon),Birds,Phalacrocorax brasilianus,3.093
+Manaus (Amazon),Birds,Pharomachrus pavoninus,2.212
+Manaus (Amazon),Mammals,Philander opossum,2.876
+Manaus (Amazon),Reptiles,Philodryas argentea,2.545
+Manaus (Amazon),Reptiles,Philodryas georgeboulengeri,2.202
+Manaus (Amazon),Reptiles,Philodryas olfersii,2.656
+Manaus (Amazon),Reptiles,Philodryas viridissima,2.428
+Manaus (Amazon),Birds,Philydor erythrocercum,1.403
+Manaus (Amazon),Birds,Philydor pyrrhodes,1.484
+Manaus (Amazon),Birds,Phlegopsis erythroptera,1.737
+Manaus (Amazon),Birds,Phlegopsis nigromaculata,1.656
+Manaus (Amazon),Birds,Phoenicircus carnifex,1.918
+Manaus (Amazon),Birds,Phoenicircus nigricollis,1.984
+Manaus (Amazon),Reptiles,Phrynops geoffroanus,3.349
+Manaus (Amazon),Reptiles,Phrynops tuberosus,3.489
+Manaus (Amazon),Mammals,Phylloderma stenops,1.747
+Manaus (Amazon),Amphibians,Phyllomedusa bicolor,1.991
+Manaus (Amazon),Amphibians,Phyllomedusa hypochondrialis,0.681
+Manaus (Amazon),Amphibians,Phyllomedusa tarsius,1.477
+Manaus (Amazon),Amphibians,Phyllomedusa tomopterna,0.991
+Manaus (Amazon),Amphibians,Phyllomedusa vaillantii,1.55
+Manaus (Amazon),Mammals,Phyllostomus discolor,1.637
+Manaus (Amazon),Mammals,Phyllostomus elongatus,1.621
+Manaus (Amazon),Mammals,Phyllostomus hastatus,1.961
+Manaus (Amazon),Mammals,Phyllostomus latifolius,1.491
+Manaus (Amazon),Amphibians,Physalaemus ephippifer,0.38
+Manaus (Amazon),Amphibians,Phyzelaphryne miriamae,0
+Manaus (Amazon),Birds,Piaya cayana,2.009
+Manaus (Amazon),Birds,Piaya melanogaster,2.012
+Manaus (Amazon),Birds,Piculus chrysochloros,1.944
+Manaus (Amazon),Birds,Piculus flavigula,1.74
+Manaus (Amazon),Birds,Piculus leucolaemus,1.839
+Manaus (Amazon),Birds,Picumnus exilis,0.968
+Manaus (Amazon),Birds,Pilherodius pileatus,2.755
+Manaus (Amazon),Birds,Pionites leucogaster,2.19
+Manaus (Amazon),Birds,Pionites melanocephalus,2.173
+Manaus (Amazon),Birds,Pionus fuscus,2.314
+Manaus (Amazon),Birds,Pionus menstruus,2.4
+Manaus (Amazon),Amphibians,Pipa arrabali,0.845
+Manaus (Amazon),Amphibians,Pipa pipa,2.328
+Manaus (Amazon),Amphibians,Pipa snethlageae,1.722
+Manaus (Amazon),Birds,Pipile cujubi,3.078
+Manaus (Amazon),Birds,Pipile pipile,3.259
+Manaus (Amazon),Birds,Pipra aureola,1.208
+Manaus (Amazon),Birds,Pipra erythrocephala,1.128
+Manaus (Amazon),Birds,Pipra filicauda,1.188
+Manaus (Amazon),Birds,Pipra pipra,1.046
+Manaus (Amazon),Birds,Pipra rubrocapilla,1.079
+Manaus (Amazon),Birds,Piprites chloris,1.204
+Manaus (Amazon),Birds,Pitangus lictor,1.407
+Manaus (Amazon),Birds,Pitangus sulphuratus,1.798
+Manaus (Amazon),Mammals,Pithecia chrysocephala,3.279
+Manaus (Amazon),Mammals,Pithecia pissinattii,3.204
+Manaus (Amazon),Birds,Pithys albifrons,1.289
+Manaus (Amazon),Reptiles,Platemys platycephala,2.544
+Manaus (Amazon),Birds,Platyrinchus coronatus,0.961
+Manaus (Amazon),Birds,Platyrinchus platyrhynchos,1.079
+Manaus (Amazon),Birds,Platyrinchus saturatus,1.029
+Manaus (Amazon),Mammals,Platyrrhinus brachycephalus,1.154
+Manaus (Amazon),Mammals,Platyrrhinus fusciventris,1.223
+Manaus (Amazon),Mammals,Platyrrhinus helleri,1.13
+Manaus (Amazon),Reptiles,Plica plica,2.227
+Manaus (Amazon),Reptiles,Plica umbra,1.554
+Manaus (Amazon),Birds,Pluvialis dominica,2.297
+Manaus (Amazon),Birds,Podager nacunda,2.201
+Manaus (Amazon),Reptiles,Podocnemis erythrocephala,3.15
+Manaus (Amazon),Reptiles,Podocnemis expansa,4.559
+Manaus (Amazon),Reptiles,Podocnemis sextuberculata,3.58
+Manaus (Amazon),Reptiles,Podocnemis unifilis,4.146
+Manaus (Amazon),Birds,Poecilotriccus fumifrons,0.82
+Manaus (Amazon),Birds,Poecilotriccus latirostris,0.908
+Manaus (Amazon),Birds,Polioptila guianensis,0.775
+Manaus (Amazon),Birds,Polioptila plumbea,0.806
+Manaus (Amazon),Reptiles,Polychrus marmoratus,2.005
+Manaus (Amazon),Birds,Polytmus theresiae,0.58
+Manaus (Amazon),Birds,Porphyrio flavirostris,1.967
+Manaus (Amazon),Birds,Porphyrio martinica,2.371
+Manaus (Amazon),Birds,Porphyrolaema porphyrolaema,1.778
+Manaus (Amazon),Reptiles,Potamites ecpleopus,1.176
+Manaus (Amazon),Amphibians,Potamotyphlus kaupii,2.572
+Manaus (Amazon),Mammals,Potos flavus,3.477
+Manaus (Amazon),Mammals,Priodontes maximus,4.778
+Manaus (Amazon),Amphibians,Pristimantis fenestratus,1
+Manaus (Amazon),Amphibians,Pristimantis zimmermanae,0.146
+Manaus (Amazon),Mammals,Procyon cancrivorus,3.842
+Manaus (Amazon),Mammals,Proechimys cuvieri,2.531
+Manaus (Amazon),Mammals,Proechimys guyannensis,2.552
+Manaus (Amazon),Mammals,Proechimys quadruplicatus,2.699
+Manaus (Amazon),Mammals,Proechimys steerei,2.653
+Manaus (Amazon),Birds,Progne chalybea,1.699
+Manaus (Amazon),Mammals,Promops nasutus,1.19
+Manaus (Amazon),Birds,Psarocolius angustifrons,2.434
+Manaus (Amazon),Birds,Psarocolius bifasciatus,2.526
+Manaus (Amazon),Birds,Psarocolius decumanus,2.314
+Manaus (Amazon),Birds,Psarocolius viridis,2.458
+Manaus (Amazon),Amphibians,Pseudis paradoxa,1.415
+Manaus (Amazon),Reptiles,Pseudoboa coronata,2.308
+Manaus (Amazon),Reptiles,Pseudoboa martinsi,2.322
+Manaus (Amazon),Reptiles,Pseudoboa neuwiedii,2.443
+Manaus (Amazon),Reptiles,Pseudoboa nigra,2.722
+Manaus (Amazon),Reptiles,Pseudoeryx plicatilis,2.301
+Manaus (Amazon),Reptiles,Pseudogonatodes guianensis,-0.155
+Manaus (Amazon),Amphibians,Pseudopaludicola boliviana,-0.398
+Manaus (Amazon),Reptiles,Pseustes poecilonotus,3.03
+Manaus (Amazon),Reptiles,Pseustes sexcarinatus,2.4
+Manaus (Amazon),Birds,Psophia crepitans,3.176
+Manaus (Amazon),Birds,Psophia leucoptera,3.176
+Manaus (Amazon),Birds,Pteroglossus azara,2.16
+Manaus (Amazon),Birds,Pteroglossus castanotis,2.439
+Manaus (Amazon),Birds,Pteroglossus inscriptus,2.1
+Manaus (Amazon),Birds,Pteroglossus viridis,2.13
+Manaus (Amazon),Mammals,Pteronotus parnellii,1.301
+Manaus (Amazon),Mammals,Pteronura brasiliensis,4.415
+Manaus (Amazon),Reptiles,Ptychoglossus brevifrontalis,0.875
+Manaus (Amazon),Birds,Pulsatrix perspicillata,3.097
+Manaus (Amazon),Mammals,Puma concolor,5.356
+Manaus (Amazon),Birds,Pygiptila stellaris,1.382
+Manaus (Amazon),Birds,Pyrilia barrabandi,2.146
+Manaus (Amazon),Birds,Pyrilia caica,2.121
+Manaus (Amazon),Birds,Pyrrhura melanura,1.848
+Manaus (Amazon),Birds,Pyrrhura picta,1.845
+Manaus (Amazon),Birds,Ramphastos tucanus,2.846
+Manaus (Amazon),Birds,Ramphastos vitellinus,2.557
+Manaus (Amazon),Birds,Ramphocaenus melanurus,1
+Manaus (Amazon),Birds,Ramphocelus carbo,1.414
+Manaus (Amazon),Birds,Ramphocelus nigrogularis,1.491
+Manaus (Amazon),Birds,Ramphotrigon ruficauda,1.265
+Manaus (Amazon),Amphibians,Rana palmipes,1.914
+Manaus (Amazon),Amphibians,Ranitomeya ventrimaculata,-0.26
+Manaus (Amazon),Amphibians,Rhaebo guttatus,1.875
+Manaus (Amazon),Birds,Rhegmatorhina melanosticta,1.491
+Manaus (Amazon),Amphibians,Rhinella castaneotica,0.964
+Manaus (Amazon),Amphibians,Rhinella granulosa,0.875
+Manaus (Amazon),Amphibians,Rhinella major,1.253
+Manaus (Amazon),Amphibians,Rhinella margaritifera,1.47
+Manaus (Amazon),Amphibians,Rhinella marina,1.978
+Manaus (Amazon),Amphibians,Rhinella proboscidea,0.967
+Manaus (Amazon),Reptiles,Rhinemys rufipes,3.123
+Manaus (Amazon),Reptiles,Rhinobothryum lentiginosum,2.591
+Manaus (Amazon),Mammals,Rhinophylla fischerae,1.025
+Manaus (Amazon),Mammals,Rhinophylla pumilio,1.114
+Manaus (Amazon),Mammals,Rhipidomys leucodactylus,1.903
+Manaus (Amazon),Mammals,Rhipidomys nitela,1.954
+Manaus (Amazon),Mammals,Rhogeessa io,0.699
+Manaus (Amazon),Birds,Rhynchocyclus olivaceus,1.328
+Manaus (Amazon),Mammals,Rhynchonycteris naso,0.617
+Manaus (Amazon),Birds,Rhytipterna immunda,1.438
+Manaus (Amazon),Birds,Rhytipterna simplex,1.502
+Manaus (Amazon),Birds,Rostrhamus sociabilis,2.565
+Manaus (Amazon),Birds,Rupicola rupicola,2.289
+Manaus (Amazon),Birds,Rynchops niger,2.574
+Manaus (Amazon),Mammals,Saccopteryx bilineata,0.907
+Manaus (Amazon),Mammals,Saccopteryx canescens,0.533
+Manaus (Amazon),Mammals,Saccopteryx leptura,0.674
+Manaus (Amazon),Mammals,Saguinus bicolor,2.695
+Manaus (Amazon),Mammals,Saguinus midas,2.743
+Manaus (Amazon),Mammals,Saimiri sciureus,2.966
+Manaus (Amazon),Mammals,Saimiri ustus,3
+Manaus (Amazon),Birds,Sakesphorus canadensis,1.387
+Manaus (Amazon),Birds,Sakesphorus luctuosus,1.497
+Manaus (Amazon),Birds,Saltator coerulescens,1.74
+Manaus (Amazon),Birds,Saltator grossus,1.645
+Manaus (Amazon),Birds,Saltator maximus,1.678
+Manaus (Amazon),Reptiles,Salvator merianae,3.647
+Manaus (Amazon),Mammals,Sapajus apella,3.398
+Manaus (Amazon),Mammals,Sapajus macrocephalus,3.505
+Manaus (Amazon),Birds,Sarcoramphus papa,3.58
+Manaus (Amazon),Amphibians,Scarthyla goinorum,-0.046
+Manaus (Amazon),Birds,Schiffornis major,1.491
+Manaus (Amazon),Birds,Schiffornis turdina,1.501
+Manaus (Amazon),Birds,Schistocichla humaythae,1.41
+Manaus (Amazon),Amphibians,Scinax boesemani,0.59
+Manaus (Amazon),Amphibians,Scinax cruentommus,0
+Manaus (Amazon),Amphibians,Scinax garbei,0.954
+Manaus (Amazon),Amphibians,Scinax nebulosus,-0.056
+Manaus (Amazon),Amphibians,Scinax ruber,0.813
+Manaus (Amazon),Amphibians,Scinax x-signatus,0.079
+Manaus (Amazon),Mammals,Sciurus aestuans,2.301
+Manaus (Amazon),Mammals,Sciurus gilvigularis,2.146
+Manaus (Amazon),Mammals,Sciurus igniventris,2.845
+Manaus (Amazon),Birds,Sclateria naevia,1.391
+Manaus (Amazon),Mammals,Scleronycteris ega,1.695
+Manaus (Amazon),Birds,Sclerurus caudacutus,1.559
+Manaus (Amazon),Birds,Sclerurus mexicanus,1.4
+Manaus (Amazon),Birds,Sclerurus rufigularis,1.334
+Manaus (Amazon),Birds,Selenidera nattereri,2.2
+Manaus (Amazon),Birds,Selenidera piperivora,2.167
+Manaus (Amazon),Birds,Selenidera reinwardtii,2.209
+Manaus (Amazon),Birds,Serpophaga hypoleuca,0.783
+Manaus (Amazon),Reptiles,Siagonodon septemstriatus,0.74
+Manaus (Amazon),Reptiles,Sibon nebulatus,2.241
+Manaus (Amazon),Birds,Sicalis columbiana,1.127
+Manaus (Amazon),Reptiles,Siphlophis cervinus,2.251
+Manaus (Amazon),Reptiles,Siphlophis compressus,2.622
+Manaus (Amazon),Reptiles,Siphlophis worontzowi,2.138
+Manaus (Amazon),Amphibians,Siphonops annulatus,2.058
+Manaus (Amazon),Birds,Sirystes sibilator,1.509
+Manaus (Amazon),Birds,Sittasomus griseicapillus,1.118
+Manaus (Amazon),Mammals,Sotalia fluviatilis,4.778
+Manaus (Amazon),Mammals,Speothos venaticus,3.801
+Manaus (Amazon),Amphibians,Sphaenorhynchus carneus,-0.456
+Manaus (Amazon),Amphibians,Sphaenorhynchus dorisae,0.613
+Manaus (Amazon),Amphibians,Sphaenorhynchus lacteus,0.792
+Manaus (Amazon),Mammals,Sphaeronycteris toxophyllum,1.23
+Manaus (Amazon),Reptiles,Spilotes pullatus,3.481
+Manaus (Amazon),Reptiles,Spilotes sulphureus,3.185
+Manaus (Amazon),Birds,Spizaetus melanoleucus,2.929
+Manaus (Amazon),Birds,Spizaetus ornatus,3.078
+Manaus (Amazon),Birds,Spizaetus tyrannus,3.003
+Manaus (Amazon),Birds,Sporophila americana,1.041
+Manaus (Amazon),Birds,Sporophila castaneiventris,0.892
+Manaus (Amazon),Birds,Stelgidopteryx ruficollis,1.207
+Manaus (Amazon),Birds,Sterna hirundo,2.114
+Manaus (Amazon),Birds,Sterna superciliaris,1.667
+Manaus (Amazon),Birds,Stigmatura napensis,0.99
+Manaus (Amazon),Birds,Strix huhula,2.568
+Manaus (Amazon),Birds,Strix virgata,2.453
+Manaus (Amazon),Birds,Sturnella militaris,1.681
+Manaus (Amazon),Mammals,Sturnira tildae,1.387
+Manaus (Amazon),Birds,Sublegatus obscurior,1.204
+Manaus (Amazon),Birds,Synallaxis albescens,1.049
+Manaus (Amazon),Birds,Synallaxis albigularis,1.188
+Manaus (Amazon),Birds,Synallaxis gujanensis,1.258
+Manaus (Amazon),Birds,Synallaxis propinqua,1.299
+Manaus (Amazon),Birds,Synallaxis rutilans,1.223
+Manaus (Amazon),Amphibians,Synapturanus mirandaribeiroi,0.718
+Manaus (Amazon),Amphibians,Synapturanus salseri,0.55
+Manaus (Amazon),Amphibians,Syncope bassleri,0.588
+Manaus (Amazon),Amphibians,Syncope hudsoni,0.435
+Manaus (Amazon),Birds,Tachornis squamata,1.04
+Manaus (Amazon),Birds,Tachycineta albiventer,1.248
+Manaus (Amazon),Birds,Tachyphonus cristatus,1.274
+Manaus (Amazon),Birds,Tachyphonus luctuosus,1.114
+Manaus (Amazon),Birds,Tachyphonus surinamus,1.279
+Manaus (Amazon),Reptiles,Taeniophallus brevirostris,1.474
+Manaus (Amazon),Reptiles,Taeniophallus nicagus,1.384
+Manaus (Amazon),Reptiles,Taeniophallus occipitalis,1.607
+Manaus (Amazon),Mammals,Tamandua tetradactyla,3.742
+Manaus (Amazon),Birds,Tangara chilensis,1.296
+Manaus (Amazon),Birds,Tangara mexicana,1.312
+Manaus (Amazon),Birds,Tangara punctata,1.176
+Manaus (Amazon),Birds,Tangara schrankii,1.279
+Manaus (Amazon),Birds,Tangara varia,1
+Manaus (Amazon),Birds,Tangara velia,1.322
+Manaus (Amazon),Reptiles,Tantilla melanocephala,1.188
+Manaus (Amazon),Birds,Tapera naevia,1.716
+Manaus (Amazon),Mammals,Tapirus terrestris,5.398
+Manaus (Amazon),Birds,Taraba major,1.772
+Manaus (Amazon),Mammals,Tayassu pecari,4.602
+Manaus (Amazon),Birds,Terenotriccus erythrurus,0.869
+Manaus (Amazon),Birds,Terenura spodioptila,0.813
+Manaus (Amazon),Birds,Tersina viridis,1.462
+Manaus (Amazon),Birds,Thalurania furcata,0.622
+Manaus (Amazon),Reptiles,Thamnodynastes lanei,1.749
+Manaus (Amazon),Reptiles,Thamnodynastes pallidus,1.348
+Manaus (Amazon),Birds,Thamnomanes ardesiacus,1.248
+Manaus (Amazon),Birds,Thamnomanes caesius,1.196
+Manaus (Amazon),Birds,Thamnophilus aethiops,1.41
+Manaus (Amazon),Birds,Thamnophilus amazonicus,1.271
+Manaus (Amazon),Birds,Thamnophilus cryptoleucus,1.439
+Manaus (Amazon),Birds,Thamnophilus doliatus,1.432
+Manaus (Amazon),Birds,Thamnophilus murinus,1.286
+Manaus (Amazon),Birds,Thamnophilus nigrocinereus,1.477
+Manaus (Amazon),Birds,Thamnophilus punctatus,1.288
+Manaus (Amazon),Birds,Thamnophilus schistaceus,1.307
+Manaus (Amazon),Reptiles,Thecadactylus rapicauda,1.703
+Manaus (Amazon),Birds,Thlypopsis sordida,1.23
+Manaus (Amazon),Birds,Thraupis episcopus,1.544
+Manaus (Amazon),Birds,Thraupis palmarum,1.591
+Manaus (Amazon),Birds,Threnetes leucurus,0.748
+Manaus (Amazon),Birds,Thryothorus coraya,1.236
+Manaus (Amazon),Birds,Thryothorus genibarbis,1.283
+Manaus (Amazon),Birds,Thryothorus leucotis,1.289
+Manaus (Amazon),Mammals,Thyroptera discifera,0.496
+Manaus (Amazon),Mammals,Thyroptera tricolor,0.655
+Manaus (Amazon),Birds,Tigrisoma lineatum,2.91
+Manaus (Amazon),Birds,Tinamus guttatus,2.836
+Manaus (Amazon),Birds,Tinamus major,3.041
+Manaus (Amazon),Birds,Tityra cayana,1.833
+Manaus (Amazon),Birds,Tityra inquisitor,1.634
+Manaus (Amazon),Birds,Tityra semifasciata,1.899
+Manaus (Amazon),Birds,Todirostrum chrysocrotaphum,0.845
+Manaus (Amazon),Birds,Todirostrum cinereum,0.799
+Manaus (Amazon),Birds,Todirostrum maculatum,0.863
+Manaus (Amazon),Birds,Todirostrum pictum,0.833
+Manaus (Amazon),Birds,Tolmomyias assimilis,1.23
+Manaus (Amazon),Birds,Tolmomyias flaviventris,1.086
+Manaus (Amazon),Birds,Tolmomyias poliocephalus,1.033
+Manaus (Amazon),Birds,Tolmomyias sulphurescens,1.155
+Manaus (Amazon),Mammals,Tonatia saurophila,1.477
+Manaus (Amazon),Birds,Topaza pella,1
+Manaus (Amazon),Birds,Topaza pyra,1.083
+Manaus (Amazon),Mammals,Toromys grandis,2.766
+Manaus (Amazon),Birds,Touit purpuratus,1.776
+Manaus (Amazon),Mammals,Trachops cirrhosus,1.576
+Manaus (Amazon),Amphibians,Trachycephalus coriaceus,1.38
+Manaus (Amazon),Amphibians,Trachycephalus resinifictrix,1.681
+Manaus (Amazon),Amphibians,Trachycephalus venulosus,1.755
+Manaus (Amazon),Reptiles,Tretioscincus agilis,0.74
+Manaus (Amazon),Reptiles,Tretioscincus oriximinensis,0.491
+Manaus (Amazon),Mammals,Trichechus inunguis,5.681
+Manaus (Amazon),Reptiles,Trilepida macrolepis,1.013
+Manaus (Amazon),Birds,Troglodytes aedon,1.041
+Manaus (Amazon),Birds,Trogon collaris,1.845
+Manaus (Amazon),Birds,Trogon curucui,1.732
+Manaus (Amazon),Birds,Trogon melanurus,2.057
+Manaus (Amazon),Birds,Trogon rufus,1.731
+Manaus (Amazon),Birds,Trogon violaceus,1.667
+Manaus (Amazon),Birds,Trogon viridis,1.953
+Manaus (Amazon),Reptiles,Tropidurus hispidus,1.943
+Manaus (Amazon),Reptiles,Tropidurus torquatus,1.899
+Manaus (Amazon),Birds,Tryngites subruficollis,1.793
+Manaus (Amazon),Reptiles,Tupinambis teguixin,3.647
+Manaus (Amazon),Birds,Turdus albicollis,1.732
+Manaus (Amazon),Birds,Turdus fumigatus,1.879
+Manaus (Amazon),Birds,Turdus ignobilis,1.805
+Manaus (Amazon),Birds,Turdus lawrencii,1.861
+Manaus (Amazon),Birds,Turdus leucomelas,1.839
+Manaus (Amazon),Amphibians,Typhlonectes compressicauda,2.778
+Manaus (Amazon),Reptiles,Typhlophis squamosus,0.623
+Manaus (Amazon),Birds,Tyranneutes stolzmanni,0.857
+Manaus (Amazon),Birds,Tyranneutes virescens,0.856
+Manaus (Amazon),Birds,Tyrannopsis sulphurea,1.729
+Manaus (Amazon),Birds,Tyrannulus elatus,0.845
+Manaus (Amazon),Birds,Tyrannus melancholicus,1.573
+Manaus (Amazon),Birds,Tyrannus savana,1.504
+Manaus (Amazon),Birds,Tyto alba,2.845
+Manaus (Amazon),Reptiles,Uracentron azureum,1.403
+Manaus (Amazon),Reptiles,Uranoscodon superciliosus,2.152
+Manaus (Amazon),Mammals,Uroderma bilobatum,1.223
+Manaus (Amazon),Mammals,Uroderma magnirostrum,1.238
+Manaus (Amazon),Mammals,Vampyressa bidens,1.076
+Manaus (Amazon),Mammals,Vampyrodes caraccioli,1.555
+Manaus (Amazon),Birds,Vanellus cayanus,1.879
+Manaus (Amazon),Birds,Vanellus chilensis,2.515
+Manaus (Amazon),Reptiles,Varzea bistriata,1.453
+Manaus (Amazon),Birds,Veniliornis affinis,1.542
+Manaus (Amazon),Birds,Veniliornis cassini,1.539
+Manaus (Amazon),Birds,Veniliornis passerinus,1.507
+Manaus (Amazon),Birds,Vireolanius leucotis,1.415
+Manaus (Amazon),Birds,Volatinia jacarina,0.987
+Manaus (Amazon),Birds,Willisornis poecilinotus,1.265
+Manaus (Amazon),Reptiles,Xenodon rabdocephalus,2.08
+Manaus (Amazon),Reptiles,Xenodon severus,2.99
+Manaus (Amazon),Reptiles,Xenopholis scalaris,1.083
+Manaus (Amazon),Birds,Xenopipo atronitens,1.191
+Manaus (Amazon),Birds,Xenops milleri,1.086
+Manaus (Amazon),Birds,Xenops minutus,1.025
+Manaus (Amazon),Birds,Xiphocolaptes promeropirhynchus,1.969
+Manaus (Amazon),Birds,Xipholena punicea,1.833
+Manaus (Amazon),Birds,Xiphorhynchus guttatus,1.776
+Manaus (Amazon),Birds,Xiphorhynchus obsoletus,1.513
+Manaus (Amazon),Birds,Xiphorhynchus ocellatus,1.564
+Manaus (Amazon),Birds,Xiphorhynchus pardalotus,1.539
+Manaus (Amazon),Birds,Zebrilus undulatus,2.09
+Manaus (Amazon),Birds,Zimmerius acer,0.853
+Manaus (Amazon),Birds,Zimmerius gracilipes,0.853

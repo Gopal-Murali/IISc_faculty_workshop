@@ -291,69 +291,125 @@
     "href": "session3.html",
     "title": "Session 3: Hands-on",
     "section": "",
-    "text": "In this session you will follow the full workflow of a macroecological study, using data that have already been collected by others: where species occur, what their traits are, and what the environment is like. You will put these on a grid, map a trait, and test whether it is related to climate.\nAll code runs in your browser. Click Run Code on each cell, and wait for the first cell to finish loading before moving on.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe answer you get can depend on how you set up the analysis: the size of the grid, how you handle neighbouring cells, and where the data came from."
+    "text": "Do larger animals live in colder places? This is Bergmann’s rule, one of the oldest patterns in ecology. In this session you will test it for the world’s amphibians, birds, mammals or reptiles, using a published database of more than 33,000 species.\nYou won’t need to write code. At each step you make a scientific choice, such as which animals, which grid size or which model, run it, and see what changes.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe answer to a macroecological question can depend on how you ask it: which group, which scale, and how you deal with the fact that nearby places, and related species, are not independent."
   },
   {
     "objectID": "session3.html#overview",
     "href": "session3.html#overview",
     "title": "Session 3: Hands-on",
     "section": "",
-    "text": "In this session you will follow the full workflow of a macroecological study, using data that have already been collected by others: where species occur, what their traits are, and what the environment is like. You will put these on a grid, map a trait, and test whether it is related to climate.\nAll code runs in your browser. Click Run Code on each cell, and wait for the first cell to finish loading before moving on.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe answer you get can depend on how you set up the analysis: the size of the grid, how you handle neighbouring cells, and where the data came from."
+    "text": "Do larger animals live in colder places? This is Bergmann’s rule, one of the oldest patterns in ecology. In this session you will test it for the world’s amphibians, birds, mammals or reptiles, using a published database of more than 33,000 species.\nYou won’t need to write code. At each step you make a scientific choice, such as which animals, which grid size or which model, run it, and see what changes.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nThe answer to a macroecological question can depend on how you ask it: which group, which scale, and how you deal with the fact that nearby places, and related species, are not independent."
   },
   {
-    "objectID": "session3.html#the-workflow",
-    "href": "session3.html#the-workflow",
+    "objectID": "session3.html#learning-goals",
+    "href": "session3.html#learning-goals",
     "title": "Session 3: Hands-on",
-    "section": "The workflow",
-    "text": "The workflow\n\nPredict. Write down what you expect before running anything.\nDistribution data. Load where each species has been recorded.\nTrait data. Join a trait, such as body mass, to each species.\nGrid. Summarise species and traits per grid cell.\nEnvironment. Join climate values to each cell.\nCorrelate. Test the relationship between the trait and climate.\nCheck. Repeat at a second grid size, test for spatial autocorrelation, and map how well each cell was sampled."
+    "section": "Learning goals",
+    "text": "Learning goals\nBy the end of this session, you will be able to:\n\nDescribe the workflow of a macroecological study, from species ranges to a tested pattern\nExplain how grid size can change a result\nDetect spatial autocorrelation and account for it in a model\nRecognise data gaps in a real dataset"
   },
   {
-    "objectID": "session3.html#step-0-test-that-r-runs-in-your-browser",
-    "href": "session3.html#step-0-test-that-r-runs-in-your-browser",
+    "objectID": "session3.html#how-this-page-works",
+    "href": "session3.html#how-this-page-works",
     "title": "Session 3: Hands-on",
-    "section": "Step 0: Test that R runs in your browser",
-    "text": "Step 0: Test that R runs in your browser\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nIf you see 2, you are ready."
+    "section": "How this page works",
+    "text": "How this page works\n\n\n\n\n\n\nTipThree ways to use this page\n\n\n\n\nExplore: click Run Code on each box. Change the words or numbers in quotes where the box says so, and run again.\nLook inside: every box calls a short function. To see how it works, open the helper functions.\nTake it home: download the data and code to run everything in RStudio.\n\n\n\nThe first box takes a little while to load, because R is starting in your browser. After that, most boxes run in a few seconds."
   },
   {
-    "objectID": "session3.html#step-1-your-prediction",
-    "href": "session3.html#step-1-your-prediction",
+    "objectID": "session3.html#step-0-check-that-r-is-running-2-min",
+    "href": "session3.html#step-0-check-that-r-is-running-2-min",
     "title": "Session 3: Hands-on",
-    "section": "Step 1: Your prediction",
-    "text": "Step 1: Your prediction\n\n\n\n\n\n\nTipWrite it down\n\n\n\nBefore looking at the data, write one sentence: what do you expect the relationship between body size and temperature to be, and why?"
+    "section": "Step 0: Check that R is running (2 min)",
+    "text": "Step 0: Check that R is running (2 min)\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nIf you see a number above 33,000, you’re ready."
   },
   {
-    "objectID": "session3.html#steps-27",
-    "href": "session3.html#steps-27",
+    "objectID": "session3.html#why-an-equal-area-grid-5-min",
+    "href": "session3.html#why-an-equal-area-grid-5-min",
     "title": "Session 3: Hands-on",
-    "section": "Steps 2–7",
-    "text": "Steps 2–7\nExercise code and data will be added here."
+    "section": "Why an equal-area grid? (5 min)",
+    "text": "Why an equal-area grid? (5 min)\nTo compare places, every grid cell should cover the same area. A grid of 1° × 1° squares doesn’t: lines of longitude get closer together towards the poles. Run this to see the area of a 1° × 1° cell at different latitudes.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nA cell at 60° covers about half the area of one at the equator, so it would hold fewer species just because it is smaller. The data here use an equal-area grid (the Behrmann projection), where every cell covers the same area, about 110 × 110 km at the equator. All maps on this page are drawn in that projection."
   },
   {
-    "objectID": "session3.html#methods-in-focus",
-    "href": "session3.html#methods-in-focus",
+    "objectID": "session3.html#step-1-choose-your-animals-and-predict-8-min",
+    "href": "session3.html#step-1-choose-your-animals-and-predict-8-min",
     "title": "Session 3: Hands-on",
-    "section": "Methods in focus",
-    "text": "Methods in focus\n\nUsing existing data. Occurrence records, range maps, trait databases and climate layers are collected for other purposes. Each has gaps and biases.\nGridding. Choosing a cell size is choosing a grain. There is no single correct size.\nSpatial autocorrelation. Neighbouring cells tend to be similar, so they are not independent data points. Ignoring this can make a relationship look stronger than it is. Moran’s I measures how similar neighbouring values are.\nSampling effort. Some places have many more records than others. A map of record counts shows where results are least reliable."
+    "section": "Step 1: Choose your animals and predict (8 min)",
+    "text": "Step 1: Choose your animals and predict (8 min)\nEach group takes one class of animals. Type your group’s choice between the quotes: \"Amphibians\", \"Birds\", \"Mammals\" or \"Reptiles\".\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\n\n\n\n\n\nImportantBefore you go on: write down a prediction\n\n\n\nWill your animals be larger, on average, in colder places? Will the pattern be strong or weak? Write one sentence with your reasoning."
   },
   {
-    "objectID": "session3.html#discussion",
-    "href": "session3.html#discussion",
+    "objectID": "session3.html#step-2-warm-up-one-place-versus-the-whole-world-8-min",
+    "href": "session3.html#step-2-warm-up-one-place-versus-the-whole-world-8-min",
     "title": "Session 3: Hands-on",
-    "section": "Discussion",
-    "text": "Discussion\n\nDid the result match your prediction?\nDid the result change when you changed the grid size? Why?\nWhere on the map is the data weakest, and how might that affect the result?\nWhich part of this workflow could your students do in one class?"
+    "section": "Step 2: Warm-up: one place versus the whole world (8 min)",
+    "text": "Step 2: Warm-up: one place versus the whole world (8 min)\nBrown and Maurer (1989) found that the body-size distribution of a whole continent looked different from that of a single community. Compare the world’s species with those in one 110 km grid cell. Try \"Bengaluru\", \"Manaus (Amazon)\" or \"London\".\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nWhat is missing from the local community compared with the world?\nDoes the shape change between places?"
   },
   {
-    "objectID": "session3.html#teaching-kit",
-    "href": "session3.html#teaching-kit",
+    "objectID": "session3.html#step-3-map-body-size-8-min",
+    "href": "session3.html#step-3-map-body-size-8-min",
     "title": "Session 3: Hands-on",
-    "section": "Teaching kit",
-    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nOccurrence record\nA record of a species at a place and time\n\n\nTrait\nA measurable property of a species, such as body mass\n\n\nSpatial autocorrelation\nThe tendency for nearby places to have similar values\n\n\nMoran’s I\nA measure of spatial autocorrelation\n\n\nSampling bias\nUneven effort in where data were collected\n\n\n\nOffline activity (no computers)\nGive groups a printed grid map with species records and a table of body masses. Each group calculates the average body mass for a few cells, then compares cells in the north and south of the map."
+    "section": "Step 3: Map body size (8 min)",
+    "text": "Step 3: Map body size (8 min)\nThe data come from the range maps of every species, overlaid on the grid. For each cell, we take the average body mass of all species of your group that occur there. Grey cells have too few species of your group to calculate an average.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nWhere are the cells with the largest average body size?\nDoes it look like a gradient from the equator to the poles?\n\nEach colour holds the same number of cells, so the map shows where a cell ranks relative to others, not how big the differences are."
   },
   {
-    "objectID": "session3.html#data-sources",
-    "href": "session3.html#data-sources",
+    "objectID": "session3.html#step-4-test-bergmanns-rule-8-min",
+    "href": "session3.html#step-4-test-bergmanns-rule-8-min",
     "title": "Session 3: Hands-on",
-    "section": "Data sources",
-    "text": "Data sources\nDetails of the datasets used will be added here."
+    "section": "Step 4: Test Bergmann’s rule (8 min)",
+    "text": "Step 4: Test Bergmann’s rule (8 min)\nPlot average body mass against distance from the equator. The correlation, r, runs from −1 to 1. Positive values mean larger animals further from the equator.\nWith thousands of grid cells, points would pile on top of each other. This hexbin plot counts how many cells fall in each hexagon instead: darker hexagons hold more cells.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\n\n\n\n\n\nTipRecord your result\n\n\n\nWrite down r for your group. Did it match your prediction?"
+  },
+  {
+    "objectID": "session3.html#step-5-change-the-grid-size-8-min",
+    "href": "session3.html#step-5-change-the-grid-size-8-min",
+    "title": "Session 3: Hands-on",
+    "section": "Step 5: Change the grid size (8 min)",
+    "text": "Step 5: Change the grid size (8 min)\nIn Session 1 we saw that grain can change a pattern. Here the same data are summarised at 110, 220, 440 and 880 km.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nDoes r get stronger or weaker with larger cells? Why might that be?\nYou can also map a coarser grid: change 110 to 440 in Step 3 and run it again."
+  },
+  {
+    "objectID": "session3.html#step-6-are-neighbouring-cells-independent-8-min",
+    "href": "session3.html#step-6-are-neighbouring-cells-independent-8-min",
+    "title": "Session 3: Hands-on",
+    "section": "Step 6: Are neighbouring cells independent? (8 min)",
+    "text": "Step 6: Are neighbouring cells independent? (8 min)\nA correlation assumes each data point is independent. But neighbouring grid cells share many of the same species, so they are similar for reasons that have nothing to do with latitude. This is spatial autocorrelation.\nThe map shows what latitude does not explain (the residuals): green where animals are larger than latitude predicts, purple where they are smaller. Moran’s I measures how similar neighbouring cells are: near 0 means no spatial pattern, near 1 means strong clustering. This step uses 440 km cells to keep it fast.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nAre the residuals clustered on the map?\nWhat does this mean for how much we can trust the result from Step 4?"
+  },
+  {
+    "objectID": "session3.html#step-7-account-for-spatial-autocorrelation-8-min",
+    "href": "session3.html#step-7-account-for-spatial-autocorrelation-8-min",
+    "title": "Session 3: Hands-on",
+    "section": "Step 7: Account for spatial autocorrelation (8 min)",
+    "text": "Step 7: Account for spatial autocorrelation (8 min)\nA spatial error model runs the same regression but allows neighbouring cells to share variation that latitude doesn’t explain. Compare it with the ordinary regression.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nDoes the slope change? Does the pattern survive?\nHow much does the p-value change? What does that tell you about the ordinary regression?\nIs there still spatial autocorrelation left in the residuals?\n\nThis box may take a little longer the first time, as it installs a package."
+  },
+  {
+    "objectID": "session3.html#step-8-where-are-the-data-weakest-5-min",
+    "href": "session3.html#step-8-where-are-the-data-weakest-5-min",
+    "title": "Session 3: Hands-on",
+    "section": "Step 8: Where are the data weakest? (5 min)",
+    "text": "Step 8: Where are the data weakest? (5 min)\nNot every body mass in the database was measured. Many were estimated from close relatives. This map shows the share of estimated values in each cell.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nWhich regions rely most on estimated values?\nHow could this affect the results? (We return to data gaps in Session 4.)"
+  },
+  {
+    "objectID": "session3.html#step-9-compare-species-instead-of-places-7-min",
+    "href": "session3.html#step-9-compare-species-instead-of-places-7-min",
+    "title": "Session 3: Hands-on",
+    "section": "Step 9: Compare species instead of places (7 min)",
+    "text": "Step 9: Compare species instead of places (7 min)\nSo far we have compared grid cells. Now compare species directly: each point is one species, plotted by the average temperature across its range. Here, Bergmann’s rule predicts a negative correlation: smaller species in warmer places.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nIs the pattern as clear as at the grid level?\nWhy might comparing places and comparing species give different answers? (Think back to the ecological fallacy in Session 2.)\n\n\n\n\n\n\n\nNoteTo be continued in Session 4\n\n\n\nSpecies are not independent either: closely related species tend to have similar body sizes and live in similar places. In Session 4 we return to this comparison and account for shared ancestry using a phylogeny.\n\n\n\n\n\n\n\n\nNoteIf the code won’t run: expected results\n\n\n\n\n\nThese are the results for birds, except Step 5 (reptiles) and Step 8 (amphibians).\n\n\n\nStep 2: world versus Bengaluru\n\n\n\n\n\nStep 3: average body mass per cell\n\n\n\n\n\nStep 4: body mass against distance from the equator\n\n\n\n\n\nStep 5: reptiles at four grid sizes\n\n\n\n\n\nStep 6: residuals and Moran’s I\n\n\nStep 7 (birds, 440 km): the ordinary regression gives a slope of 0.0066 (p = 2 × 10⁻⁹⁴) and Moran’s I in the residuals of 0.76. The spatial error model gives a slope of 0.0063 (p = 9 × 10⁻¹²) and Moran’s I of 0.08.\n\n\n\nStep 8: estimated body masses, amphibians\n\n\n\n\n\nStep 9: the species-level comparison"
+  },
+  {
+    "objectID": "session3.html#compare-across-groups-25-min",
+    "href": "session3.html#compare-across-groups-25-min",
+    "title": "Session 3: Hands-on",
+    "section": "Compare across groups (25 min)",
+    "text": "Compare across groups (25 min)\nEach group reports its results in the shared table:\n\n\n\n\n\n\n\n\n\n\n\nGroup\nPrediction\nr at 110 km\nr at 880 km\nMoran’s I: before → after\nr for species\n\n\n\n\nAmphibians\n\n\n\n\n\n\n\nBirds\n\n\n\n\n\n\n\nMammals\n\n\n\n\n\n\n\nReptiles\n\n\n\n\n\n\n\n\nDiscussion\n\nBergmann’s rule was described for warm-blooded animals. Do birds and mammals differ from amphibians and reptiles? What could explain it?\nWhich choice changed the answer most: the group, the grid size, the model, or comparing species instead of places?\nIs Bergmann’s rule a law, or a contingent rule (Session 2)?"
+  },
+  {
+    "objectID": "session3.html#teaching-with-this-exercise-10-min",
+    "href": "session3.html#teaching-with-this-exercise-10-min",
+    "title": "Session 3: Hands-on",
+    "section": "Teaching with this exercise (10 min)",
+    "text": "Teaching with this exercise (10 min)\n\nOne class period: use Steps 1, 3 and 4 with one group of animals, and finish with the prediction discussion.\nTwo class periods: add Steps 5 to 7, and have student groups take different classes of animals.\nOffline version: print the map from Step 3 and the plot from Step 4. Students describe the pattern, propose explanations, and suggest what else they would need to test them."
+  },
+  {
+    "objectID": "session3.html#take-it-home",
+    "href": "session3.html#take-it-home",
+    "title": "Session 3: Hands-on",
+    "section": "Take it home",
+    "text": "Take it home\n\nData for the exercise: grid_summary.csv, species_traits.csv, local_assemblages.csv\nHelper functions: session3_helpers.R. Put it in the same folder as a data folder containing the three files, then run source(\"session3_helpers.R\") in RStudio.\nHow the data were made: prepare_data.R builds the three files from the original database.\n\nData source. All data come from the TetrapodTraits database, shared under a CC BY 4.0 licence:\n\nMoura, M. R., et al. (2024). A phylogeny-informed characterisation of global tetrapod traits addresses data gaps and biases. PLOS Biology, 22, e3002658. doi:10.1371/journal.pbio.3002658\n\nBody masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg). Marine-only species, humans and domestic species are excluded. Only grid cells that are mostly land, with at least five species, are used, and Antarctica is left out."
   }
 ]
