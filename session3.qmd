@@ -45,10 +45,11 @@ By the end of this session, you will be able to:
 
 -   **Explore:** click **Run Code** on each box. Change the words or
     numbers in quotes where the box says so, and run again.
--   **Look inside:** every box calls a short function. To see how it
-    works, open the [helper functions](session3_helpers.R).
--   **Take it home:** download the [data and code](#take-it-home) to
-    run everything in RStudio.
+-   **Look inside:** under each step, open **See the code for this
+    step** to see the R code that does the work, with comments. You
+    can edit it and run it too.
+-   **Take it home:** download [session3_exercise.R](session3_exercise.R),
+    which does the whole exercise step by step in RStudio.
 :::
 
 The first box takes a little while to load, because R is starting in
@@ -96,7 +97,7 @@ All maps on this page are drawn in that projection.
 
 Each group takes one class of animals. Type your group's choice
 between the quotes: `"Amphibians"`, `"Birds"`, `"Mammals"` or
-`"Squamates"`.
+`"Squamates"` (lizards and snakes).
 
 ```{webr-r}
 my_group <- "Birds"
@@ -133,6 +134,32 @@ Try other places, from north to south: `"Fairbanks, Alaska"`,
 -   Some places have too few species to plot. What does that tell
     you?
 
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+The core of this step, without the styling. Change `"Bengaluru"` to another place and run it.
+
+```{webr-r}
+# Body masses of all species in your group, and of those in one place
+world_mass <- species_data$log_mass[species_data$group == my_group &
+                                    species_data$marine_only == 0]
+here  <- local_data$log_mass[local_data$group == my_group &
+                             local_data$place == "Bengaluru"]
+length(here)                      # how many species live there?
+
+# Count species in body-size classes 0.5 log10 units wide
+breaks <- seq(-2, 9, by = 0.5)
+world_pct <- 100 * table(cut(world_mass, breaks)) / length(world_mass)
+here_pct  <- 100 * table(cut(here,  breaks)) / length(here)
+
+# Compare the two distributions side by side
+barplot(rbind(world_pct, here_pct), beside = TRUE,
+        col = c("grey80", "steelblue"), las = 2, cex.names = 0.6,
+        legend.text = c("World", "Bengaluru"),
+        ylab = "Percentage of species")
+```
+:::
+
 ## Step 3: Map body size (8 min)
 
 The data come from the range maps of every species, overlaid on the
@@ -150,10 +177,34 @@ plot_map(my_group, grain = 110)
 -   Where are the cells with the largest median body size?
 -   Does it look like a gradient from the equator to the poles?
 
+Antarctica is included: only a few large seabirds (such as penguins)
+and seals breed there, so its cells can look extreme.
+
 Cream marks the **median cell** for your group: blue cells have
 smaller animals than the typical cell, red cells larger. The scale
 stops at the 2nd and 98th percentiles, so a handful of extreme cells
 don't wash out the rest of the map.
+
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+A simplified map: cells are placed by latitude and longitude rather than in the equal-area projection used above.
+
+```{webr-r}
+# Grid cells for your group at 110 km
+d <- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]
+head(d)    # one row per cell: location, number of species, median mass
+
+# Give each cell a colour from blue (small) to red (large)
+colours <- hcl.colors(10, "RdYlBu", rev = TRUE)
+cell_class <- cut(d$median_log_mass, breaks = 10, labels = FALSE)
+
+# A quick map: one square per cell, placed by longitude and latitude.
+# (The map above uses an equal-area projection; this one is simpler.)
+plot(d$lon, d$lat, col = colours[cell_class], pch = 15, cex = 0.3,
+     xlab = "Longitude", ylab = "Latitude", asp = 1)
+```
+:::
 
 ## Step 4: Test Bergmann's rule (8 min)
 
@@ -175,6 +226,31 @@ test_bergmann(my_group, grain = 110)
 Write down *r* for your group. Did it match your prediction?
 :::
 
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+The correlation, the regression and a plain scatter plot.
+
+```{webr-r}
+# Grid cells for your group at 110 km
+d <- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]
+d$abs_lat <- abs(d$lat)                 # distance from the equator
+
+# The correlation between distance from the equator and body mass
+cor(d$abs_lat, d$median_log_mass)
+
+# A linear regression gives the slope and its p-value
+model <- lm(median_log_mass ~ abs_lat, data = d)
+summary(model)
+
+# A simple scatter plot with the regression line
+plot(d$abs_lat, d$median_log_mass, pch = 16, cex = 0.3,
+     col = adjustcolor("steelblue", 0.3),
+     xlab = "Distance from the equator", ylab = "Median body mass (log10 g)")
+abline(model, col = "red", lwd = 2)
+```
+:::
+
 ## Step 5: Change the grid size (8 min)
 
 In Session 1 we saw that grain can change a pattern. Here the same
@@ -188,6 +264,67 @@ compare_grains(my_group)
     be?
 -   You can also map a coarser grid: change `110` to `440` in Step 3
     and run it again.
+
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+The same correlation, repeated for each grid size.
+
+```{webr-r}
+# Repeat the correlation for each grid size
+for (grain in c(110, 220, 440, 880)) {
+  d <- grid_data[grid_data$group == my_group & grid_data$grain_km == grain, ]
+  r <- cor(abs(d$lat), d$median_log_mass)
+  cat(grain, "km:", nrow(d), "cells, r =", round(r, 2), "\n")
+}
+```
+:::
+
+::: {.callout-note collapse="true"}
+## A short primer on spatial autocorrelation
+
+**What it is.** Places close together tend to be more alike than
+places far apart. Neighbouring grid cells share many of the same
+species, climate and history, so their body sizes are similar.
+
+**Why it matters.** Most statistics assume each data point is
+independent. With 10,000 grid cells that are really clusters of
+similar neighbours, a model behaves as if it had far more independent
+evidence than it does. P-values come out too small, and slopes can be
+biased.
+
+**How to detect it.** Fit the model, then look at the **residuals**
+(what it doesn't explain). Map them: clusters of one colour mean
+autocorrelation. Then measure it with **Moran's I**: near 0 means no
+spatial pattern, near 1 means strong clustering.
+
+**How to account for it.** There are several families of methods:
+
+-   **Spatial regression models (SAR)** let neighbouring cells share
+    variation. *We use one of these, a spatial error model, in Step 7.*
+-   **Generalised least squares (GLS)** models how similarity declines
+    with distance.
+-   **Spatial eigenvector mapping** adds variables that capture spatial
+    patterns in the data.
+-   **Subsampling** uses cells far enough apart to be roughly
+    independent. It is simple, but throws data away.
+
+**Neighbours.** Every method needs a definition of "neighbour." Here,
+each cell's neighbours are the 8 cells around it in the grid. Other
+definitions, such as distance bands or the nearest *k* cells, can
+change the result, so it's worth reporting which one you used.
+
+**Further reading**
+
+-   Dormann, C. F., et al. (2007). Methods to account for spatial
+    autocorrelation in the analysis of species distributional data: a
+    review. *Ecography*, 30, 609–628.
+    [doi:10.1111/j.2007.0906-7590.05171.x](https://doi.org/10.1111/j.2007.0906-7590.05171.x)
+-   Kissling, W. D., & Carl, G. (2008). Spatial autocorrelation and the
+    selection of simultaneous autoregressive models. *Global Ecology and
+    Biogeography*, 17, 59–71.
+    [doi:10.1111/j.1466-8238.2007.00334.x](https://doi.org/10.1111/j.1466-8238.2007.00334.x)
+:::
 
 ## Step 6: Are neighbouring cells independent? (8 min)
 
@@ -212,9 +349,51 @@ check_autocorrelation(my_group, grain = 110)
 -   What does this mean for how much we can trust the result from
     Step 4?
 
-This uses the same 110 km cells as Steps 3 and 4. It has many cells,
-so it may take 10–30 seconds: wait for the result before clicking
-again. You can also try `220`, `440` or `880`.
+This uses the same 110 km cells as Steps 3 and 4. It may take a few
+seconds: wait for the result before clicking again. You can also try
+`220`, `440` or `880`.
+
+::: {.callout-note collapse="true"}
+## What is Moran's I?
+
+**The idea.** Moran's I asks: are neighbouring cells more alike than
+you'd expect by chance? For each pair of neighbours, it checks whether
+both are above average, both below, or one of each, and averages
+across all pairs.
+
+**Reading the value**
+
+-   **Near +1:** neighbours are very similar (clustering).
+-   **Near 0:** no spatial pattern; neighbours are no more alike than
+    random pairs.
+-   **Below 0:** neighbours tend to be *unlike* each other, like a
+    chessboard. This is rare in ecological data.
+
+**Is it significant?** The test compares the observed value with what
+you'd get if the values were shuffled randomly across the map. The
+expected value under no pattern is slightly below zero, −1/(n − 1).
+With thousands of cells, even a small Moran's I is usually
+significant, so look at the **size** of the value, not just the
+p-value.
+
+**Raw data or residuals?** We test the **residuals**. Body size itself
+is bound to be clustered, because latitude varies smoothly across the
+map. What matters is whether clustering is left over *after*
+accounting for latitude.
+
+**Going further.** Moran's I can be calculated for neighbours at
+increasing distances. Plotted against distance, this **correlogram**
+shows how far the similarity extends.
+
+**Further reading**
+
+-   Pebesma, E., & Bivand, R. (2023). *Spatial Data Science: With
+    Applications in R*. Chapman & Hall/CRC. Chapters 15–16. Free online:
+    [r-spatial.org/book](https://r-spatial.org/book/)
+-   Hijmans, R. J. *Spatial Data Analysis with R*, Chapter 3: Spatial
+    autocorrelation. Free online:
+    [rspatial.org](https://rspatial.org/analysis/)
+:::
 
 ::: {.callout-tip collapse="true"}
 ## Extension: does autocorrelation change with grid size? (2 min)
@@ -228,6 +407,32 @@ cells share more of the same species. Compare this with Step 5,
 where the correlation got stronger with *larger* cells.
 :::
 
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+Building the neighbours and testing for spatial autocorrelation. The function `grid_neighbours()`, in the [helper functions](session3_helpers.R), finds the 8 cells around each cell.
+
+```{webr-r}
+need("spdep")            # installs the package the first time
+library(spdep)
+
+d <- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]
+d$abs_lat <- abs(d$lat)
+
+# Residuals: what latitude doesn't explain
+model <- lm(median_log_mass ~ abs_lat, data = d)
+
+# Neighbours: the 8 cells around each cell in the grid.
+# grid_neighbours() is defined in the helper functions file.
+nb <- grid_neighbours(d)
+summary(card(nb))        # how many neighbours do cells have?
+weights <- nb2listw(nb, style = "W", zero.policy = TRUE)
+
+# Moran's I: are neighbouring residuals more alike than by chance?
+moran.test(residuals(model), weights, zero.policy = TRUE)
+```
+:::
+
 ## Step 7: Account for spatial autocorrelation (8 min)
 
 A **spatial error model** runs the same regression but allows
@@ -235,18 +440,17 @@ neighbouring cells to share variation that latitude doesn't explain.
 Compare it with the ordinary regression.
 
 ```{webr-r}
-account_autocorrelation(my_group, grain = 220)
+account_autocorrelation(my_group, grain = 110)
 ```
 
 -   Does the slope change? Does the pattern survive?
 -   Is there still spatial autocorrelation left in the residuals?
--   Now change `220` to `440` and run again. Does the p-value change
-    more? (For mammals at 440 km, the pattern is no longer
-    significant once autocorrelation is accounted for.)
-
-This step uses 220 km cells because the spatial model is slower than
-Step 6. If your laptop is fast, try `110` too: it may take a minute
-or more.
+-   How much does the p-value change? For **squamates**, the ordinary
+    regression finds a significant pattern (p = 0.004), but the spatial
+    model does not (p = 0.89). For the other groups the pattern
+    survives, but the evidence is much weaker than the ordinary
+    regression suggests.
+-   Try a coarser grid: change `110` to `440` and run again.
 
 P-values smaller than 0.0001 are shown as "< 0.0001". This box may
 take a little longer the first time, as it installs a package.
@@ -254,9 +458,38 @@ take a little longer the first time, as it installs a package.
 ::: callout-note
 ## About the neighbours
 
-Each cell is linked to its eight nearest cells. Islands such as New
-Zealand or Madagascar may form groups that aren't linked to the
-mainland. This is expected and doesn't affect the results.
+Each cell's neighbours are the 8 cells around it in the grid. A few
+isolated island cells have no neighbours, which the tests allow for.
+Results can depend on how neighbours are defined, so it is worth
+saying which definition you used.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+Fitting both models and comparing them. Change `110` to `440` to try a coarser grid.
+
+```{webr-r}
+need("spdep"); need("spatialreg")
+library(spdep); library(spatialreg)
+
+d <- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]
+d$abs_lat <- abs(d$lat)
+weights <- nb2listw(grid_neighbours(d), style = "W", zero.policy = TRUE)
+
+# Ordinary regression: treats every cell as independent
+ordinary <- lm(median_log_mass ~ abs_lat, data = d)
+summary(ordinary)
+
+# Spatial error model: lets neighbouring cells share unexplained variation
+spatial <- errorsarlm(median_log_mass ~ abs_lat, data = d, listw = weights,
+                      method = "Matrix", zero.policy = TRUE)
+summary(spatial)
+
+# Is there autocorrelation left in each model's residuals?
+moran.test(residuals(ordinary), weights, zero.policy = TRUE)$estimate[1]
+moran.test(residuals(spatial),  weights, zero.policy = TRUE)$estimate[1]
+```
 :::
 
 ## Step 8: Where are the data weakest? (5 min)
@@ -279,6 +512,21 @@ plot_map(my_group, grain = 110, variable = "prop_estimated")
 If your map is almost all one colour, your group is well measured.
 Change `my_group` to `"Amphibians"` in this box to see the contrast.
 
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+The share of estimated body masses, by group and by biogeographic realm.
+
+```{webr-r}
+# Share of species with estimated body mass, by group
+tapply(species_data$mass_estimated, species_data$group, mean)
+
+# Average share of estimated values per cell, by biogeographic realm
+d <- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]
+round(sort(tapply(d$prop_estimated, d$realm, mean)), 2)
+```
+:::
+
 ## Step 9: Compare species instead of places (7 min)
 
 So far we have compared **grid cells**. Now compare **species**
@@ -293,6 +541,29 @@ test_species(my_group)
 -   Is the pattern as clear as at the grid level?
 -   Why might comparing places and comparing species give different
     answers? (Think back to the ecological fallacy in Session 2.)
+
+::: {.callout-note collapse="true" icon="false"}
+## See the code for this step
+
+The correlation and regression across species.
+
+```{webr-r}
+# One row per species: body mass and mean temperature across its range
+d <- species_data[species_data$group == my_group &
+                  species_data$marine_only == 0 & !is.na(species_data$temp_c), ]
+
+# Correlation and regression across species
+cor(d$temp_c, d$log_mass)
+model <- lm(log_mass ~ temp_c, data = d)
+summary(model)
+
+plot(d$temp_c, d$log_mass, pch = 16, cex = 0.3,
+     col = adjustcolor("darkorange", 0.3),
+     xlab = "Mean temperature across the range (degrees C)",
+     ylab = "Body mass (log10 g)")
+abline(model, col = "red", lwd = 2)
+```
+:::
 
 ::: callout-note
 ## To be continued in Session 4
@@ -323,13 +594,13 @@ Steps 2, 5 and 8.
 
 ![Step 6: birds, residuals at 110 km](images/session3/step6_moran.png)
 
-**Step 6 (birds, 110 km):** Moran's I = 0.90, p < 0.0001.
+**Step 6 (birds, 110 km):** Moran's I = 0.89, p < 0.0001.
 
-**Step 7 (birds, 220 km):** the ordinary regression gives a slope of
-0.0070 (p < 0.0001) with Moran's I of 0.81 in the residuals. The
-spatial error model gives a slope of 0.0083 (p < 0.0001) with
-Moran's I of 0.00. For mammals at 440 km, the p-value rises from
-< 0.0001 to 0.17.
+**Step 7 (birds, 110 km):** the ordinary regression gives a slope of
+0.0065 (p < 0.0001) with Moran's I of 0.89 in the residuals. The
+spatial error model gives a slope of 0.0108 (p < 0.0001) with
+Moran's I of −0.01. For squamates, the p-value rises from 0.004 to
+0.89.
 
 ![Step 8: birds, estimated body masses](images/session3/step8_gaps.png)
 
@@ -375,9 +646,11 @@ Each group reports its results in the shared table:
     [species_traits.csv](data/species_traits.csv),
     [local_assemblages.csv](data/local_assemblages.csv),
     [land_cells.csv](data/land_cells.csv)
--   **Helper functions:** [session3_helpers.R](session3_helpers.R).
-    Put it in the same folder as a `data` folder containing the four
-    files, then run `source("session3_helpers.R")` in RStudio.
+-   **The exercise as one script:** [session3_exercise.R](session3_exercise.R).
+    Put it in a folder that also contains a `data` folder with the
+    four files, and run it line by line in RStudio.
+-   **Helper functions:** [session3_helpers.R](session3_helpers.R)
+    makes the styled figures used on this page.
 -   **How the data were made:** [prepare_data.R](prepare_data.R)
     builds the four files from the original database.
 
@@ -394,5 +667,8 @@ Body masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg).
 Squamates are lizards and snakes only; turtles, crocodilians and the
 tuatara are not included. Marine-only species, humans and domestic
 species are excluded. Only grid cells that are mostly land, with at
-least five species, are used, and Antarctica is left out of the
-analysis.
+least five species, are used. Seals and some seabirds, such as
+penguins, breed on land, so they are counted in coastal cells,
+including Antarctica. For mammals this matters: Antarctic cells are
+almost all seals, and they raise the correlation at 110 km from 0.36
+to 0.43. Try it as a discussion point: should seals count?

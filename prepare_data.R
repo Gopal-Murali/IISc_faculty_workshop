@@ -179,7 +179,7 @@ local <- local[, .(place, group = Group, species = Scientific.Name,
 fwrite(local, file.path(out_dir, "local_assemblages.csv"))
 
 # ---- 7. Quick check --------------------------------------------------
-check <- grid_summary[n_species >= 5 & lat > -60,
+check <- grid_summary[n_species >= 5,
                       .(cells = .N,
                         r_abs_lat = round(cor(abs(lat), median_log_mass), 2)),
                       by = .(grain_km, group)]
