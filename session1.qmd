@@ -61,7 +61,7 @@ Students often mix up grain and extent. Show the same map at two cell sizes (gra
 **Key terms**
 
 | Term | Meaning |
-|----|----|
+|-----------------------------|-------------------------------------------|
 | Macroecology | The study of ecological patterns and processes across many species and large spatial or temporal scales |
 | Scale dependence | When a pattern changes with the scale of study |
 | Emergent pattern | A pattern that appears only when many species or individuals are combined |
@@ -78,11 +78,11 @@ Print a map of India with a coarse grid and a fine grid. Give groups a short lis
 
 ## Readings
 
-**Start here**
+**Core reading**
 
 -   McGill, B. J. (2019). The what, how and why of doing macroecology. *Global Ecology and Biogeography*, 28, 6–17. [doi:10.1111/geb.12855](https://doi.org/10.1111/geb.12855)
 
-**Go deeper**
+**Further reading**
 
 -   Lawton, J. H. (1996). Patterns in ecology. *Oikos*, 75, 145–147. <https://doi.org/10.2307/3546237>
 -   Gaston, K. J., & Blackburn, T. M. (1999). A critique for macroecology. *Oikos*, 84, 353–368. [doi:10.2307/3546417](https://doi.org/10.2307/3546417)
