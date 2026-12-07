@@ -378,7 +378,7 @@ globalThis.qwebrCustomizedWebROptions = {
 };
 
 // Store cell data
-globalThis.qwebrCellDetails = [{"code":"# Download the data and helper functions into the browser, then load them\nbase_url \u003c- \"https://gopal-murali.github.io/IISc_faculty_workshop/\"\ndir.create(\"data\", showWarnings = FALSE)\nfiles \u003c- c(\"data/grid_summary.csv\", \"data/species_traits.csv\",\n           \"data/local_assemblages.csv\", \"data/land_cells.csv\",\n           \"session3_helpers.R\")\nfor (f in files) download.file(paste0(base_url, f), f, quiet = TRUE)\nsource(\"session3_helpers.R\")","id":1,"options":{"autorun":"true","classes":"","comment":"","context":"setup","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-1","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"nrow(species_data)","id":2,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-2","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"latitude \u003c- c(0, 15, 30, 45, 60, 75)\ndata.frame(latitude, area_km2 = round(111.32^2 * cos(latitude * pi / 180)))","id":3,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-3","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"my_group \u003c- \"Birds\"\nmy_group","id":4,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-4","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_distribution(my_group, place = \"Bengaluru\")","id":5,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-5","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_map(my_group, grain = 110)","id":6,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":"5.5","fig-width":"10","label":"unnamed-chunk-6","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"test_bergmann(my_group, grain = 110)","id":7,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-7","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"compare_grains(my_group)","id":8,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-8","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"check_autocorrelation(my_group, grain = 110)","id":9,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":"5.5","fig-width":"10","label":"unnamed-chunk-9","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"compare_autocorrelation(my_group)","id":10,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-10","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"account_autocorrelation(my_group, grain = 220)","id":11,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-11","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_map(my_group, grain = 110, variable = \"prop_estimated\")","id":12,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":"5.5","fig-width":"10","label":"unnamed-chunk-12","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"test_species(my_group)","id":13,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-13","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}}];
+globalThis.qwebrCellDetails = [{"code":"# Download the data and helper functions into the browser, then load them\nbase_url \u003c- \"https://gopal-murali.github.io/IISc_faculty_workshop/\"\ndir.create(\"data\", showWarnings = FALSE)\nfiles \u003c- c(\"data/grid_summary.csv\", \"data/species_traits.csv\",\n           \"data/local_assemblages.csv\", \"data/land_cells.csv\",\n           \"session3_helpers.R\")\nfor (f in files) download.file(paste0(base_url, f), f, quiet = TRUE)\nsource(\"session3_helpers.R\")","id":1,"options":{"autorun":"true","classes":"","comment":"","context":"setup","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-1","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"nrow(species_data)","id":2,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-2","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"latitude \u003c- c(0, 15, 30, 45, 60, 75)\ndata.frame(latitude, area_km2 = round(111.32^2 * cos(latitude * pi / 180)))","id":3,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-3","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"my_group \u003c- \"Birds\"\nmy_group","id":4,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-4","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_distribution(my_group, place = \"Bengaluru\")","id":5,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-5","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"# Body masses of all species in your group, and of those in one place\nworld_mass \u003c- species_data$log_mass[species_data$group == my_group &\n                                    species_data$marine_only == 0]\nhere  \u003c- local_data$log_mass[local_data$group == my_group &\n                             local_data$place == \"Bengaluru\"]\nlength(here)                      # how many species live there?\n\n# Count species in body-size classes 0.5 log10 units wide\nbreaks \u003c- seq(-2, 9, by = 0.5)\nworld_pct \u003c- 100 * table(cut(world_mass, breaks)) / length(world_mass)\nhere_pct  \u003c- 100 * table(cut(here,  breaks)) / length(here)\n\n# Compare the two distributions side by side\nbarplot(rbind(world_pct, here_pct), beside = TRUE,\n        col = c(\"grey80\", \"steelblue\"), las = 2, cex.names = 0.6,\n        legend.text = c(\"World\", \"Bengaluru\"),\n        ylab = \"Percentage of species\")","id":6,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-6","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_map(my_group, grain = 110)","id":7,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":"5.5","fig-width":"10","label":"unnamed-chunk-7","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"# Grid cells for your group at 110 km\nd \u003c- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]\nhead(d)    # one row per cell: location, number of species, median mass\n\n# Give each cell a colour from blue (small) to red (large)\ncolours \u003c- hcl.colors(10, \"RdYlBu\", rev = TRUE)\ncell_class \u003c- cut(d$median_log_mass, breaks = 10, labels = FALSE)\n\n# A quick map: one square per cell, placed by longitude and latitude.\n# (The map above uses an equal-area projection; this one is simpler.)\nplot(d$lon, d$lat, col = colours[cell_class], pch = 15, cex = 0.3,\n     xlab = \"Longitude\", ylab = \"Latitude\", asp = 1)","id":8,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-8","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"test_bergmann(my_group, grain = 110)","id":9,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-9","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"# Grid cells for your group at 110 km\nd \u003c- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]\nd$abs_lat \u003c- abs(d$lat)                 # distance from the equator\n\n# The correlation between distance from the equator and body mass\ncor(d$abs_lat, d$median_log_mass)\n\n# A linear regression gives the slope and its p-value\nmodel \u003c- lm(median_log_mass ~ abs_lat, data = d)\nsummary(model)\n\n# A simple scatter plot with the regression line\nplot(d$abs_lat, d$median_log_mass, pch = 16, cex = 0.3,\n     col = adjustcolor(\"steelblue\", 0.3),\n     xlab = \"Distance from the equator\", ylab = \"Median body mass (log10 g)\")\nabline(model, col = \"red\", lwd = 2)","id":10,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-10","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"compare_grains(my_group)","id":11,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-11","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"# Repeat the correlation for each grid size\nfor (grain in c(110, 220, 440, 880)) {\n  d \u003c- grid_data[grid_data$group == my_group & grid_data$grain_km == grain, ]\n  r \u003c- cor(abs(d$lat), d$median_log_mass)\n  cat(grain, \"km:\", nrow(d), \"cells, r =\", round(r, 2), \"\\n\")\n}","id":12,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-12","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"check_autocorrelation(my_group, grain = 110)","id":13,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":"5.5","fig-width":"10","label":"unnamed-chunk-13","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"compare_autocorrelation(my_group)","id":14,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-14","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"need(\"spdep\")            # installs the package the first time\nlibrary(spdep)\n\nd \u003c- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]\nd$abs_lat \u003c- abs(d$lat)\n\n# Residuals: what latitude doesn't explain\nmodel \u003c- lm(median_log_mass ~ abs_lat, data = d)\n\n# Neighbours: the 8 cells around each cell in the grid.\n# grid_neighbours() is defined in the helper functions file.\nnb \u003c- grid_neighbours(d)\nsummary(card(nb))        # how many neighbours do cells have?\nweights \u003c- nb2listw(nb, style = \"W\", zero.policy = TRUE)\n\n# Moran's I: are neighbouring residuals more alike than by chance?\nmoran.test(residuals(model), weights, zero.policy = TRUE)","id":15,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-15","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"account_autocorrelation(my_group, grain = 110)","id":16,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-16","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"need(\"spdep\"); need(\"spatialreg\")\nlibrary(spdep); library(spatialreg)\n\nd \u003c- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]\nd$abs_lat \u003c- abs(d$lat)\nweights \u003c- nb2listw(grid_neighbours(d), style = \"W\", zero.policy = TRUE)\n\n# Ordinary regression: treats every cell as independent\nordinary \u003c- lm(median_log_mass ~ abs_lat, data = d)\nsummary(ordinary)\n\n# Spatial error model: lets neighbouring cells share unexplained variation\nspatial \u003c- errorsarlm(median_log_mass ~ abs_lat, data = d, listw = weights,\n                      method = \"Matrix\", zero.policy = TRUE)\nsummary(spatial)\n\n# Is there autocorrelation left in each model's residuals?\nmoran.test(residuals(ordinary), weights, zero.policy = TRUE)$estimate[1]\nmoran.test(residuals(spatial),  weights, zero.policy = TRUE)$estimate[1]","id":17,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-17","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"plot_map(my_group, grain = 110, variable = \"prop_estimated\")","id":18,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":"5.5","fig-width":"10","label":"unnamed-chunk-18","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"# Share of species with estimated body mass, by group\ntapply(species_data$mass_estimated, species_data$group, mean)\n\n# Average share of estimated values per cell, by biogeographic realm\nd \u003c- grid_data[grid_data$group == my_group & grid_data$grain_km == 110, ]\nround(sort(tapply(d$prop_estimated, d$realm, mean)), 2)","id":19,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-19","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"test_species(my_group)","id":20,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-20","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}},{"code":"# One row per species: body mass and mean temperature across its range\nd \u003c- species_data[species_data$group == my_group &\n                  species_data$marine_only == 0 & !is.na(species_data$temp_c), ]\n\n# Correlation and regression across species\ncor(d$temp_c, d$log_mass)\nmodel \u003c- lm(log_mass ~ temp_c, data = d)\nsummary(model)\n\nplot(d$temp_c, d$log_mass, pch = 16, cex = 0.3,\n     col = adjustcolor(\"darkorange\", 0.3),\n     xlab = \"Mean temperature across the range (degrees C)\",\n     ylab = \"Body mass (log10 g)\")\nabline(model, col = \"red\", lwd = 2)","id":21,"options":{"autorun":"false","classes":"","comment":"","context":"interactive","dpi":72,"editor-font-scale":"1","editor-max-height":"","editor-quick-suggestions":"false","editor-word-wrap":"true","fig-cap":"","fig-height":5,"fig-width":7,"label":"unnamed-chunk-21","message":"true","out-height":"","out-width":"700px","output":"true","read-only":"false","results":"markup","warning":"true"}}];
 
 </script>
 <script type="module">
@@ -2255,8 +2255,8 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <div class="callout-body-container callout-body">
 <ul>
 <li><strong>Explore:</strong> click <strong>Run Code</strong> on each box. Change the words or numbers in quotes where the box says so, and run again.</li>
-<li><strong>Look inside:</strong> every box calls a short function. To see how it works, open the <a href="session3_helpers.R">helper functions</a>.</li>
-<li><strong>Take it home:</strong> download the <a href="#take-it-home">data and code</a> to run everything in RStudio.</li>
+<li><strong>Look inside:</strong> under each step, open <strong>See the code for this step</strong> to see the R code that does the work, with comments. You can edit it and run it too.</li>
+<li><strong>Take it home:</strong> download <a href="session3_exercise.R">session3_exercise.R</a>, which does the whole exercise step by step in RStudio.</li>
 </ul>
 </div>
 </div>
@@ -2279,7 +2279,7 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 </section>
 <section id="step-1-choose-your-animals-and-predict-8-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-1-choose-your-animals-and-predict-8-min">Step 1: Choose your animals and predict (8 min)</h2>
-<p>Each group takes one class of animals. Type your group’s choice between the quotes: <code>"Amphibians"</code>, <code>"Birds"</code>, <code>"Mammals"</code> or <code>"Squamates"</code>.</p>
+<p>Each group takes one class of animals. Type your group’s choice between the quotes: <code>"Amphibians"</code>, <code>"Birds"</code>, <code>"Mammals"</code> or <code>"Squamates"</code> (lizards and snakes).</p>
 <div id="qwebr-insertion-location-4"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <div class="callout callout-style-default callout-important callout-titled">
@@ -2307,23 +2307,60 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <li>Does the shape change as you move towards the poles?</li>
 <li>Some places have too few species to plot. What does that tell you?</li>
 </ul>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The core of this step, without the styling. Change <code>"Bengaluru"</code> to another place and run it.</p>
+<div id="qwebr-insertion-location-6"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+</div>
+</div>
+</div>
 </section>
 <section id="step-3-map-body-size-8-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-3-map-body-size-8-min">Step 3: Map body size (8 min)</h2>
 <p>The data come from the range maps of every species, overlaid on the grid. For each cell, we take the <strong>median</strong> body mass of all species of your group that occur there. The median is less affected than the mean by a few very large species. Dark grey shows land where your group has too few species to calculate a median.</p>
-<div id="qwebr-insertion-location-6"></div>
+<div id="qwebr-insertion-location-7"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <ul>
 <li>Where are the cells with the largest median body size?</li>
 <li>Does it look like a gradient from the equator to the poles?</li>
 </ul>
+<p>Antarctica is included: only a few large seabirds (such as penguins) and seals breed there, so its cells can look extreme.</p>
 <p>Cream marks the <strong>median cell</strong> for your group: blue cells have smaller animals than the typical cell, red cells larger. The scale stops at the 2nd and 98th percentiles, so a handful of extreme cells don’t wash out the rest of the map.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>A simplified map: cells are placed by latitude and longitude rather than in the equal-area projection used above.</p>
+<div id="qwebr-insertion-location-8"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+</div>
+</div>
+</div>
 </section>
 <section id="step-4-test-bergmanns-rule-8-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-4-test-bergmanns-rule-8-min">Step 4: Test Bergmann’s rule (8 min)</h2>
 <p>Plot median body mass against distance from the equator. The correlation, <em>r</em>, runs from −1 to 1. Positive values mean larger animals further from the equator.</p>
 <p>With thousands of grid cells, points would pile on top of each other. This <strong>hexbin plot</strong> counts how many cells fall in each hexagon instead: darker hexagons hold more cells.</p>
-<div id="qwebr-insertion-location-7"></div>
+<div id="qwebr-insertion-location-9"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -2338,30 +2375,127 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <p>Write down <em>r</em> for your group. Did it match your prediction?</p>
 </div>
 </div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The correlation, the regression and a plain scatter plot.</p>
+<div id="qwebr-insertion-location-10"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+</div>
+</div>
+</div>
 </section>
 <section id="step-5-change-the-grid-size-8-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-5-change-the-grid-size-8-min">Step 5: Change the grid size (8 min)</h2>
 <p>In Session 1 we saw that grain can change a pattern. Here the same data are summarised at 110, 220, 440 and 880 km.</p>
-<div id="qwebr-insertion-location-8"></div>
+<div id="qwebr-insertion-location-11"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <ul>
 <li>Does <em>r</em> get stronger or weaker with larger cells? Why might that be?</li>
 <li>You can also map a coarser grid: change <code>110</code> to <code>440</code> in Step 3 and run it again.</li>
 </ul>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The same correlation, repeated for each grid size.</p>
+<div id="qwebr-insertion-location-12"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>A short primer on spatial autocorrelation
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>What it is.</strong> Places close together tend to be more alike than places far apart. Neighbouring grid cells share many of the same species, climate and history, so their body sizes are similar.</p>
+<p><strong>Why it matters.</strong> Most statistics assume each data point is independent. With 10,000 grid cells that are really clusters of similar neighbours, a model behaves as if it had far more independent evidence than it does. P-values come out too small, and slopes can be biased.</p>
+<p><strong>How to detect it.</strong> Fit the model, then look at the <strong>residuals</strong> (what it doesn’t explain). Map them: clusters of one colour mean autocorrelation. Then measure it with <strong>Moran’s I</strong>: near 0 means no spatial pattern, near 1 means strong clustering.</p>
+<p><strong>How to account for it.</strong> There are several families of methods:</p>
+<ul>
+<li><strong>Spatial regression models (SAR)</strong> let neighbouring cells share variation. <em>We use one of these, a spatial error model, in Step 7.</em></li>
+<li><strong>Generalised least squares (GLS)</strong> models how similarity declines with distance.</li>
+<li><strong>Spatial eigenvector mapping</strong> adds variables that capture spatial patterns in the data.</li>
+<li><strong>Subsampling</strong> uses cells far enough apart to be roughly independent. It is simple, but throws data away.</li>
+</ul>
+<p><strong>Neighbours.</strong> Every method needs a definition of “neighbour.” Here, each cell’s neighbours are the 8 cells around it in the grid. Other definitions, such as distance bands or the nearest <em>k</em> cells, can change the result, so it’s worth reporting which one you used.</p>
+<p><strong>Further reading</strong></p>
+<ul>
+<li>Dormann, C. F., et al.&nbsp;(2007). Methods to account for spatial autocorrelation in the analysis of species distributional data: a review. <em>Ecography</em>, 30, 609–628. <a href="https://doi.org/10.1111/j.2007.0906-7590.05171.x">doi:10.1111/j.2007.0906-7590.05171.x</a></li>
+<li>Kissling, W. D., &amp; Carl, G. (2008). Spatial autocorrelation and the selection of simultaneous autoregressive models. <em>Global Ecology and Biogeography</em>, 17, 59–71. <a href="https://doi.org/10.1111/j.1466-8238.2007.00334.x">doi:10.1111/j.1466-8238.2007.00334.x</a></li>
+</ul>
+</div>
+</div>
+</div>
 </section>
 <section id="step-6-are-neighbouring-cells-independent-8-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-6-are-neighbouring-cells-independent-8-min">Step 6: Are neighbouring cells independent? (8 min)</h2>
 <p>A correlation assumes each data point is independent. But neighbouring grid cells share many of the same species, so they are similar for reasons that have nothing to do with latitude. This is <strong>spatial autocorrelation</strong>.</p>
 <p>The map shows what latitude does <em>not</em> explain (the residuals): green where animals are larger than latitude predicts, purple where they are smaller. <strong>Moran’s I</strong> measures how similar neighbouring cells are: near 0 means no spatial pattern, near 1 means strong clustering.</p>
-<div id="qwebr-insertion-location-9"></div>
+<div id="qwebr-insertion-location-13"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <ul>
 <li>Are the residuals clustered on the map?</li>
 <li>What does this mean for how much we can trust the result from Step 4?</li>
 </ul>
-<p>This uses the same 110 km cells as Steps 3 and 4. It has many cells, so it may take 10–30 seconds: wait for the result before clicking again. You can also try <code>220</code>, <code>440</code> or <code>880</code>.</p>
+<p>This uses the same 110 km cells as Steps 3 and 4. It may take a few seconds: wait for the result before clicking again. You can also try <code>220</code>, <code>440</code> or <code>880</code>.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What is Moran’s I?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>The idea.</strong> Moran’s I asks: are neighbouring cells more alike than you’d expect by chance? For each pair of neighbours, it checks whether both are above average, both below, or one of each, and averages across all pairs.</p>
+<p><strong>Reading the value</strong></p>
+<ul>
+<li><strong>Near +1:</strong> neighbours are very similar (clustering).</li>
+<li><strong>Near 0:</strong> no spatial pattern; neighbours are no more alike than random pairs.</li>
+<li><strong>Below 0:</strong> neighbours tend to be <em>unlike</em> each other, like a chessboard. This is rare in ecological data.</li>
+</ul>
+<p><strong>Is it significant?</strong> The test compares the observed value with what you’d get if the values were shuffled randomly across the map. The expected value under no pattern is slightly below zero, −1/(n − 1). With thousands of cells, even a small Moran’s I is usually significant, so look at the <strong>size</strong> of the value, not just the p-value.</p>
+<p><strong>Raw data or residuals?</strong> We test the <strong>residuals</strong>. Body size itself is bound to be clustered, because latitude varies smoothly across the map. What matters is whether clustering is left over <em>after</em> accounting for latitude.</p>
+<p><strong>Going further.</strong> Moran’s I can be calculated for neighbours at increasing distances. Plotted against distance, this <strong>correlogram</strong> shows how far the similarity extends.</p>
+<p><strong>Further reading</strong></p>
+<ul>
+<li>Pebesma, E., &amp; Bivand, R. (2023). <em>Spatial Data Science: With Applications in R</em>. Chapman &amp; Hall/CRC. Chapters 15–16. Free online: <a href="https://r-spatial.org/book/">r-spatial.org/book</a></li>
+<li>Hijmans, R. J. <em>Spatial Data Analysis with R</em>, Chapter 3: Spatial autocorrelation. Free online: <a href="https://rspatial.org/analysis/">rspatial.org</a></li>
+</ul>
+</div>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2370,11 +2504,29 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<div id="qwebr-insertion-location-10"></div>
+<div id="qwebr-insertion-location-14"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <p>Moran’s I is usually <em>stronger</em> with smaller cells, because nearby cells share more of the same species. Compare this with Step 5, where the correlation got stronger with <em>larger</em> cells.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Building the neighbours and testing for spatial autocorrelation. The function <code>grid_neighbours()</code>, in the <a href="session3_helpers.R">helper functions</a>, finds the 8 cells around each cell.</p>
+<div id="qwebr-insertion-location-15"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 </div>
 </div>
 </div>
@@ -2382,14 +2534,14 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <section id="step-7-account-for-spatial-autocorrelation-8-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-7-account-for-spatial-autocorrelation-8-min">Step 7: Account for spatial autocorrelation (8 min)</h2>
 <p>A <strong>spatial error model</strong> runs the same regression but allows neighbouring cells to share variation that latitude doesn’t explain. Compare it with the ordinary regression.</p>
-<div id="qwebr-insertion-location-11"></div>
+<div id="qwebr-insertion-location-16"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <ul>
 <li>Does the slope change? Does the pattern survive?</li>
 <li>Is there still spatial autocorrelation left in the residuals?</li>
-<li>Now change <code>220</code> to <code>440</code> and run again. Does the p-value change more? (For mammals at 440 km, the pattern is no longer significant once autocorrelation is accounted for.)</li>
+<li>How much does the p-value change? For <strong>squamates</strong>, the ordinary regression finds a significant pattern (p = 0.004), but the spatial model does not (p = 0.89). For the other groups the pattern survives, but the evidence is much weaker than the ordinary regression suggests.</li>
+<li>Try a coarser grid: change <code>110</code> to <code>440</code> and run again.</li>
 </ul>
-<p>This step uses 220 km cells because the spatial model is slower than Step 6. If your laptop is fast, try <code>110</code> too: it may take a minute or more.</p>
 <p>P-values smaller than 0.0001 are shown as “&lt; 0.0001”. This box may take a little longer the first time, as it installs a package.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -2401,30 +2553,84 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Each cell is linked to its eight nearest cells. Islands such as New Zealand or Madagascar may form groups that aren’t linked to the mainland. This is expected and doesn’t affect the results.</p>
+<p>Each cell’s neighbours are the 8 cells around it in the grid. A few isolated island cells have no neighbours, which the tests allow for. Results can depend on how neighbours are defined, so it is worth saying which definition you used.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Fitting both models and comparing them. Change <code>110</code> to <code>440</code> to try a coarser grid.</p>
+<div id="qwebr-insertion-location-17"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+</div>
 </div>
 </div>
 </section>
 <section id="step-8-where-are-the-data-weakest-5-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-8-where-are-the-data-weakest-5-min">Step 8: Where are the data weakest? (5 min)</h2>
 <p>Not every body mass in the database was measured. Many were estimated from close relatives. This map shows the share of estimated values in each cell, on the same 0–100% scale for every group.</p>
-<div id="qwebr-insertion-location-12"></div>
+<div id="qwebr-insertion-location-18"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <ul>
 <li>Which regions rely most on estimated values?</li>
 <li>How could this affect the results? (We return to data gaps in Session 4.)</li>
 </ul>
 <p>If your map is almost all one colour, your group is well measured. Change <code>my_group</code> to <code>"Amphibians"</code> in this box to see the contrast.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The share of estimated body masses, by group and by biogeographic realm.</p>
+<div id="qwebr-insertion-location-19"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+</div>
+</div>
+</div>
 </section>
 <section id="step-9-compare-species-instead-of-places-7-min" class="level2">
 <h2 class="anchored" data-anchor-id="step-9-compare-species-instead-of-places-7-min">Step 9: Compare species instead of places (7 min)</h2>
 <p>So far we have compared <strong>grid cells</strong>. Now compare <strong>species</strong> directly: each point is one species, plotted by the average temperature across its range. Here, Bergmann’s rule predicts a <em>negative</em> correlation: smaller species in warmer places.</p>
-<div id="qwebr-insertion-location-13"></div>
+<div id="qwebr-insertion-location-20"></div>
 <noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
 <ul>
 <li>Is the pattern as clear as at the grid level?</li>
 <li>Why might comparing places and comparing species give different answers? (Think back to the ecological fallacy in Session 2.)</li>
 </ul>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>See the code for this step
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The correlation and regression across species.</p>
+<div id="qwebr-insertion-location-21"></div>
+<noscript>Please enable JavaScript to experience the dynamic code cell content on this page.</noscript>
+</div>
+</div>
+</div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -2439,7 +2645,7 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2448,7 +2654,7 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>These are the results for birds, with a second group for contrast in Steps 2, 5 and 8.</p>
 <div class="quarto-figure quarto-figure-center">
@@ -2493,8 +2699,8 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <figcaption>Step 6: birds, residuals at 110 km</figcaption>
 </figure>
 </div>
-<p><strong>Step 6 (birds, 110 km):</strong> Moran’s I = 0.90, p &lt; 0.0001.</p>
-<p><strong>Step 7 (birds, 220 km):</strong> the ordinary regression gives a slope of 0.0070 (p &lt; 0.0001) with Moran’s I of 0.81 in the residuals. The spatial error model gives a slope of 0.0083 (p &lt; 0.0001) with Moran’s I of 0.00. For mammals at 440 km, the p-value rises from &lt; 0.0001 to 0.17.</p>
+<p><strong>Step 6 (birds, 110 km):</strong> Moran’s I = 0.89, p &lt; 0.0001.</p>
+<p><strong>Step 7 (birds, 110 km):</strong> the ordinary regression gives a slope of 0.0065 (p &lt; 0.0001) with Moran’s I of 0.89 in the residuals. The spatial error model gives a slope of 0.0108 (p &lt; 0.0001) with Moran’s I of −0.01. For squamates, the p-value rises from 0.004 to 0.89.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/session3/step8_gaps.png" class="img-fluid figure-img"></p>
@@ -2599,14 +2805,15 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <h2 class="anchored" data-anchor-id="take-it-home">Take it home</h2>
 <ul>
 <li><strong>Data for the exercise:</strong> <a href="data/grid_summary.csv">grid_summary.csv</a>, <a href="data/species_traits.csv">species_traits.csv</a>, <a href="data/local_assemblages.csv">local_assemblages.csv</a>, <a href="data/land_cells.csv">land_cells.csv</a></li>
-<li><strong>Helper functions:</strong> <a href="session3_helpers.R">session3_helpers.R</a>. Put it in the same folder as a <code>data</code> folder containing the four files, then run <code>source("session3_helpers.R")</code> in RStudio.</li>
+<li><strong>The exercise as one script:</strong> <a href="session3_exercise.R">session3_exercise.R</a>. Put it in a folder that also contains a <code>data</code> folder with the four files, and run it line by line in RStudio.</li>
+<li><strong>Helper functions:</strong> <a href="session3_helpers.R">session3_helpers.R</a> makes the styled figures used on this page.</li>
 <li><strong>How the data were made:</strong> <a href="prepare_data.R">prepare_data.R</a> builds the four files from the original database.</li>
 </ul>
 <p><strong>Data source.</strong> All data come from the TetrapodTraits database, shared under a <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence:</p>
 <ul>
 <li>Moura, M. R., et al.&nbsp;(2024). A phylogeny-informed characterisation of global tetrapod traits addresses data gaps and biases. <em>PLOS Biology</em>, 22, e3002658. <a href="https://doi.org/10.1371/journal.pbio.3002658">doi:10.1371/journal.pbio.3002658</a></li>
 </ul>
-<p>Body masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg). Squamates are lizards and snakes only; turtles, crocodilians and the tuatara are not included. Marine-only species, humans and domestic species are excluded. Only grid cells that are mostly land, with at least five species, are used, and Antarctica is left out of the analysis.</p>
+<p>Body masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg). Squamates are lizards and snakes only; turtles, crocodilians and the tuatara are not included. Marine-only species, humans and domestic species are excluded. Only grid cells that are mostly land, with at least five species, are used. Seals and some seabirds, such as penguins, breed on land, so they are counted in coastal cells, including Antarctica. For mammals this matters: Antarctic cells are almost all seals, and they raise the correlation at 110 km from 0.36 to 0.43. Try it as a discussion point: should seals count?</p>
 
 
 </section>

@@ -10,9 +10,8 @@ species_data <- read.csv("data/species_traits.csv")
 local_data   <- read.csv("data/local_assemblages.csv")
 land_data    <- read.csv("data/land_cells.csv")
 
-# Only use grid cells with at least 5 species, so medians are stable,
-# and leave Antarctica out of the analysis (it is still drawn in grey)
-grid_data <- grid_data[grid_data$n_species >= 5 & grid_data$lat > -60, ]
+# Only use grid cells with at least 5 species, so medians are stable
+grid_data <- grid_data[grid_data$n_species >= 5, ]
 
 pick <- function(group, grain) {
   d <- grid_data[grid_data$group == group & grid_data$grain_km == grain, ]
@@ -224,21 +223,38 @@ compare_grains <- function(group) {
 }
 
 # ---- Spatial autocorrelation -----------------------------------------
-# Neighbours: each cell is linked to its 8 nearest cells. Links are made
-# two-way, which the spatial model needs. Island groups that are not
-# linked to the mainland form separate "sub-graphs"; this is expected.
-neighbour_weights <- function(d, neighbours = 8) {
+# Neighbours: the grid is a regular lattice, so each cell's neighbours
+# are the (up to) 8 cells around it: up, down, left, right and the four
+# diagonals. A few isolated island cells have no neighbours; the
+# "zero.policy = TRUE" option below lets the tests handle them.
+grid_neighbours <- function(d) {
+  rc  <- do.call(rbind, strsplit(d$block, " "))
+  col <- as.integer(rc[, 1]); row <- as.integer(rc[, 2])
+  key <- paste(col, row)
+  nb  <- vector("list", nrow(d))
+  for (dc in -1:1) for (dr in -1:1) {
+    if (dc == 0 && dr == 0) next
+    j  <- match(paste(col + dc, row + dr), key)   # the neighbouring cell
+    ok <- which(!is.na(j))
+    nb[ok] <- Map(c, nb[ok], j[ok])
+  }
+  nb <- lapply(nb, function(x) if (length(x)) sort(as.integer(x)) else 0L)
+  class(nb) <- "nb"
+  attr(nb, "region.id") <- as.character(seq_len(nrow(d)))
+  attr(nb, "sym") <- TRUE
+  nb
+}
+
+neighbour_weights <- function(d) {
   need("spdep")
-  nb <- spdep::knn2nb(spdep::knearneigh(cbind(d$lon, d$lat), k = neighbours,
-                                        longlat = TRUE))
-  suppressWarnings(spdep::nb2listw(spdep::make.sym.nb(nb), style = "W"))
+  spdep::nb2listw(grid_neighbours(d), style = "W", zero.policy = TRUE)
 }
 
 check_autocorrelation <- function(group, grain = 110) {
   d <- pick(group, grain)
   model <- lm(median_log_mass ~ abs_lat, data = d)
   lw <- neighbour_weights(d)
-  test <- suppressWarnings(spdep::moran.test(residuals(model), lw))
+  test <- spdep::moran.test(residuals(model), lw, zero.policy = TRUE)
   draw_cells(d, residuals(model), grain,
              paste0(group, ", residuals at ", grain, " km"),
              "Residual (log10 g): purple = smaller, green = larger than predicted",
@@ -249,12 +265,12 @@ check_autocorrelation <- function(group, grain = 110) {
 }
 
 # Optional: how does autocorrelation change with grid size?
-compare_autocorrelation <- function(group, grains = c(220, 440, 880)) {
+compare_autocorrelation <- function(group, grains = c(110, 220, 440, 880)) {
   do.call(rbind, lapply(grains, function(g) {
     d <- pick(group, g)
     model <- lm(median_log_mass ~ abs_lat, data = d)
-    test <- suppressWarnings(spdep::moran.test(residuals(model),
-                                               neighbour_weights(d)))
+    test <- spdep::moran.test(residuals(model), neighbour_weights(d),
+                              zero.policy = TRUE)
     data.frame(grain_km = g, cells = nrow(d),
                morans_I = round(unname(test$estimate[1]), 2))
   }))
@@ -262,16 +278,16 @@ compare_autocorrelation <- function(group, grains = c(220, 440, 880)) {
 
 # Compares an ordinary regression with a spatial error model, which
 # lets neighbouring cells share variation that latitude doesn't explain.
-account_autocorrelation <- function(group, grain = 220) {
-  if (grain == 110) message("110 km has many cells: this may take a minute or more.")
+account_autocorrelation <- function(group, grain = 110) {
   need("spatialreg")
   d <- pick(group, grain)
   lw <- neighbour_weights(d)
   ordinary <- lm(median_log_mass ~ abs_lat, data = d)
   spatial  <- suppressWarnings(spatialreg::errorsarlm(
-    median_log_mass ~ abs_lat, data = d, listw = lw, method = "Matrix"))
+    median_log_mass ~ abs_lat, data = d, listw = lw, method = "Matrix",
+    zero.policy = TRUE))
   moran_of <- function(res) {
-    round(unname(suppressWarnings(spdep::moran.test(res, lw))$estimate[1]), 2)
+    round(unname(spdep::moran.test(res, lw, zero.policy = TRUE)$estimate[1]), 2)
   }
   data.frame(
     model    = c("Ordinary regression", "Spatial error model"),
