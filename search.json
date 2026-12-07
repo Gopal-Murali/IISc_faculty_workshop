@@ -4,49 +4,28 @@
     "href": "session4.html",
     "title": "Session 4: Macroevolution and conservation",
     "section": "",
-    "text": "The patterns from the morning have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+    "text": "The patterns from today have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
   },
   {
     "objectID": "session4.html#overview",
     "href": "session4.html#overview",
     "title": "Session 4: Macroevolution and conservation",
     "section": "",
-    "text": "The patterns from the morning have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+    "text": "The patterns from today have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
   },
   {
-    "objectID": "session4.html#lecture-outline",
-    "href": "session4.html#lecture-outline",
+    "objectID": "session4.html#learning-goals",
+    "href": "session4.html#learning-goals",
     "title": "Session 4: Macroevolution and conservation",
-    "section": "Lecture outline",
-    "text": "Lecture outline\n\nMacroevolution: where patterns come from\n\nOnly three processes add or remove species from a region: speciation, extinction and dispersal.\nShared ancestry. Closely related species tend to be similar, so they are not independent data points. This matters for any comparison across species.\nNiche conservatism. Lineages often stay in climates similar to those of their ancestors, which can shape where they are found today.\nBody size over evolutionary time. Body size evolves within lineages, and the distribution we see today reflects that history.\n\n\n\nConservation: why patterns matter\n\nSpecies with small ranges and large bodies are often at higher risk of extinction.\nRange size is central to the IUCN Red List, which uses extent of occurrence and area of occupancy (from Session 2) in its criteria.\nLarge-scale data help decide where to focus protection, but the data have gaps, especially for invertebrates and tropical regions."
+    "section": "Learning goals",
+    "text": "Learning goals\nBy the end of this session, you will be able to:\n\nExplain how speciation, extinction and dispersal shape regional patterns\nExplain why related species are not independent data points\nDescribe how large-scale patterns and data gaps inform conservation"
   },
   {
-    "objectID": "session4.html#methods-in-focus",
-    "href": "session4.html#methods-in-focus",
+    "objectID": "session4.html#plan-for-the-session",
+    "href": "session4.html#plan-for-the-session",
     "title": "Session 4: Macroevolution and conservation",
-    "section": "Methods in focus",
-    "text": "Methods in focus\n\nPhylogenies. Evolutionary trees show how species are related and give the timing of splits between lineages.\nPhylogenetic signal. A measure of how much closely related species resemble each other in a trait.\nPhylogenetic comparative methods. Statistics, such as phylogenetic regression, that take shared ancestry into account when comparing species.\nExtinction risk models. Relating species’ threat status to their traits, such as body size and range size.\nKnowledge shortfalls. A framework for describing what we don’t know about species: their names, where they live, how abundant they are, and more.\n\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nShow students a small tree of five species with their body sizes. Ask whether five data points are really five independent observations if three of the species are close relatives."
-  },
-  {
-    "objectID": "session4.html#discussion",
-    "href": "session4.html#discussion",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Discussion",
-    "text": "Discussion\n\nCan a pattern like Bergmann’s rule be explained by ecology alone, or do we need evolutionary history?\nWhy might large-bodied species be more vulnerable to extinction?\nWhich gaps in data are largest for your region, and how do they limit what we can say?\nHow would you link these ideas to a conservation issue your students care about?"
-  },
-  {
-    "objectID": "session4.html#planning-for-your-own-teaching-about-30-minutes",
-    "href": "session4.html#planning-for-your-own-teaching-about-30-minutes",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Planning for your own teaching (about 30 minutes)",
-    "text": "Planning for your own teaching (about 30 minutes)\nIn pairs, pick one topic from today and sketch how you would teach it in a single class:\n\nWhat is the one idea students should leave with?\nWhich example or dataset would you use?\nWhat would students do: discuss, draw, calculate or code?\nHow would you check they understood?\n\nShare one plan with the group."
-  },
-  {
-    "objectID": "session4.html#teaching-kit",
-    "href": "session4.html#teaching-kit",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Teaching kit",
-    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nMacroevolution\nEvolution above the species level, over long timescales\n\n\nPhylogeny\nA tree showing how species are related\n\n\nPhylogenetic signal\nThe degree to which related species resemble each other\n\n\nNiche conservatism\nThe tendency of lineages to keep similar ecological niches over time\n\n\nKnowledge shortfall\nA gap in what is known about species\n\n\n\nOffline activity (no computers)\nGive groups a printed phylogeny of a familiar group with body sizes and threat status marked. Ask them to find whether threatened species cluster in particular parts of the tree."
+    "section": "Plan for the session",
+    "text": "Plan for the session\n\n\n\nTime\nActivity\n\n\n\n\n16:30–17:05\nShort lecture: macroevolution and conservation\n\n\n17:05–17:40\nDiscussion and teaching plans\n\n\n17:40–18:30\nWrap-up: open conversation and Q&A"
   },
   {
     "objectID": "session4.html#slides",
@@ -56,11 +35,46 @@
     "text": "Slides\nSlides will be added here."
   },
   {
+    "objectID": "session4.html#key-ideas",
+    "href": "session4.html#key-ideas",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Key ideas",
+    "text": "Key ideas\nMacroevolution: where patterns come from\n\nThree processes. Only speciation, extinction and dispersal add or remove species from a region.\nNiche conservatism. Lineages tend to stay in climates similar to those of their ancestors, which shapes where they are found today.\nShared ancestry. Closely related species tend to be similar, so they are not independent data points. This is the species-level version of what we saw with neighbouring grid cells in Session 3.\n\nConservation: why patterns matter\n\nWho is at risk. Species with large bodies and small ranges tend to be at higher risk of extinction.\nRange size and the Red List. The size of a species’ geographic range is one of the main criteria the IUCN Red List uses to assess threat.\nData gaps. What we know is uneven across groups and regions, as the amphibian map in Session 3 (Step 8) showed."
+  },
+  {
+    "objectID": "session4.html#methods-in-focus",
+    "href": "session4.html#methods-in-focus",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Methods in focus",
+    "text": "Methods in focus\n\nPhylogenies: evolutionary trees showing how species are related and when lineages split.\nPhylogenetic regression (PGLS): does for species what the spatial model in Session 3 (Step 7) did for grid cells: it accounts for the fact that related species are not independent.\nKnowledge shortfalls: a framework for describing what we don’t know about species, from their names and distributions to their traits and interactions (Hortal et al. 2015).\n\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nShow students a small tree of five species with their body sizes. Ask whether five data points are really five independent observations if three of the species are close relatives."
+  },
+  {
+    "objectID": "session4.html#discussion-and-teaching-plans-35-min",
+    "href": "session4.html#discussion-and-teaching-plans-35-min",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Discussion and teaching plans (35 min)",
+    "text": "Discussion and teaching plans (35 min)\nPatterns and history\n\nIn Session 3 (Step 9), comparing species gave a much weaker pattern than comparing grid cells. How might shared ancestry help explain this?\nBirds and mammals showed Bergmann’s rule; squamates did not. Can ecology alone explain this, or do we need evolutionary history?\n\nConservation\n\nWhy might large-bodied species be more vulnerable to extinction?\nWhich data gaps are largest for your region, and how do they limit conservation decisions?\n\nYour own teaching\nIn pairs, pick one topic from today and sketch how you would teach it in a single class:\n\nWhat is the one idea students should leave with?\nWhich example or dataset would you use?\nWhat would students do: discuss, draw, calculate or code?\nHow would you check they understood?"
+  },
+  {
+    "objectID": "session4.html#wrap-up-for-the-day",
+    "href": "session4.html#wrap-up-for-the-day",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Wrap-up for the day",
+    "text": "Wrap-up for the day\nToday we looked at:\n\nSession 1: what macroecology is, and why scale matters\nSession 2: how to move from patterns to processes, and the pitfalls on the way\nSession 3: testing Bergmann’s rule with real data, from grid size to spatial autocorrelation\nSession 4: how evolutionary history and conservation connect to these patterns\n\nAll slides, readings, data and code are on this site for you to reuse. The Session 3 script runs the whole hands-on exercise in RStudio.\nFeedback form link will be added here."
+  },
+  {
+    "objectID": "session4.html#teaching-kit",
+    "href": "session4.html#teaching-kit",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Teaching kit",
+    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nMacroevolution\nEvolution above the species level, over long timescales\n\n\nPhylogeny\nA tree showing how species are related\n\n\nNiche conservatism\nThe tendency of lineages to keep similar ecological niches over time\n\n\nPhylogenetic non-independence\nRelated species resemble each other, so they are not independent data points\n\n\nKnowledge shortfall\nA gap in what is known about species\n\n\n\nOffline activity (no computers)\nGive groups a printed phylogeny of a familiar group with body sizes and threat status marked. Ask them to find whether threatened species cluster in particular parts of the tree."
+  },
+  {
     "objectID": "session4.html#readings",
     "href": "session4.html#readings",
     "title": "Session 4: Macroevolution and conservation",
     "section": "Readings",
-    "text": "Readings\nStart here\n\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. Open access. doi:10.21425/F5FBG53025\n\nGo deeper\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
+    "text": "Readings\nCore reading\n\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. Open access. doi:10.21425/F5FBG53025\n\nFurther reading\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
   },
   {
     "objectID": "session2.html",
