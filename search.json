@@ -200,35 +200,56 @@
     "href": "resources.html",
     "title": "Resources",
     "section": "",
-    "text": "Session 1–2: Macroecology\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145\n\nSession 4: Macroevolution and conservation\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. doi:10.21425/F5FBG53025\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
+    "text": "Everything you need to reuse this material with your own students."
   },
   {
-    "objectID": "resources.html#all-readings",
-    "href": "resources.html#all-readings",
+    "objectID": "resources.html#downloads",
+    "href": "resources.html#downloads",
     "title": "Resources",
-    "section": "",
-    "text": "Session 1–2: Macroecology\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145\n\nSession 4: Macroevolution and conservation\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. doi:10.21425/F5FBG53025\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
+    "section": "Downloads",
+    "text": "Downloads\nHands-on exercise (Session 3)\n\nsession3_exercise.R: the whole exercise as one commented script for RStudio\nData: grid_summary.csv, species_traits.csv, local_assemblages.csv, land_cells.csv\nsession3_helpers.R: the functions behind the styled figures on the Session 3 page\nprepare_data.R: how the data files were built from the original database\n\nTo run the script, put it in a folder that also contains a data folder with the four files, then open it in RStudio.\nSlides\nSlides for each session will be added here."
   },
   {
-    "objectID": "resources.html#open-datasets",
-    "href": "resources.html#open-datasets",
+    "objectID": "resources.html#readings",
+    "href": "resources.html#readings",
     "title": "Resources",
-    "section": "Open datasets",
-    "text": "Open datasets\nCheck each dataset’s licence and citation requirements before using it in teaching material.\n\n\n\nDataset\nWhat it contains\nLink\n\n\n\n\nGBIF\nSpecies occurrence records worldwide\nhttps://www.gbif.org\n\n\nWorldClim\nGlobal climate layers\nhttps://www.worldclim.org\n\n\nAVONET\nMorphological traits for the world’s birds\nSearch “AVONET bird traits”\n\n\nCOMBINE\nTrait data for mammals\nSearch “COMBINE mammal traits”\n\n\nIUCN Red List\nThreat status and range maps\nhttps://www.iucnredlist.org (range maps have reuse restrictions)"
+    "section": "Readings",
+    "text": "Readings\nEach session page lists its own core and further readings: Session 1 · Session 2 · Session 3 · Session 4"
+  },
+  {
+    "objectID": "resources.html#data-used-in-this-workshop",
+    "href": "resources.html#data-used-in-this-workshop",
+    "title": "Resources",
+    "section": "Data used in this workshop",
+    "text": "Data used in this workshop\n\nTetrapodTraits: body size, range, climate and threat status for more than 33,000 amphibians, reptiles, birds and mammals, with species mapped on an equal-area grid. Shared under CC BY 4.0. Moura, M. R., et al. (2024). PLOS Biology, 22, e3002658. doi:10.1371/journal.pbio.3002658\nVertLife: phylogenies for amphibians, reptiles, birds and mammals. vertlife.org"
+  },
+  {
+    "objectID": "resources.html#other-open-data-for-teaching",
+    "href": "resources.html#other-open-data-for-teaching",
+    "title": "Resources",
+    "section": "Other open data for teaching",
+    "text": "Other open data for teaching\nCheck each dataset’s licence and citation requirements before using it in teaching material.\n\n\n\nDataset\nWhat it contains\nLink\n\n\n\n\nGBIF\nSpecies occurrence records worldwide\ngbif.org\n\n\neBird\nBird observations, with good coverage of India\nebird.org\n\n\nWorldClim\nGlobal climate layers\nworldclim.org\n\n\nIUCN Red List\nThreat status and range maps (range maps have reuse restrictions)\niucnredlist.org"
   },
   {
     "objectID": "resources.html#tools",
     "href": "resources.html#tools",
     "title": "Resources",
     "section": "Tools",
-    "text": "Tools\n\nR and RStudio: https://posit.co/download/rstudio-desktop/\nwebR: run R in the browser, https://webr.r-wasm.org\nQuarto: the tool used to build this website, https://quarto.org\nUseful R packages: sf (spatial data), terra (rasters), spdep (spatial autocorrelation), ape (phylogenies)"
+    "text": "Tools\n\nR and RStudio: posit.co/download/rstudio-desktop\nwebR: runs R in the browser, used for the Session 3 exercises. webr.r-wasm.org\nQuarto: the tool used to build this website. quarto.org\nR packages used: spdep (neighbours and Moran’s I), spatialreg (spatial regression), hexbin (hexbin plots), data.table (data preparation)"
+  },
+  {
+    "objectID": "resources.html#learning-more",
+    "href": "resources.html#learning-more",
+    "title": "Resources",
+    "section": "Learning more",
+    "text": "Learning more\nFree, beginner-friendly introductions to spatial data analysis in R:\n\nPebesma, E., & Bivand, R. (2023). Spatial Data Science: With Applications in R. Chapman & Hall/CRC. Free online: r-spatial.org/book\nHijmans, R. J. Spatial Data Analysis with R. Free online: rspatial.org"
   },
   {
     "objectID": "resources.html#reusing-this-material",
     "href": "resources.html#reusing-this-material",
     "title": "Resources",
     "section": "Reusing this material",
-    "text": "Reusing this material\nAll material on this site is shared under CC BY 4.0. You may adapt and share it for your own teaching, with credit."
+    "text": "Reusing this material\nAll material on this site is shared under CC BY 4.0. You may adapt and share it for your own teaching, with credit. Suggested credit:\n\nMurali, G. (2026). Macroecology, Macroevolution and Conservation: workshop materials. Faculty training workshop, Centre for Ecological Sciences, Indian Institute of Science, Bangalore. https://gopal-murali.github.io/IISc_faculty_workshop/\n\nData from TetrapodTraits should also be credited to Moura et al. (2024), as above."
   },
   {
     "objectID": "session1.html",
