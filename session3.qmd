@@ -1,5 +1,83 @@
 ---
 title: "Session 3: Hands-on"
+subtitle: "14:00–16:00 · Exercises in the browser"
+engine: knitr
 filters:
   - webr
 ---
+
+## Overview
+
+In this session you will follow the full workflow of a macroecological study, using data that have already been collected by others: where species occur, what their traits are, and what the environment is like. You will put these on a grid, map a trait, and test whether it is related to climate.
+
+All code runs in your browser. Click **Run Code** on each cell, and wait for the first cell to finish loading before moving on.
+
+::: callout-note
+## Key idea
+
+The answer you get can depend on how you set up the analysis: the size of the grid, how you handle neighbouring cells, and where the data came from.
+:::
+
+## The workflow
+
+1.  **Predict.** Write down what you expect before running anything.
+2.  **Distribution data.** Load where each species has been recorded.
+3.  **Trait data.** Join a trait, such as body mass, to each species.
+4.  **Grid.** Summarise species and traits per grid cell.
+5.  **Environment.** Join climate values to each cell.
+6.  **Correlate.** Test the relationship between the trait and climate.
+7.  **Check.** Repeat at a second grid size, test for spatial autocorrelation, and map how well each cell was sampled.
+
+## Step 0: Test that R runs in your browser
+
+```{webr-r}
+1 + 1
+```
+
+If you see `2`, you are ready.
+
+## Step 1: Your prediction
+
+::: callout-tip
+## Write it down
+
+Before looking at the data, write one sentence: what do you expect the relationship between body size and temperature to be, and why?
+:::
+
+## Steps 2–7
+
+*Exercise code and data will be added here.*
+
+## Methods in focus
+
+-   **Using existing data.** Occurrence records, range maps, trait databases and climate layers are collected for other purposes. Each has gaps and biases.
+-   **Gridding.** Choosing a cell size is choosing a grain. There is no single correct size.
+-   **Spatial autocorrelation.** Neighbouring cells tend to be similar, so they are not independent data points. Ignoring this can make a relationship look stronger than it is. Moran's I measures how similar neighbouring values are.
+-   **Sampling effort.** Some places have many more records than others. A map of record counts shows where results are least reliable.
+
+## Discussion
+
+1.  Did the result match your prediction?
+2.  Did the result change when you changed the grid size? Why?
+3.  Where on the map is the data weakest, and how might that affect the result?
+4.  Which part of this workflow could your students do in one class?
+
+## Teaching kit
+
+**Key terms**
+
+| Term | Meaning |
+|----|----|
+| Occurrence record | A record of a species at a place and time |
+| Trait | A measurable property of a species, such as body mass |
+| Spatial autocorrelation | The tendency for nearby places to have similar values |
+| Moran's I | A measure of spatial autocorrelation |
+| Sampling bias | Uneven effort in where data were collected |
+
+**Offline activity (no computers)**
+
+Give groups a printed grid map with species records and a table of body masses. Each group calculates the average body mass for a few cells, then compares cells in the north and south of the map.
+
+## Data sources
+
+*Details of the datasets used will be added here.*
