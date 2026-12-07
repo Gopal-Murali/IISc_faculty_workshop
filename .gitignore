@@ -7,3 +7,5 @@
 **/*.quarto_ipynb
 /_site/
 /.quarto/
+
+data_raw/Tetrapod_360.csv

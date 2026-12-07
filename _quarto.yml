@@ -1,5 +1,9 @@
 project:
   type: website
+  resources:
+    - data/*.csv
+    - session3_helpers.R
+    - prepare_data.R
 
 website:
   title: "Macroecology Module"
