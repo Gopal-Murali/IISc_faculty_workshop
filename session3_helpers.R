@@ -88,24 +88,46 @@ plot_distribution <- function(group, place) {
 behrmann_y <- function(lat) 6378.137 * sin(lat * pi / 180) / cos(pi / 6)
 
 draw_cells <- function(d, values, grain, title, legend_title,
-                       type = c("continuous", "diverging", "fixed"),
+                       type = c("median", "diverging", "fixed"),
                        limits = NULL, labels = NULL) {
   type <- match.arg(type)
   k <- grain / 110
+  low_ramp  <- colorRampPalette(c("#4575B4", "#74ADD1", "#ABD9E9", "#E0F3F8",
+                                  "#FFFFBF"))(50)
+  high_ramp <- colorRampPalette(c("#FFFFBF", "#FEE090", "#FDAE61", "#F46D43",
+                                  "#D73027"))(50)
 
-  # Colour scale. Continuous: capped at the 2nd and 98th percentiles, so
-  # a few extreme cells don't stretch it. Diverging: symmetric around 0.
-  # Fixed: given limits, the same for every group.
-  if (type == "diverging") {
+  # Each value gets a position from 0 to 1 on the colour bar.
+  # median:    cream = the median cell; blue below it, red above it.
+  #            Capped at the 2nd and 98th percentiles.
+  # diverging: symmetric around zero, capped at the 98th percentile.
+  # fixed:     given limits, the same for every group.
+  if (type == "median") {
+    lo <- quantile(values, 0.02); hi <- quantile(values, 0.98)
+    m <- median(values)
+    v <- pmin(pmax(values, lo), hi)
+    pos <- ifelse(v <= m, 0.5 * (v - lo) / max(m - lo, 1e-9),
+                  0.5 + 0.5 * (v - m) / max(hi - m, 1e-9))
+    cols <- c(low_ramp, high_ramp)
+    tick_pos <- c(0, 0.25, 0.5, 0.75, 1)
+    tick_val <- c(lo, (lo + m) / 2, m, (m + hi) / 2, hi)
+    tick_lab <- format(round(tick_val, 2), nsmall = 2)
+    tick_lab[3] <- paste0(tick_lab[3], "\n(median)")
+  } else if (type == "diverging") {
     lim <- quantile(abs(values), 0.98)
-    limits <- c(-lim, lim)
+    v <- pmin(pmax(values, -lim), lim)
+    pos <- (v + lim) / (2 * lim)
     cols <- resid_palette(100)
+    tick_pos <- c(0, 0.25, 0.5, 0.75, 1)
+    tick_lab <- format(round(c(-lim, -lim / 2, 0, lim / 2, lim), 2), nsmall = 2)
   } else {
-    if (type == "continuous") limits <- quantile(values, c(0.02, 0.98))
-    cols <- map_palette(100)
+    v <- pmin(pmax(values, limits[1]), limits[2])
+    pos <- (v - limits[1]) / diff(limits)
+    cols <- c(low_ramp, high_ramp)
+    tick_pos <- (labels$at - limits[1]) / diff(limits)
+    tick_lab <- labels$text
   }
-  v <- pmin(pmax(values, limits[1]), limits[2])
-  fill <- cols[pmax(1, ceiling(100 * (v - limits[1]) / diff(limits)))]
+  fill <- cols[pmin(100, pmax(1, ceiling(pos * 100)))]
 
   # Build the map as an image: one pixel per grid cell (or block of
   # cells). This avoids thin gaps between neighbouring cells.
@@ -119,29 +141,28 @@ draw_cells <- function(d, values, grain, title, legend_title,
   place(d$block, fill)
 
   op <- par(no.readonly = TRUE)
-  layout(matrix(1:2), heights = c(5, 1.1))
-  par(mar = c(0.5, 3, 3, 0.5))
-  x_lim <- c(-17367.53, 17367.53)                 # map extent in km
+  layout(matrix(1:2), heights = c(5, 1.2))
+  par(mar = c(0.2, 3, 2.5, 0.5))
+  x_left <- -17367.53                              # map extent in km
+  x_right <- x_left + n_col * k * 96.486
   y_top <- 7265.75; y_bottom <- y_top - n_row * k * 128.13
-  plot(NA, xlim = x_lim, ylim = c(y_bottom, y_top), asp = 1, axes = FALSE,
-       xlab = "", ylab = "", main = title)
-  rasterImage(as.raster(img), x_lim[1], y_bottom,
-              x_lim[1] + n_col * k * 96.486, y_top, interpolate = FALSE)
+  plot(NA, xlim = c(x_left, x_right), ylim = c(y_bottom, y_top), asp = 1,
+       axes = FALSE, xlab = "", ylab = "", main = title, xaxs = "i", yaxs = "i")
+  rasterImage(as.raster(img), x_left, y_bottom, x_right, y_top,
+              interpolate = FALSE)
   axis(2, at = behrmann_y(c(-60, -30, 0, 30, 60)),
-       labels = c("60S", "30S", "0", "30N", "60N"), las = 1, cex.axis = 0.8)
-  box()
+       labels = c("60S", "30S", "0", "30N", "60N"), las = 1, cex.axis = 0.8,
+       lwd = 0, line = -0.8)
 
   # Colour bar
-  par(mar = c(2.5, 6, 1.8, 6))
-  plot(NA, xlim = limits, ylim = c(0, 1), axes = FALSE, xlab = "", ylab = "",
-       main = legend_title, cex.main = 0.9, font.main = 1, xaxs = "i")
-  edges <- seq(limits[1], limits[2], length.out = 101)
-  rect(edges[-101], 0, edges[-1], 1, col = cols, border = NA)
-  ticks <- if (is.null(labels)) pretty(limits, n = 5) else labels$at
-  ticks <- ticks[ticks >= limits[1] & ticks <= limits[2]]
-  tick_labels <- if (is.null(labels)) ticks else labels$text[labels$at %in% ticks]
-  axis(1, at = ticks, labels = tick_labels, cex.axis = 0.8, line = -0.5,
-       lwd = 0, lwd.ticks = 1)
+  par(mar = c(3, 8, 1.8, 8))
+  plot(NA, xlim = c(0, 1), ylim = c(0, 1), axes = FALSE, xlab = "", ylab = "",
+       main = legend_title, cex.main = 0.9, font.main = 1,
+       xaxs = "i", yaxs = "i")
+  edges <- seq(0, 1, length.out = length(cols) + 1)
+  rect(edges[-length(edges)], 0, edges[-1], 1, col = cols, border = NA)
+  axis(1, at = tick_pos, labels = tick_lab, cex.axis = 0.8, lwd = 0,
+       lwd.ticks = 1, padj = 0.5)
   par(op)
 }
 
@@ -149,17 +170,16 @@ plot_map <- function(group, grain, variable = "median_log_mass",
                      title = NULL) {
   d <- pick(group, grain)
   if (variable == "prop_estimated") {
-    if (is.null(title)) title <- paste0(group, ": share of body masses estimated")
+    if (is.null(title)) title <- paste0(group, ", estimated body masses")
     draw_cells(d, d$prop_estimated, grain, title,
                "Share of species with estimated body mass",
                type = "fixed", limits = c(0, 1),
                labels = list(at = c(0, 0.25, 0.5, 0.75, 1),
                              text = c("0%", "25%", "50%", "75%", "100%")))
   } else {
-    if (is.null(title)) {
-      title <- paste0(group, ": median body mass per ", grain, " km cell")
-    }
-    draw_cells(d, d[[variable]], grain, title, "Median body mass (log10 grams)")
+    if (is.null(title)) title <- paste0(group, ", ", grain, " km cells")
+    draw_cells(d, d[[variable]], grain, title,
+               "Median body mass per cell (log10 grams)")
   }
 }
 
@@ -214,15 +234,14 @@ neighbour_weights <- function(d, neighbours = 8) {
   suppressWarnings(spdep::nb2listw(spdep::make.sym.nb(nb), style = "W"))
 }
 
-check_autocorrelation <- function(group, grain = 220) {
-  if (grain == 110) message("110 km has many cells: this may take a minute.")
+check_autocorrelation <- function(group, grain = 110) {
   d <- pick(group, grain)
   model <- lm(median_log_mass ~ abs_lat, data = d)
   lw <- neighbour_weights(d)
   test <- suppressWarnings(spdep::moran.test(residuals(model), lw))
   draw_cells(d, residuals(model), grain,
-             paste0(group, ": what latitude doesn't explain (", grain, " km)"),
-             "Residual (log10 grams): purple = smaller than predicted, green = larger",
+             paste0(group, ", residuals at ", grain, " km"),
+             "Residual (log10 g): purple = smaller, green = larger than predicted",
              type = "diverging")
   data.frame(grain_km = grain, cells = nrow(d),
              morans_I = round(unname(test$estimate[1]), 2),
@@ -244,7 +263,7 @@ compare_autocorrelation <- function(group, grains = c(220, 440, 880)) {
 # Compares an ordinary regression with a spatial error model, which
 # lets neighbouring cells share variation that latitude doesn't explain.
 account_autocorrelation <- function(group, grain = 220) {
-  if (grain == 110) message("110 km has many cells: this may take a minute.")
+  if (grain == 110) message("110 km has many cells: this may take a minute or more.")
   need("spatialreg")
   d <- pick(group, grain)
   lw <- neighbour_weights(d)
