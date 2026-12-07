@@ -12,8 +12,9 @@ webr:
 
 Do larger animals live in colder places? This is **Bergmann's
 rule**, one of the oldest patterns in ecology. In this session you
-will test it for the world's amphibians, birds, mammals or reptiles,
-using a published database of more than 33,000 species.
+will test it for the world's amphibians, birds, mammals or squamates
+(lizards and snakes), using a published database of more than 30,000
+species.
 
 You won't need to write code. At each step you make a scientific
 choice, such as which animals, which grid size or which model, run
@@ -61,7 +62,8 @@ your browser. After that, most boxes run in a few seconds.
 base_url <- "https://gopal-murali.github.io/IISc_faculty_workshop/"
 dir.create("data", showWarnings = FALSE)
 files <- c("data/grid_summary.csv", "data/species_traits.csv",
-           "data/local_assemblages.csv", "session3_helpers.R")
+           "data/local_assemblages.csv", "data/land_cells.csv",
+           "session3_helpers.R")
 for (f in files) download.file(paste0(base_url, f), f, quiet = TRUE)
 source("session3_helpers.R")
 ```
@@ -70,7 +72,7 @@ source("session3_helpers.R")
 nrow(species_data)
 ```
 
-If you see a number above 33,000, you're ready.
+If you see a number above 30,000, you're ready.
 
 ## Why an equal-area grid? (5 min)
 
@@ -94,7 +96,7 @@ All maps on this page are drawn in that projection.
 
 Each group takes one class of animals. Type your group's choice
 between the quotes: `"Amphibians"`, `"Birds"`, `"Mammals"` or
-`"Reptiles"`.
+`"Squamates"`.
 
 ```{webr-r}
 my_group <- "Birds"
@@ -112,36 +114,46 @@ pattern be strong or weak? Write one sentence with your reasoning.
 
 Brown and Maurer (1989) found that the body-size distribution of a
 whole continent looked different from that of a single community.
-Compare the world's species with those in one 110 km grid cell.
-Try `"Bengaluru"`, `"Manaus (Amazon)"` or `"London"`.
+Compare the world's species (grey bars) with those in one 110 km grid
+cell (blue outline), both as percentages of species.
 
 ```{webr-r}
 plot_distribution(my_group, place = "Bengaluru")
 ```
 
--   What is missing from the local community compared with the world?
--   Does the shape change between places?
+Try other places, from north to south: `"Fairbanks, Alaska"`,
+`"Yakutsk, Siberia"`, `"Moscow"`, `"London"`, `"Minneapolis, USA"`,
+`"Leh, Ladakh"`, `"Delhi"`, `"Miami, USA"`, `"Bengaluru"`,
+`"Kuching, Borneo"`, `"Nairobi"`, `"Manaus (Amazon)"`,
+`"Alice Springs, Australia"`, `"Sydney"`, `"Cape Town"` or
+`"Buenos Aires"`.
+
+-   Which body sizes are missing from the local community?
+-   Does the shape change as you move towards the poles?
+-   Some places have too few species to plot. What does that tell
+    you?
 
 ## Step 3: Map body size (8 min)
 
 The data come from the range maps of every species, overlaid on the
-grid. For each cell, we take the average body mass of all species of
-your group that occur there. Grey cells have too few species of your
-group to calculate an average.
+grid. For each cell, we take the **median** body mass of all species
+of your group that occur there. The median is less affected than the
+mean by a few very large species. Dark grey shows land where your
+group has too few species to calculate a median.
 
 ```{webr-r}
 plot_map(my_group, grain = 110)
 ```
 
--   Where are the cells with the largest average body size?
+-   Where are the cells with the largest median body size?
 -   Does it look like a gradient from the equator to the poles?
 
-Each colour holds the same number of cells, so the map shows where a
-cell ranks relative to others, not how big the differences are.
+The colour scale runs from the 2nd to the 98th percentile of cells,
+so a handful of extreme cells don't wash out the rest of the map.
 
 ## Step 4: Test Bergmann's rule (8 min)
 
-Plot average body mass against distance from the equator. The
+Plot median body mass against distance from the equator. The
 correlation, *r*, runs from −1 to 1. Positive values mean larger
 animals further from the equator.
 
@@ -184,15 +196,31 @@ The map shows what latitude does *not* explain (the residuals):
 green where animals are larger than latitude predicts, purple where
 they are smaller. **Moran's I** measures how similar neighbouring
 cells are: near 0 means no spatial pattern, near 1 means strong
-clustering. This step uses 440 km cells to keep it fast.
+clustering.
 
 ```{webr-r}
-check_autocorrelation(my_group, grain = 440)
+check_autocorrelation(my_group, grain = 220)
 ```
 
 -   Are the residuals clustered on the map?
 -   What does this mean for how much we can trust the result from
     Step 4?
+
+You can change `220` to `440` or `880`. You can also use `110`, but
+it has many cells and may take a minute or more: wait for the result
+before clicking again.
+
+::: {.callout-tip collapse="true"}
+## Extension: does autocorrelation change with grid size? (2 min)
+
+```{webr-r}
+compare_autocorrelation(my_group)
+```
+
+Moran's I is usually *stronger* with smaller cells, because nearby
+cells share more of the same species. Compare this with Step 5,
+where the correlation got stronger with *larger* cells.
+:::
 
 ## Step 7: Account for spatial autocorrelation (8 min)
 
@@ -201,31 +229,43 @@ neighbouring cells to share variation that latitude doesn't explain.
 Compare it with the ordinary regression.
 
 ```{webr-r}
-account_autocorrelation(my_group, grain = 440)
+account_autocorrelation(my_group, grain = 220)
 ```
 
 -   Does the slope change? Does the pattern survive?
--   How much does the p-value change? What does that tell you about
-    the ordinary regression?
 -   Is there still spatial autocorrelation left in the residuals?
+-   Now change `220` to `440` and run again. Does the p-value change
+    more? (For mammals at 440 km, the pattern is no longer
+    significant once autocorrelation is accounted for.)
 
-This box may take a little longer the first time, as it installs a
-package.
+P-values smaller than 0.0001 are shown as "< 0.0001". This box may
+take a little longer the first time, as it installs a package.
+
+::: callout-note
+## About the neighbours
+
+Each cell is linked to its eight nearest cells. Islands such as New
+Zealand or Madagascar may form groups that aren't linked to the
+mainland. This is expected and doesn't affect the results.
+:::
 
 ## Step 8: Where are the data weakest? (5 min)
 
 Not every body mass in the database was measured. Many were
 estimated from close relatives. This map shows the share of
-estimated values in each cell.
+estimated values in each cell, on the same 0–100% scale for every
+group.
 
 ```{webr-r}
-plot_map(my_group, grain = 110, variable = "prop_estimated",
-         title = "Share of body masses estimated, not measured")
+plot_map(my_group, grain = 110, variable = "prop_estimated")
 ```
 
 -   Which regions rely most on estimated values?
 -   How could this affect the results? (We return to data gaps in
     Session 4.)
+
+If your map is almost all one colour, your group is well measured.
+Change `my_group` to `"Amphibians"` in this box to see the contrast.
 
 ## Step 9: Compare species instead of places (7 min)
 
@@ -254,44 +294,53 @@ phylogeny.
 ::: {.callout-note collapse="true"}
 ## If the code won't run: expected results
 
-These are the results for birds, except Step 5 (reptiles) and Step 8
-(amphibians).
+These are the results for birds, with a second group for contrast in
+Steps 2, 5 and 8.
 
-![Step 2: world versus Bengaluru](images/session3/step2_distribution.png)
+![Step 2: birds, world versus Bengaluru](images/session3/step2_distribution.png)
 
-![Step 3: average body mass per cell](images/session3/step3_map.png)
+![Step 3: birds, median body mass per 110 km cell](images/session3/step3_map.png)
 
-![Step 4: body mass against distance from the equator](images/session3/step4_bergmann.png)
+![Step 3, for contrast: squamates at 440 km](images/session3/step3_map_squam440.png)
 
-![Step 5: reptiles at four grid sizes](images/session3/step5_grains.png)
+![Step 4: birds, body mass against distance from the equator](images/session3/step4_bergmann.png)
 
-![Step 6: residuals and Moran's I](images/session3/step6_moran.png)
+![Step 5: birds at four grid sizes](images/session3/step5_grains.png)
 
-**Step 7 (birds, 440 km):** the ordinary regression gives a slope of
-0.0066 (p = 2 × 10⁻⁹⁴) and Moran's I in the residuals of 0.76. The
-spatial error model gives a slope of 0.0063 (p = 9 × 10⁻¹²) and
-Moran's I of 0.08.
+![Step 5, for contrast: squamates show no pattern at 110 km](images/session3/step5_grains_squamates.png)
 
-![Step 8: estimated body masses, amphibians](images/session3/step8_gaps.png)
+![Step 6: birds, residuals at 220 km](images/session3/step6_moran.png)
 
-![Step 9: the species-level comparison](images/session3/step9_species.png)
+**Step 6 (birds, 220 km):** Moran's I = 0.81, p < 0.0001.
+
+**Step 7 (birds, 220 km):** the ordinary regression gives a slope of
+0.0070 (p < 0.0001) with Moran's I of 0.81 in the residuals. The
+spatial error model gives a slope of 0.0083 (p < 0.0001) with
+Moran's I of 0.00. For mammals at 440 km, the p-value rises from
+< 0.0001 to 0.17.
+
+![Step 8: birds, estimated body masses](images/session3/step8_gaps.png)
+
+![Step 8, for contrast: amphibians](images/session3/step8_gaps_amphibians.png)
+
+![Step 9: birds, the species-level comparison](images/session3/step9_species.png)
 :::
 
 ## Compare across groups (25 min)
 
 Each group reports its results in the shared table:
 
-| Group | Prediction | *r* at 110 km | *r* at 880 km | Moran's I: before → after | *r* for species |
-|----|----|----|----|----|----|
-| Amphibians |  |  |  |  |  |
-| Birds |  |  |  |  |  |
-| Mammals |  |  |  |  |  |
-| Reptiles |  |  |  |  |  |
+| Group | Prediction | *r* at 110 km | *r* at 880 km | Moran's I: before → after | Slope significant after correction? | *r* for species |
+|----|----|----|----|----|----|----|
+| Amphibians |  |  |  |  |  |  |
+| Birds |  |  |  |  |  |  |
+| Mammals |  |  |  |  |  |  |
+| Squamates |  |  |  |  |  |  |
 
 **Discussion**
 
 1.  Bergmann's rule was described for warm-blooded animals. Do birds
-    and mammals differ from amphibians and reptiles? What could
+    and mammals differ from amphibians and squamates? What could
     explain it?
 2.  Which choice changed the answer most: the group, the grid size,
     the model, or comparing species instead of places?
@@ -309,14 +358,16 @@ Each group reports its results in the shared table:
 
 ## Take it home
 
--   **Data for the exercise:** [grid_summary.csv](data/grid_summary.csv),
+-   **Data for the exercise:**
+    [grid_summary.csv](data/grid_summary.csv),
     [species_traits.csv](data/species_traits.csv),
-    [local_assemblages.csv](data/local_assemblages.csv)
+    [local_assemblages.csv](data/local_assemblages.csv),
+    [land_cells.csv](data/land_cells.csv)
 -   **Helper functions:** [session3_helpers.R](session3_helpers.R).
-    Put it in the same folder as a `data` folder containing the three
+    Put it in the same folder as a `data` folder containing the four
     files, then run `source("session3_helpers.R")` in RStudio.
 -   **How the data were made:** [prepare_data.R](prepare_data.R)
-    builds the three files from the original database.
+    builds the four files from the original database.
 
 **Data source.** All data come from the TetrapodTraits database,
 shared under a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
@@ -328,6 +379,8 @@ licence:
     [doi:10.1371/journal.pbio.3002658](https://doi.org/10.1371/journal.pbio.3002658)
 
 Body masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg).
-Marine-only species, humans and domestic species are excluded.
-Only grid cells that are mostly land, with at least five species,
-are used, and Antarctica is left out.
+Squamates are lizards and snakes only; turtles, crocodilians and the
+tuatara are not included. Marine-only species, humans and domestic
+species are excluded. Only grid cells that are mostly land, with at
+least five species, are used, and Antarctica is left out of the
+analysis.

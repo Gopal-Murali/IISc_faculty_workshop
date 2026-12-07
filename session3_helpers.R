@@ -2,16 +2,16 @@
 # Session 3 helper functions
 # These run behind the scenes on the Session 3 page. You can also run
 # them in RStudio: put this file next to the "data" folder and source it.
-# Uses base R only, plus spdep for spatial autocorrelation.
+# Uses base R, plus hexbin, spdep and spatialreg for some steps.
 # =====================================================================
 
 grid_data    <- read.csv("data/grid_summary.csv")
 species_data <- read.csv("data/species_traits.csv")
-species_data$marine_only[is.na(species_data$marine_only)] <- 0
 local_data   <- read.csv("data/local_assemblages.csv")
+land_data    <- read.csv("data/land_cells.csv")
 
-# Only use grid cells with at least 5 species, so averages are stable,
-# and leave out Antarctica, which has only a handful of seabirds
+# Only use grid cells with at least 5 species, so medians are stable,
+# and leave Antarctica out of the analysis (it is still drawn in grey)
 grid_data <- grid_data[grid_data$n_species >= 5 & grid_data$lat > -60, ]
 
 pick <- function(group, grain) {
@@ -20,16 +20,32 @@ pick <- function(group, grain) {
   d
 }
 
+# Install a package if needed, in the browser (webR) or in RStudio
+need <- function(pkg) {
+  if (!requireNamespace(pkg, quietly = TRUE)) {
+    if (requireNamespace("webr", quietly = TRUE)) webr::install(pkg)
+    else install.packages(pkg)
+  }
+}
+
+# Show p-values as plain numbers
+format_p <- function(p) {
+  ifelse(p < 0.0001, "< 0.0001", format(round(p, 4), nsmall = 4,
+                                        scientific = FALSE))
+}
+
 # ---- Colours ---------------------------------------------------------
-# Maps: blue (low) through cream to red (high), in 9 classes
-map_palette <- colorRampPalette(c("#3288BD", "#66C2A5", "#ABDDA4", "#E6F598",
-                                  "#FFFFBF", "#FEE08B", "#FDAE61", "#F46D43",
-                                  "#D53E4F"))
+# Maps: blue (low) through cream to red (high)
+map_palette <- colorRampPalette(c("#4575B4", "#74ADD1", "#ABD9E9", "#E0F3F8",
+                                  "#FFFFBF", "#FEE090", "#FDAE61", "#F46D43",
+                                  "#D73027"))
 # Residuals: purple (negative) through beige (zero) to green (positive)
 resid_palette <- colorRampPalette(c("#40004B", "#762A83", "#9970AB", "#C2A5CF",
                                     "#EEDFC6", "#A6DBA0", "#5AAE61", "#1B7837",
                                     "#00441B"))
-land_grey <- "#CCCCCC"
+land_grey  <- "#9E9E9E"
+world_grey <- "#D0D0D0"
+local_blue <- "#2166AC"
 
 # ---- Warm-up: body-size distribution, world versus one place ---------
 plot_distribution <- function(group, place) {
@@ -37,110 +53,133 @@ plot_distribution <- function(group, place) {
                                  species_data$marine_only == 0]
   here  <- local_data$log_mass[local_data$group == group &
                                local_data$place == place]
-  breaks <- seq(floor(min(world)), ceiling(max(world)), by = 0.25)
-  op <- par(mfrow = c(1, 2), mar = c(4.5, 4.5, 3, 1))
-  hist(world, breaks = breaks, col = "grey70", border = "white",
-       main = paste("World:", length(world), "species"),
-       xlab = "Body mass (log10 grams)", ylab = "Number of species")
-  hist(here, breaks = breaks, col = "#3288BD", border = "white",
-       main = paste0(place, ": ", length(here), " species"),
-       xlab = "Body mass (log10 grams)", ylab = "Number of species")
+  if (length(here) < 15) {
+    singular <- c(Amphibians = "amphibian", Birds = "bird", Mammals = "mammal",
+                  Squamates = "squamate")[group]
+    message("Only ", length(here), " ", singular, " species in ", place,
+            ": too few to show a distribution.\n",
+            "That is itself a pattern! Try a place closer to the equator.")
+    return(invisible(NULL))
+  }
+  breaks <- seq(floor(min(world)), ceiling(max(world)), by = 0.5)
+  w <- hist(world, breaks = breaks, plot = FALSE)
+  h <- hist(here,  breaks = breaks, plot = FALSE)
+  w_pct <- 100 * w$counts / sum(w$counts)
+  h_pct <- 100 * h$counts / sum(h$counts)
+
+  op <- par(mar = c(4.5, 4.5, 4, 1))
+  plot(NA, xlim = range(breaks), ylim = c(0, max(w_pct, h_pct) * 1.1),
+       xlab = "Body mass (log10 grams)", ylab = "Percentage of species",
+       main = paste0(group, ": the world versus ", place), cex.main = 1)
+  rect(breaks[-length(breaks)], 0, breaks[-1], w_pct,
+       col = world_grey, border = "white")
+  rect(breaks[-length(breaks)], 0, breaks[-1], h_pct,
+       col = NA, border = local_blue, lwd = 2.5)
+  legend("topright", bty = "n",
+         fill = c(world_grey, NA), border = c("white", local_blue),
+         legend = c(paste0("World (", length(world), " species)"),
+                    paste0(place, " (", length(here), " species)")))
   par(op)
 }
 
-# ---- Map of average body size per grid cell -------------------------
+# ---- Maps -------------------------------------------------------------
 # The grid is equal-area (Behrmann projection), so we draw it in that
 # projection: every cell has the same area on the map.
-behrmann_x <- function(lon) 6378.137 * lon * pi / 180 * cos(pi / 6)
 behrmann_y <- function(lat) 6378.137 * sin(lat * pi / 180) / cos(pi / 6)
 
 draw_cells <- function(d, values, grain, title, legend_title,
-                       diverging = FALSE, n_classes = 9) {
+                       type = c("continuous", "diverging", "fixed"),
+                       limits = NULL, labels = NULL) {
+  type <- match.arg(type)
   k <- grain / 110
-  # Class breaks: equal numbers of cells per colour, or symmetric around 0
-  if (diverging) {
-    # Cap the scale at the 98th percentile so a few extreme cells
-    # don't wash out the rest of the map
-    lim <- quantile(abs(values), 0.98)
-    values <- pmax(pmin(values, lim), -lim)
-    breaks <- seq(-lim, lim, length.out = n_classes + 1)
-    cols <- resid_palette(n_classes)
-  } else {
-    breaks <- unique(quantile(values, probs = seq(0, 1, length.out = n_classes + 1)))
-    cols <- map_palette(length(breaks) - 1)
-  }
-  fill <- cols[cut(values, breaks, include.lowest = TRUE, labels = FALSE)]
 
-  # Build the map as an image: one pixel per grid cell (or block of cells).
-  # Drawing it as an image avoids thin gaps between neighbouring cells.
+  # Colour scale. Continuous: capped at the 2nd and 98th percentiles, so
+  # a few extreme cells don't stretch it. Diverging: symmetric around 0.
+  # Fixed: given limits, the same for every group.
+  if (type == "diverging") {
+    lim <- quantile(abs(values), 0.98)
+    limits <- c(-lim, lim)
+    cols <- resid_palette(100)
+  } else {
+    if (type == "continuous") limits <- quantile(values, c(0.02, 0.98))
+    cols <- map_palette(100)
+  }
+  v <- pmin(pmax(values, limits[1]), limits[2])
+  fill <- cols[pmax(1, ceiling(100 * (v - limits[1]) / diff(limits)))]
+
+  # Build the map as an image: one pixel per grid cell (or block of
+  # cells). This avoids thin gaps between neighbouring cells.
   n_col <- ceiling(360 / k); n_row <- ceiling(113 / k)
-  img <- matrix(NA_character_, nrow = n_row, ncol = n_col)
+  img <- matrix("white", nrow = n_row, ncol = n_col)
   place <- function(blocks, colours) {
     rc <- do.call(rbind, strsplit(blocks, " "))
     img[cbind(as.integer(rc[, 2]) + 1, as.integer(rc[, 1]) + 1)] <<- colours
   }
-  land <- unique(grid_data$block[grid_data$grain_km == grain])
-  place(setdiff(land, d$block), land_grey)
+  place(land_data$block[land_data$grain_km == grain], land_grey)
   place(d$block, fill)
-  img[is.na(img)] <- "white"
 
   op <- par(no.readonly = TRUE)
-  layout(matrix(1:2), heights = c(5, 1))
+  layout(matrix(1:2), heights = c(5, 1.1))
   par(mar = c(0.5, 3, 3, 0.5))
   x_lim <- c(-17367.53, 17367.53)                 # map extent in km
   y_top <- 7265.75; y_bottom <- y_top - n_row * k * 128.13
-  plot(NA, xlim = x_lim, ylim = c(-7213, y_top), asp = 1, axes = FALSE,
+  plot(NA, xlim = x_lim, ylim = c(y_bottom, y_top), asp = 1, axes = FALSE,
        xlab = "", ylab = "", main = title)
-  rasterImage(as.raster(img), x_lim[1], y_bottom, x_lim[1] + n_col * k * 96.486,
-              y_top, interpolate = FALSE)
+  rasterImage(as.raster(img), x_lim[1], y_bottom,
+              x_lim[1] + n_col * k * 96.486, y_top, interpolate = FALSE)
   axis(2, at = behrmann_y(c(-60, -30, 0, 30, 60)),
        labels = c("60S", "30S", "0", "30N", "60N"), las = 1, cex.axis = 0.8)
   box()
 
   # Colour bar
-  par(mar = c(2.5, 12, 1.5, 12))
-  nb <- length(cols)
-  plot(NA, xlim = c(0, nb), ylim = c(0, 1), axes = FALSE, xlab = "", ylab = "",
-       main = legend_title, cex.main = 0.9, font.main = 1)
-  rect(0:(nb - 1), 0, 1:nb, 1, col = cols, border = NA)
-  axis(1, at = 0:nb, labels = round(breaks, 2), tick = FALSE,
-       cex.axis = 0.75, line = -0.8)
+  par(mar = c(2.5, 6, 1.8, 6))
+  plot(NA, xlim = limits, ylim = c(0, 1), axes = FALSE, xlab = "", ylab = "",
+       main = legend_title, cex.main = 0.9, font.main = 1, xaxs = "i")
+  edges <- seq(limits[1], limits[2], length.out = 101)
+  rect(edges[-101], 0, edges[-1], 1, col = cols, border = NA)
+  ticks <- if (is.null(labels)) pretty(limits, n = 5) else labels$at
+  ticks <- ticks[ticks >= limits[1] & ticks <= limits[2]]
+  tick_labels <- if (is.null(labels)) ticks else labels$text[labels$at %in% ticks]
+  axis(1, at = ticks, labels = tick_labels, cex.axis = 0.8, line = -0.5,
+       lwd = 0, lwd.ticks = 1)
   par(op)
 }
 
-plot_map <- function(group, grain, variable = "mean_log_mass",
+plot_map <- function(group, grain, variable = "median_log_mass",
                      title = NULL) {
   d <- pick(group, grain)
-  if (is.null(title)) {
-    title <- paste0(group, ": average body mass per ", grain, " km cell")
+  if (variable == "prop_estimated") {
+    if (is.null(title)) title <- paste0(group, ": share of body masses estimated")
+    draw_cells(d, d$prop_estimated, grain, title,
+               "Share of species with estimated body mass",
+               type = "fixed", limits = c(0, 1),
+               labels = list(at = c(0, 0.25, 0.5, 0.75, 1),
+                             text = c("0%", "25%", "50%", "75%", "100%")))
+  } else {
+    if (is.null(title)) {
+      title <- paste0(group, ": median body mass per ", grain, " km cell")
+    }
+    draw_cells(d, d[[variable]], grain, title, "Median body mass (log10 grams)")
   }
-  legend_title <- if (variable == "mean_log_mass") {
-    "Average body mass (log10 grams)"
-  } else if (variable == "prop_estimated") {
-    "Share of body masses estimated"
-  } else variable
-  draw_cells(d, d[[variable]], grain, title, legend_title)
 }
 
 # ---- Bergmann's rule at the grid level ------------------------------
 test_bergmann <- function(group, grain, show_plot = TRUE) {
   d <- pick(group, grain)
-  r <- cor(d$abs_lat, d$mean_log_mass)
+  r <- cor(d$abs_lat, d$median_log_mass)
   if (show_plot) {
     # With thousands of cells, points pile on top of each other. A hexbin
     # plot counts how many cells fall in each hexagon instead.
-    if (!requireNamespace("hexbin", quietly = TRUE)) {
-      if (requireNamespace("webr", quietly = TRUE)) webr::install("hexbin")
-      else install.packages("hexbin")
-    }
-    h <- hexbin::hexbin(d$abs_lat, d$mean_log_mass, xbins = 40,
+    need("hexbin")
+    h <- hexbin::hexbin(d$abs_lat, d$median_log_mass, xbins = 40,
                         xlab = "Distance from the equator (degrees latitude)",
-                        ylab = "Average body mass (log10 grams)")
+                        ylab = "Median body mass (log10 grams)")
     p <- hexbin::plot(h, colramp = function(n) hcl.colors(n, "YlGnBu", rev = TRUE),
-                      main = paste0(group, ", ", grain, " km cells:  r = ", round(r, 2)),
+                      main = paste0(group, ", ", grain, " km cells:  r = ",
+                                    round(r, 2)),
                       legend = 1)
-    hexbin::hexVP.abline(p$plot.vp, lm(mean_log_mass ~ abs_lat, data = d),
-                         col = "#D53E4F", lwd = 2)
+    hexbin::hexVP.abline(p$plot.vp, lm(median_log_mass ~ abs_lat, data = d),
+                         col = "#D73027", lwd = 2)
   }
   invisible(r)
 }
@@ -153,12 +192,77 @@ compare_grains <- function(group) {
     cells    = sapply(grains, function(g) nrow(pick(group, g))),
     r        = sapply(grains, function(g) round(test_bergmann(group, g, FALSE), 2))
   )
-  plot(out$grain_km, out$r, type = "b", pch = 16, log = "x",
-       xlab = "Grid cell size (km)", ylab = "Correlation (r)",
-       main = paste(group, ": does grain change the answer?"),
-       ylim = c(min(0, out$r) - 0.05, 1))
+  op <- par(mar = c(4.5, 4.5, 3, 1))
+  plot(out$grain_km, out$r, type = "b", pch = 16, log = "x", col = local_blue,
+       lwd = 2, xaxt = "n", xlab = "Grid cell size (km)",
+       ylab = "Correlation (r)", ylim = c(min(0, out$r) - 0.05, 1),
+       main = paste0(group, ": does grain change the answer?"))
+  axis(1, at = grains)
   abline(h = 0, lty = 2, col = "grey50")
+  par(op)
   out
+}
+
+# ---- Spatial autocorrelation -----------------------------------------
+# Neighbours: each cell is linked to its 8 nearest cells. Links are made
+# two-way, which the spatial model needs. Island groups that are not
+# linked to the mainland form separate "sub-graphs"; this is expected.
+neighbour_weights <- function(d, neighbours = 8) {
+  need("spdep")
+  nb <- spdep::knn2nb(spdep::knearneigh(cbind(d$lon, d$lat), k = neighbours,
+                                        longlat = TRUE))
+  suppressWarnings(spdep::nb2listw(spdep::make.sym.nb(nb), style = "W"))
+}
+
+check_autocorrelation <- function(group, grain = 220) {
+  if (grain == 110) message("110 km has many cells: this may take a minute.")
+  d <- pick(group, grain)
+  model <- lm(median_log_mass ~ abs_lat, data = d)
+  lw <- neighbour_weights(d)
+  test <- suppressWarnings(spdep::moran.test(residuals(model), lw))
+  draw_cells(d, residuals(model), grain,
+             paste0(group, ": what latitude doesn't explain (", grain, " km)"),
+             "Residual (log10 grams): purple = smaller than predicted, green = larger",
+             type = "diverging")
+  data.frame(grain_km = grain, cells = nrow(d),
+             morans_I = round(unname(test$estimate[1]), 2),
+             p_value  = format_p(test$p.value))
+}
+
+# Optional: how does autocorrelation change with grid size?
+compare_autocorrelation <- function(group, grains = c(220, 440, 880)) {
+  do.call(rbind, lapply(grains, function(g) {
+    d <- pick(group, g)
+    model <- lm(median_log_mass ~ abs_lat, data = d)
+    test <- suppressWarnings(spdep::moran.test(residuals(model),
+                                               neighbour_weights(d)))
+    data.frame(grain_km = g, cells = nrow(d),
+               morans_I = round(unname(test$estimate[1]), 2))
+  }))
+}
+
+# Compares an ordinary regression with a spatial error model, which
+# lets neighbouring cells share variation that latitude doesn't explain.
+account_autocorrelation <- function(group, grain = 220) {
+  if (grain == 110) message("110 km has many cells: this may take a minute.")
+  need("spatialreg")
+  d <- pick(group, grain)
+  lw <- neighbour_weights(d)
+  ordinary <- lm(median_log_mass ~ abs_lat, data = d)
+  spatial  <- suppressWarnings(spatialreg::errorsarlm(
+    median_log_mass ~ abs_lat, data = d, listw = lw, method = "Matrix"))
+  moran_of <- function(res) {
+    round(unname(suppressWarnings(spdep::moran.test(res, lw))$estimate[1]), 2)
+  }
+  data.frame(
+    model    = c("Ordinary regression", "Spatial error model"),
+    slope    = format(round(c(coef(ordinary)[2], coef(spatial)[3]), 4),
+                      scientific = FALSE),
+    p_value  = format_p(c(summary(ordinary)$coefficients[2, 4],
+                          summary(spatial)$Coef[2, 4])),
+    morans_I_in_residuals = c(moran_of(residuals(ordinary)),
+                              moran_of(residuals(spatial)))
+  )
 }
 
 # ---- Species level instead of grid level -----------------------------
@@ -166,62 +270,13 @@ test_species <- function(group) {
   d <- species_data[species_data$group == group &
                     species_data$marine_only == 0 & !is.na(species_data$temp_c), ]
   r <- cor(d$temp_c, d$log_mass)
+  op <- par(mar = c(4.5, 4.5, 3, 1))
   plot(d$temp_c, d$log_mass, pch = 16, cex = 0.4,
        col = adjustcolor("#F46D43", 0.3),
-       xlab = "Average temperature across the range (°C)",
+       xlab = "Average temperature across the range (degrees C)",
        ylab = "Body mass (log10 grams)",
        main = paste0(group, ", ", nrow(d), " species:  r = ", round(r, 2)))
-  abline(lm(log_mass ~ temp_c, data = d), col = "#D53E4F", lwd = 2)
+  abline(lm(log_mass ~ temp_c, data = d), col = "#D73027", lwd = 2)
+  par(op)
   invisible(r)
-}
-
-# ---- Spatial autocorrelation in the residuals ------------------------
-check_autocorrelation <- function(group, grain = 440, neighbours = 8) {
-  if (!requireNamespace("spdep", quietly = TRUE)) {
-    if (requireNamespace("webr", quietly = TRUE)) webr::install("spdep")
-    else install.packages("spdep")
-  }
-  library(spdep)
-  d <- pick(group, grain)
-  model <- lm(mean_log_mass ~ abs_lat, data = d)
-  coords <- cbind(d$lon, d$lat)
-  nb <- knn2nb(knearneigh(coords, k = neighbours, longlat = TRUE))
-  test <- moran.test(residuals(model), nb2listw(nb))
-  d$resid <- residuals(model)
-  draw_cells(d, d$resid, grain,
-             paste0("What latitude doesn't explain: Moran's I = ",
-                    round(test$estimate[1], 2)),
-             "Residual (log10 grams)", diverging = TRUE)
-  test
-}
-
-# ---- Accounting for spatial autocorrelation --------------------------
-# Compares an ordinary regression with a spatial error model, which
-# lets neighbouring cells share variation that latitude doesn't explain.
-account_autocorrelation <- function(group, grain = 440, neighbours = 8) {
-  for (pkg in c("spdep", "spatialreg")) {
-    if (!requireNamespace(pkg, quietly = TRUE)) {
-      if (requireNamespace("webr", quietly = TRUE)) webr::install(pkg)
-      else install.packages(pkg)
-    }
-  }
-  d <- pick(group, grain)
-  lw <- spdep::nb2listw(spdep::knn2nb(
-    spdep::knearneigh(cbind(d$lon, d$lat), k = neighbours, longlat = TRUE)))
-
-  ordinary <- lm(mean_log_mass ~ abs_lat, data = d)
-  spatial  <- spatialreg::errorsarlm(mean_log_mass ~ abs_lat, data = d,
-                                     listw = lw)
-
-  out <- data.frame(
-    model      = c("Ordinary regression", "Spatial error model"),
-    slope      = round(c(coef(ordinary)[2], coef(spatial)[3]), 4),
-    p_value    = signif(c(summary(ordinary)$coefficients[2, 4],
-                          summary(spatial)$Coef[2, 4]), 2),
-    morans_I_in_residuals = round(c(
-      spdep::moran.test(residuals(ordinary), lw)$estimate[1],
-      spdep::moran.test(residuals(spatial),  lw)$estimate[1]), 2)
-  )
-  rownames(out) <- NULL
-  out
 }

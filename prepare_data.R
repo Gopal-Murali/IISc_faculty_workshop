@@ -3,14 +3,16 @@
 # Macroecology, Macroevolution and Conservation workshop, CES, IISc
 #
 # Input files (from the TetrapodTraits database, Moura et al. 2024,
-# PLOS Biology, doi:10.1371/journal.pbio.3002658):
+# PLOS Biology, doi:10.1371/journal.pbio.3002658, CC BY 4.0):
 #   - TetrapodTraits_1.0.0.csv   species traits
 #   - Tetrapod_360.csv           species present in each 110 km grid cell
 #   - gridcells_110km.dbf        grid cell attributes (from GridCellShapefile.zip)
 #
 # Output files (small enough to load in the browser with webR):
-#   - species_traits.csv   one row per species
-#   - grid_summary.csv     one row per grid cell, class and grid size
+#   - species_traits.csv      one row per species
+#   - grid_summary.csv        one row per grid cell, group and grid size
+#   - land_cells.csv          all land cells at each grid size (for maps)
+#   - local_assemblages.csv   species lists for 16 places (warm-up)
 #
 # Run this once in RStudio before the workshop. It needs the data.table
 # package; the foreign package comes with R.
@@ -39,13 +41,24 @@ traits <- fread(traits_file, select = c(
 # their names use an underscore instead of a space (e.g. Homo_sapiens).
 traits <- traits[!grepl("_", Scientific.Name)]
 
-# Readable class names
-class_names <- c(Amphibia = "Amphibians", Aves = "Birds",
-                 Mammalia = "Mammals", Reptilia = "Reptiles")
-traits[, Group := class_names[Class]]
+# Four groups: amphibians, birds, mammals and squamates (lizards and
+# snakes). Turtles, crocodilians and the tuatara are left out, so that
+# squamate results can be compared with the literature.
+traits[, Group := fcase(
+  Class == "Amphibia", "Amphibians",
+  Class == "Aves",     "Birds",
+  Class == "Mammalia", "Mammals",
+  Class == "Reptilia" & Order == "Squamata", "Squamates",
+  default = NA_character_
+)]
+traits <- traits[!is.na(Group)]
 
 # Body mass is highly skewed, so we work with log10(mass)
 traits[, log_mass := log10(BodyMass_g)]
+
+# Species that live only in the sea (whales, seals, sea snakes...)
+traits[, marine_only := as.integer(EcoMar %in% 1 & EcoTer %in% 0 &
+                                   EcoFresh %in% 0)]
 
 species_out <- traits[, .(
   species        = Scientific.Name,
@@ -54,14 +67,14 @@ species_out <- traits[, .(
   family         = Family,
   body_mass_g    = signif(BodyMass_g, 4),
   log_mass       = round(log_mass, 3),
-  mass_estimated = ImputedMass,          # 1 = estimated, 0 = measured
+  mass_estimated = ImputedMass,                 # 1 = estimated, 0 = measured
   # AnnuMeanTemp is stored as degrees C x 10 (WorldClim convention)
   temp_c         = round(AnnuMeanTemp / 10, 2), # mean temperature across range
   range_cells    = RangeSize,   # range size as number of 110 km grid cells
   range_lat      = round(Latitude, 2),
   range_lon      = round(Longitude, 2),
   iucn_status    = AssessedStatus,
-  marine_only    = as.integer(EcoMar == 1 & EcoTer == 0 & EcoFresh == 0)
+  marine_only
 )]
 fwrite(species_out, file.path(out_dir, "species_traits.csv"))
 
@@ -89,12 +102,9 @@ if (file.exists(occ_rds)) {
 }
 occ <- as.data.table(occ)
 occ[, Scientific.Name := as.character(Scientific.Name)]
-occ <- merge(occ, traits[, .(Scientific.Name, Group, log_mass, ImputedMass,
-                             EcoTer, EcoFresh, EcoMar)],
+occ <- merge(occ, traits[marine_only == 0,
+                         .(Scientific.Name, Group, log_mass, ImputedMass)],
              by = "Scientific.Name")
-
-# Leave out marine-only species (whales, seals, sea snakes, sea turtles...)
-occ <- occ[!(EcoMar == 1 & EcoTer == 0 & EcoFresh == 0)]
 occ <- merge(occ, grid[, .(Cell_Id110, col, row)], by = "Cell_Id110")
 
 # ---- 5. Summarise at four grid sizes ---------------------------------
@@ -108,9 +118,10 @@ summarise_grain <- function(k) {
   # A species counts once per block, even if it occurs in several cells
   sp <- unique(occ[, .(Group, block, Scientific.Name, log_mass, ImputedMass)])
 
+  # We use the median, so a few very large species don't dominate a cell
   assemblages <- sp[, .(
     n_species       = .N,
-    mean_log_mass   = round(mean(log_mass), 3),
+    median_log_mass = round(median(log_mass), 3),
     prop_estimated  = round(mean(ImputedMass), 3)
   ), by = .(Group, block)]
 
@@ -121,27 +132,39 @@ summarise_grain <- function(k) {
     realm      = most_common(WWF_Realm)
   ), by = block]
 
-  out <- merge(assemblages, blocks, by = "block")
-  out[, grain_km := 110 * k]
-  out
+  list(
+    summary = merge(assemblages, blocks, by = "block")[, grain_km := 110 * k],
+    land    = blocks[prop_land >= 0.5, .(block, lat)][, grain_km := 110 * k]
+  )
 }
 
-grid_summary <- rbindlist(lapply(c(1, 2, 4, 8), summarise_grain))
+results <- lapply(c(1, 2, 4, 8), summarise_grain)
 
 # Keep blocks that are mostly land
-grid_summary <- grid_summary[prop_land >= 0.5]
+grid_summary <- rbindlist(lapply(results, `[[`, "summary"))[prop_land >= 0.5]
 setnames(grid_summary, "Group", "group")
 setcolorder(grid_summary, c("grain_km", "group", "block", "lat", "lon",
                             "realm", "prop_land", "n_species",
-                            "mean_log_mass", "prop_estimated"))
+                            "median_log_mass", "prop_estimated"))
 fwrite(grid_summary, file.path(out_dir, "grid_summary.csv"))
 
-# ---- 6. Local species lists for a few places --------------------------
+# All land blocks, including those with no species (e.g. Antarctica),
+# so maps can show them in grey
+land_cells <- rbindlist(lapply(results, `[[`, "land"))
+fwrite(land_cells[, .(grain_km, block)], file.path(out_dir, "land_cells.csv"))
+
+# ---- 6. Local species lists for 16 places -----------------------------
 # Used in the warm-up to compare one 110 km cell with the whole world.
 places <- data.table(
-  place = c("Bengaluru", "Manaus (Amazon)", "London"),
-  lat   = c(12.97, -3.12, 51.51),
-  lon   = c(77.59, -60.02, -0.13)
+  place = c("Fairbanks, Alaska", "Yakutsk, Siberia", "Moscow", "London",
+            "Minneapolis, USA", "Leh, Ladakh", "Delhi", "Miami, USA",
+            "Bengaluru", "Kuching, Borneo", "Nairobi", "Manaus (Amazon)",
+            "Alice Springs, Australia", "Sydney", "Cape Town",
+            "Buenos Aires"),
+  lat = c(64.84, 62.03, 55.76, 51.51, 44.98, 34.15, 28.61, 25.76,
+          12.97, 1.55, -1.29, -3.12, -23.70, -33.87, -33.92, -34.60),
+  lon = c(-147.72, 129.73, 37.62, -0.13, -93.27, 77.58, 77.21, -80.19,
+          77.59, 110.36, 36.82, -60.02, 133.88, 151.21, 18.42, -58.38)
 )
 nearest_cell <- function(la, lo) {
   grid[which.min((Lat - la)^2 + (Long - lo)^2), Cell_Id110]
@@ -156,11 +179,15 @@ local <- local[, .(place, group = Group, species = Scientific.Name,
 fwrite(local, file.path(out_dir, "local_assemblages.csv"))
 
 # ---- 7. Quick check --------------------------------------------------
-check <- grid_summary[n_species >= 5,
+check <- grid_summary[n_species >= 5 & lat > -60,
                       .(cells = .N,
-                        r_abs_lat = round(cor(abs(lat), mean_log_mass), 2)),
+                        r_abs_lat = round(cor(abs(lat), median_log_mass), 2)),
                       by = .(grain_km, group)]
 print(check[order(group, grain_km)])
 
+cat("\nSpecies per place and group:\n")
+print(dcast(local[, .N, by = .(place, group)], place ~ group,
+            value.var = "N", fill = 0))
+
 cat("\nFile sizes (MB):\n")
-print(round(file.size(list.files(out_dir, full.names = TRUE)) / 1e6, 2))
+print(round(sapply(list.files(out_dir, full.names = TRUE), file.size) / 1e6, 2))
