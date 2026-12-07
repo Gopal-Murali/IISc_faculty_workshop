@@ -136,7 +136,26 @@ setcolorder(grid_summary, c("grain_km", "group", "block", "lat", "lon",
                             "mean_log_mass", "prop_estimated"))
 fwrite(grid_summary, file.path(out_dir, "grid_summary.csv"))
 
-# ---- 6. Quick check --------------------------------------------------
+# ---- 6. Local species lists for a few places --------------------------
+# Used in the warm-up to compare one 110 km cell with the whole world.
+places <- data.table(
+  place = c("Bengaluru", "Manaus (Amazon)", "London"),
+  lat   = c(12.97, -3.12, 51.51),
+  lon   = c(77.59, -60.02, -0.13)
+)
+nearest_cell <- function(la, lo) {
+  grid[which.min((Lat - la)^2 + (Long - lo)^2), Cell_Id110]
+}
+places[, Cell_Id110 := mapply(nearest_cell, lat, lon)]
+
+local <- merge(occ[Cell_Id110 %in% places$Cell_Id110,
+                   .(Cell_Id110, Scientific.Name, Group, log_mass)],
+               places[, .(Cell_Id110, place)], by = "Cell_Id110")
+local <- local[, .(place, group = Group, species = Scientific.Name,
+                   log_mass = round(log_mass, 3))]
+fwrite(local, file.path(out_dir, "local_assemblages.csv"))
+
+# ---- 7. Quick check --------------------------------------------------
 check <- grid_summary[n_species >= 5,
                       .(cells = .N,
                         r_abs_lat = round(cor(abs(lat), mean_log_mass), 2)),

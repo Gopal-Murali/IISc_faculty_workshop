@@ -4,80 +4,330 @@ subtitle: "14:00–16:00 · Exercises in the browser"
 engine: knitr
 filters:
   - webr
+webr:
+  channel-type: "post-message"
 ---
 
 ## Overview
 
-In this session you will follow the full workflow of a macroecological study, using data that have already been collected by others: where species occur, what their traits are, and what the environment is like. You will put these on a grid, map a trait, and test whether it is related to climate.
+Do larger animals live in colder places? This is **Bergmann's
+rule**, one of the oldest patterns in ecology. In this session you
+will test it for the world's amphibians, birds, mammals or reptiles,
+using a published database of more than 33,000 species.
 
-All code runs in your browser. Click **Run Code** on each cell, and wait for the first cell to finish loading before moving on.
+You won't need to write code. At each step you make a scientific
+choice, such as which animals, which grid size or which model, run
+it, and see what changes.
 
 ::: callout-note
 ## Key idea
 
-The answer you get can depend on how you set up the analysis: the size of the grid, how you handle neighbouring cells, and where the data came from.
+The answer to a macroecological question can depend on how you ask
+it: which group, which scale, and how you deal with the fact that
+nearby places, and related species, are not independent.
 :::
 
-## The workflow
+## Learning goals
 
-1.  **Predict.** Write down what you expect before running anything.
-2.  **Distribution data.** Load where each species has been recorded.
-3.  **Trait data.** Join a trait, such as body mass, to each species.
-4.  **Grid.** Summarise species and traits per grid cell.
-5.  **Environment.** Join climate values to each cell.
-6.  **Correlate.** Test the relationship between the trait and climate.
-7.  **Check.** Repeat at a second grid size, test for spatial autocorrelation, and map how well each cell was sampled.
+By the end of this session, you will be able to:
 
-## Step 0: Test that R runs in your browser
+-   Describe the workflow of a macroecological study, from species
+    ranges to a tested pattern
+-   Explain how grid size can change a result
+-   Detect spatial autocorrelation and account for it in a model
+-   Recognise data gaps in a real dataset
 
-```{webr-r}
-1 + 1
-```
-
-If you see `2`, you are ready.
-
-## Step 1: Your prediction
+## How this page works
 
 ::: callout-tip
-## Write it down
+## Three ways to use this page
 
-Before looking at the data, write one sentence: what do you expect the relationship between body size and temperature to be, and why?
+-   **Explore:** click **Run Code** on each box. Change the words or
+    numbers in quotes where the box says so, and run again.
+-   **Look inside:** every box calls a short function. To see how it
+    works, open the [helper functions](session3_helpers.R).
+-   **Take it home:** download the [data and code](#take-it-home) to
+    run everything in RStudio.
 :::
 
-## Steps 2–7
+The first box takes a little while to load, because R is starting in
+your browser. After that, most boxes run in a few seconds.
 
-*Exercise code and data will be added here.*
+## Step 0: Check that R is running (2 min)
 
-## Methods in focus
+```{webr-r}
+#| context: setup
+# Download the data and helper functions into the browser, then load them
+base_url <- "https://gopal-murali.github.io/IISc_faculty_workshop/"
+dir.create("data", showWarnings = FALSE)
+files <- c("data/grid_summary.csv", "data/species_traits.csv",
+           "data/local_assemblages.csv", "session3_helpers.R")
+for (f in files) download.file(paste0(base_url, f), f, quiet = TRUE)
+source("session3_helpers.R")
+```
 
--   **Using existing data.** Occurrence records, range maps, trait databases and climate layers are collected for other purposes. Each has gaps and biases.
--   **Gridding.** Choosing a cell size is choosing a grain. There is no single correct size.
--   **Spatial autocorrelation.** Neighbouring cells tend to be similar, so they are not independent data points. Ignoring this can make a relationship look stronger than it is. Moran's I measures how similar neighbouring values are.
--   **Sampling effort.** Some places have many more records than others. A map of record counts shows where results are least reliable.
+```{webr-r}
+nrow(species_data)
+```
 
-## Discussion
+If you see a number above 33,000, you're ready.
 
-1.  Did the result match your prediction?
-2.  Did the result change when you changed the grid size? Why?
-3.  Where on the map is the data weakest, and how might that affect the result?
-4.  Which part of this workflow could your students do in one class?
+## Why an equal-area grid? (5 min)
 
-## Teaching kit
+To compare places, every grid cell should cover the same area. A
+grid of 1° × 1° squares doesn't: lines of longitude get closer
+together towards the poles. Run this to see the area of a 1° × 1°
+cell at different latitudes.
 
-**Key terms**
+```{webr-r}
+latitude <- c(0, 15, 30, 45, 60, 75)
+data.frame(latitude, area_km2 = round(111.32^2 * cos(latitude * pi / 180)))
+```
 
-| Term | Meaning |
-|----|----|
-| Occurrence record | A record of a species at a place and time |
-| Trait | A measurable property of a species, such as body mass |
-| Spatial autocorrelation | The tendency for nearby places to have similar values |
-| Moran's I | A measure of spatial autocorrelation |
-| Sampling bias | Uneven effort in where data were collected |
+A cell at 60° covers about half the area of one at the equator, so
+it would hold fewer species just because it is smaller. The data
+here use an **equal-area grid** (the Behrmann projection), where
+every cell covers the same area, about 110 × 110 km at the equator.
+All maps on this page are drawn in that projection.
 
-**Offline activity (no computers)**
+## Step 1: Choose your animals and predict (8 min)
 
-Give groups a printed grid map with species records and a table of body masses. Each group calculates the average body mass for a few cells, then compares cells in the north and south of the map.
+Each group takes one class of animals. Type your group's choice
+between the quotes: `"Amphibians"`, `"Birds"`, `"Mammals"` or
+`"Reptiles"`.
 
-## Data sources
+```{webr-r}
+my_group <- "Birds"
+my_group
+```
 
-*Details of the datasets used will be added here.*
+::: callout-important
+## Before you go on: write down a prediction
+
+Will your animals be larger, on average, in colder places? Will the
+pattern be strong or weak? Write one sentence with your reasoning.
+:::
+
+## Step 2: Warm-up: one place versus the whole world (8 min)
+
+Brown and Maurer (1989) found that the body-size distribution of a
+whole continent looked different from that of a single community.
+Compare the world's species with those in one 110 km grid cell.
+Try `"Bengaluru"`, `"Manaus (Amazon)"` or `"London"`.
+
+```{webr-r}
+plot_distribution(my_group, place = "Bengaluru")
+```
+
+-   What is missing from the local community compared with the world?
+-   Does the shape change between places?
+
+## Step 3: Map body size (8 min)
+
+The data come from the range maps of every species, overlaid on the
+grid. For each cell, we take the average body mass of all species of
+your group that occur there. Grey cells have too few species of your
+group to calculate an average.
+
+```{webr-r}
+plot_map(my_group, grain = 110)
+```
+
+-   Where are the cells with the largest average body size?
+-   Does it look like a gradient from the equator to the poles?
+
+Each colour holds the same number of cells, so the map shows where a
+cell ranks relative to others, not how big the differences are.
+
+## Step 4: Test Bergmann's rule (8 min)
+
+Plot average body mass against distance from the equator. The
+correlation, *r*, runs from −1 to 1. Positive values mean larger
+animals further from the equator.
+
+With thousands of grid cells, points would pile on top of each
+other. This **hexbin plot** counts how many cells fall in each
+hexagon instead: darker hexagons hold more cells.
+
+```{webr-r}
+test_bergmann(my_group, grain = 110)
+```
+
+::: callout-tip
+## Record your result
+
+Write down *r* for your group. Did it match your prediction?
+:::
+
+## Step 5: Change the grid size (8 min)
+
+In Session 1 we saw that grain can change a pattern. Here the same
+data are summarised at 110, 220, 440 and 880 km.
+
+```{webr-r}
+compare_grains(my_group)
+```
+
+-   Does *r* get stronger or weaker with larger cells? Why might that
+    be?
+-   You can also map a coarser grid: change `110` to `440` in Step 3
+    and run it again.
+
+## Step 6: Are neighbouring cells independent? (8 min)
+
+A correlation assumes each data point is independent. But
+neighbouring grid cells share many of the same species, so they are
+similar for reasons that have nothing to do with latitude. This is
+**spatial autocorrelation**.
+
+The map shows what latitude does *not* explain (the residuals):
+green where animals are larger than latitude predicts, purple where
+they are smaller. **Moran's I** measures how similar neighbouring
+cells are: near 0 means no spatial pattern, near 1 means strong
+clustering. This step uses 440 km cells to keep it fast.
+
+```{webr-r}
+check_autocorrelation(my_group, grain = 440)
+```
+
+-   Are the residuals clustered on the map?
+-   What does this mean for how much we can trust the result from
+    Step 4?
+
+## Step 7: Account for spatial autocorrelation (8 min)
+
+A **spatial error model** runs the same regression but allows
+neighbouring cells to share variation that latitude doesn't explain.
+Compare it with the ordinary regression.
+
+```{webr-r}
+account_autocorrelation(my_group, grain = 440)
+```
+
+-   Does the slope change? Does the pattern survive?
+-   How much does the p-value change? What does that tell you about
+    the ordinary regression?
+-   Is there still spatial autocorrelation left in the residuals?
+
+This box may take a little longer the first time, as it installs a
+package.
+
+## Step 8: Where are the data weakest? (5 min)
+
+Not every body mass in the database was measured. Many were
+estimated from close relatives. This map shows the share of
+estimated values in each cell.
+
+```{webr-r}
+plot_map(my_group, grain = 110, variable = "prop_estimated",
+         title = "Share of body masses estimated, not measured")
+```
+
+-   Which regions rely most on estimated values?
+-   How could this affect the results? (We return to data gaps in
+    Session 4.)
+
+## Step 9: Compare species instead of places (7 min)
+
+So far we have compared **grid cells**. Now compare **species**
+directly: each point is one species, plotted by the average
+temperature across its range. Here, Bergmann's rule predicts a
+*negative* correlation: smaller species in warmer places.
+
+```{webr-r}
+test_species(my_group)
+```
+
+-   Is the pattern as clear as at the grid level?
+-   Why might comparing places and comparing species give different
+    answers? (Think back to the ecological fallacy in Session 2.)
+
+::: callout-note
+## To be continued in Session 4
+
+Species are not independent either: closely related species tend to
+have similar body sizes and live in similar places. In Session 4 we
+return to this comparison and account for shared ancestry using a
+phylogeny.
+:::
+
+::: {.callout-note collapse="true"}
+## If the code won't run: expected results
+
+These are the results for birds, except Step 5 (reptiles) and Step 8
+(amphibians).
+
+![Step 2: world versus Bengaluru](images/session3/step2_distribution.png)
+
+![Step 3: average body mass per cell](images/session3/step3_map.png)
+
+![Step 4: body mass against distance from the equator](images/session3/step4_bergmann.png)
+
+![Step 5: reptiles at four grid sizes](images/session3/step5_grains.png)
+
+![Step 6: residuals and Moran's I](images/session3/step6_moran.png)
+
+**Step 7 (birds, 440 km):** the ordinary regression gives a slope of
+0.0066 (p = 2 × 10⁻⁹⁴) and Moran's I in the residuals of 0.76. The
+spatial error model gives a slope of 0.0063 (p = 9 × 10⁻¹²) and
+Moran's I of 0.08.
+
+![Step 8: estimated body masses, amphibians](images/session3/step8_gaps.png)
+
+![Step 9: the species-level comparison](images/session3/step9_species.png)
+:::
+
+## Compare across groups (25 min)
+
+Each group reports its results in the shared table:
+
+| Group | Prediction | *r* at 110 km | *r* at 880 km | Moran's I: before → after | *r* for species |
+|----|----|----|----|----|----|
+| Amphibians |  |  |  |  |  |
+| Birds |  |  |  |  |  |
+| Mammals |  |  |  |  |  |
+| Reptiles |  |  |  |  |  |
+
+**Discussion**
+
+1.  Bergmann's rule was described for warm-blooded animals. Do birds
+    and mammals differ from amphibians and reptiles? What could
+    explain it?
+2.  Which choice changed the answer most: the group, the grid size,
+    the model, or comparing species instead of places?
+3.  Is Bergmann's rule a law, or a contingent rule (Session 2)?
+
+## Teaching with this exercise (10 min)
+
+-   **One class period:** use Steps 1, 3 and 4 with one group of
+    animals, and finish with the prediction discussion.
+-   **Two class periods:** add Steps 5 to 7, and have student groups
+    take different classes of animals.
+-   **Offline version:** print the map from Step 3 and the plot from
+    Step 4. Students describe the pattern, propose explanations, and
+    suggest what else they would need to test them.
+
+## Take it home
+
+-   **Data for the exercise:** [grid_summary.csv](data/grid_summary.csv),
+    [species_traits.csv](data/species_traits.csv),
+    [local_assemblages.csv](data/local_assemblages.csv)
+-   **Helper functions:** [session3_helpers.R](session3_helpers.R).
+    Put it in the same folder as a `data` folder containing the three
+    files, then run `source("session3_helpers.R")` in RStudio.
+-   **How the data were made:** [prepare_data.R](prepare_data.R)
+    builds the three files from the original database.
+
+**Data source.** All data come from the TetrapodTraits database,
+shared under a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+licence:
+
+-   Moura, M. R., et al. (2024). A phylogeny-informed
+    characterisation of global tetrapod traits addresses data gaps
+    and biases. *PLOS Biology*, 22, e3002658.
+    [doi:10.1371/journal.pbio.3002658](https://doi.org/10.1371/journal.pbio.3002658)
+
+Body masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg).
+Marine-only species, humans and domestic species are excluded.
+Only grid cells that are mostly land, with at least five species,
+are used, and Antarctica is left out.
