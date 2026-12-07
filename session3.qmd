@@ -142,14 +142,18 @@ mean by a few very large species. Dark grey shows land where your
 group has too few species to calculate a median.
 
 ```{webr-r}
+#| fig-width: 10
+#| fig-height: 5.5
 plot_map(my_group, grain = 110)
 ```
 
 -   Where are the cells with the largest median body size?
 -   Does it look like a gradient from the equator to the poles?
 
-The colour scale runs from the 2nd to the 98th percentile of cells,
-so a handful of extreme cells don't wash out the rest of the map.
+Cream marks the **median cell** for your group: blue cells have
+smaller animals than the typical cell, red cells larger. The scale
+stops at the 2nd and 98th percentiles, so a handful of extreme cells
+don't wash out the rest of the map.
 
 ## Step 4: Test Bergmann's rule (8 min)
 
@@ -199,16 +203,18 @@ cells are: near 0 means no spatial pattern, near 1 means strong
 clustering.
 
 ```{webr-r}
-check_autocorrelation(my_group, grain = 220)
+#| fig-width: 10
+#| fig-height: 5.5
+check_autocorrelation(my_group, grain = 110)
 ```
 
 -   Are the residuals clustered on the map?
 -   What does this mean for how much we can trust the result from
     Step 4?
 
-You can change `220` to `440` or `880`. You can also use `110`, but
-it has many cells and may take a minute or more: wait for the result
-before clicking again.
+This uses the same 110 km cells as Steps 3 and 4. It has many cells,
+so it may take 10–30 seconds: wait for the result before clicking
+again. You can also try `220`, `440` or `880`.
 
 ::: {.callout-tip collapse="true"}
 ## Extension: does autocorrelation change with grid size? (2 min)
@@ -238,6 +244,10 @@ account_autocorrelation(my_group, grain = 220)
     more? (For mammals at 440 km, the pattern is no longer
     significant once autocorrelation is accounted for.)
 
+This step uses 220 km cells because the spatial model is slower than
+Step 6. If your laptop is fast, try `110` too: it may take a minute
+or more.
+
 P-values smaller than 0.0001 are shown as "< 0.0001". This box may
 take a little longer the first time, as it installs a package.
 
@@ -257,6 +267,8 @@ estimated values in each cell, on the same 0–100% scale for every
 group.
 
 ```{webr-r}
+#| fig-width: 10
+#| fig-height: 5.5
 plot_map(my_group, grain = 110, variable = "prop_estimated")
 ```
 
@@ -309,9 +321,9 @@ Steps 2, 5 and 8.
 
 ![Step 5, for contrast: squamates show no pattern at 110 km](images/session3/step5_grains_squamates.png)
 
-![Step 6: birds, residuals at 220 km](images/session3/step6_moran.png)
+![Step 6: birds, residuals at 110 km](images/session3/step6_moran.png)
 
-**Step 6 (birds, 220 km):** Moran's I = 0.81, p < 0.0001.
+**Step 6 (birds, 110 km):** Moran's I = 0.90, p < 0.0001.
 
 **Step 7 (birds, 220 km):** the ordinary regression gives a slope of
 0.0070 (p < 0.0001) with Moran's I of 0.81 in the residuals. The
