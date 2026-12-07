@@ -5,126 +5,117 @@ subtitle: "16:30–18:30 · Lecture, discussion, Q&A and wrap-up"
 
 ## Overview
 
-The patterns from the morning have a history. The species in any
-region are the result of speciation, extinction and dispersal over
-millions of years. This session asks how evolutionary history shapes
-large-scale patterns, and how those patterns can guide
-conservation.
+The patterns from today have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.
 
-::: {.callout-note}
+::: callout-note
 ## Key idea
-Ecology explains how species are arranged today. Evolution explains
-which species exist to be arranged. Large-scale patterns need both.
+
+Ecology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both.
 :::
 
-## Lecture outline
+## Learning goals
 
-### Macroevolution: where patterns come from
+By the end of this session, you will be able to:
 
-- Only three processes add or remove species from a region:
-  **speciation**, **extinction** and **dispersal**.
-- **Shared ancestry.** Closely related species tend to be similar,
-  so they are not independent data points. This matters for any
-  comparison across species.
-- **Niche conservatism.** Lineages often stay in climates similar to
-  those of their ancestors, which can shape where they are found
-  today.
-- **Body size over evolutionary time.** Body size evolves within
-  lineages, and the distribution we see today reflects that
-  history.
+-   Explain how speciation, extinction and dispersal shape regional patterns
+-   Explain why related species are not independent data points
+-   Describe how large-scale patterns and data gaps inform conservation
 
-### Conservation: why patterns matter
+## Plan for the session
 
-- Species with small ranges and large bodies are often at higher
-  risk of extinction.
-- Range size is central to the IUCN Red List, which uses extent of
-  occurrence and area of occupancy (from Session 2) in its
-  criteria.
-- Large-scale data help decide where to focus protection, but the
-  data have gaps, especially for invertebrates and tropical regions.
+| Time        | Activity                                       |
+|-------------|------------------------------------------------|
+| 16:30–17:05 | Short lecture: macroevolution and conservation |
+| 17:05–17:40 | Discussion and teaching plans                  |
+| 17:40–18:30 | Wrap-up: open conversation and Q&A             |
+
+## Slides
+
+*Slides will be added here.*
+
+## Key ideas
+
+**Macroevolution: where patterns come from**
+
+-   **Three processes.** Only speciation, extinction and dispersal add or remove species from a region.
+-   **Niche conservatism.** Lineages tend to stay in climates similar to those of their ancestors, which shapes where they are found today.
+-   **Shared ancestry.** Closely related species tend to be similar, so they are not independent data points. This is the species-level version of what we saw with neighbouring grid cells in Session 3.
+
+**Conservation: why patterns matter**
+
+-   **Who is at risk.** Species with large bodies and small ranges tend to be at higher risk of extinction.
+-   **Range size and the Red List.** The size of a species' geographic range is one of the main criteria the IUCN Red List uses to assess threat.
+-   **Data gaps.** What we know is uneven across groups and regions, as the amphibian map in Session 3 (Step 8) showed.
 
 ## Methods in focus
 
-- **Phylogenies.** Evolutionary trees show how species are related
-  and give the timing of splits between lineages.
-- **Phylogenetic signal.** A measure of how much closely related
-  species resemble each other in a trait.
-- **Phylogenetic comparative methods.** Statistics, such as
-  phylogenetic regression, that take shared ancestry into account
-  when comparing species.
-- **Extinction risk models.** Relating species' threat status to
-  their traits, such as body size and range size.
-- **Knowledge shortfalls.** A framework for describing what we
-  don't know about species: their names, where they live, how
-  abundant they are, and more.
+-   **Phylogenies:** evolutionary trees showing how species are related and when lineages split.
+-   **Phylogenetic regression (PGLS):** does for species what the spatial model in Session 3 (Step 7) did for grid cells: it accounts for the fact that related species are not independent.
+-   **Knowledge shortfalls:** a framework for describing what we don't know about species, from their names and distributions to their traits and interactions (Hortal et al. 2015).
 
-::: {.callout-tip}
+::: callout-tip
 ## Teaching tip
-Show students a small tree of five species with their body sizes.
-Ask whether five data points are really five independent
-observations if three of the species are close relatives.
+
+Show students a small tree of five species with their body sizes. Ask whether five data points are really five independent observations if three of the species are close relatives.
 :::
 
-## Discussion
+## Discussion and teaching plans (35 min)
 
-1. Can a pattern like Bergmann's rule be explained by ecology alone,
-   or do we need evolutionary history?
-2. Why might large-bodied species be more vulnerable to extinction?
-3. Which gaps in data are largest for your region, and how do they
-   limit what we can say?
-4. How would you link these ideas to a conservation issue your
-   students care about?
+**Patterns and history**
 
-## Planning for your own teaching (about 30 minutes)
+1.  In Session 3 (Step 9), comparing species gave a much weaker pattern than comparing grid cells. How might shared ancestry help explain this?
+2.  Birds and mammals showed Bergmann's rule; squamates did not. Can ecology alone explain this, or do we need evolutionary history?
 
-In pairs, pick one topic from today and sketch how you would teach
-it in a single class:
+**Conservation**
 
-- What is the one idea students should leave with?
-- Which example or dataset would you use?
-- What would students do: discuss, draw, calculate or code?
-- How would you check they understood?
+3.  Why might large-bodied species be more vulnerable to extinction?
+4.  Which data gaps are largest for your region, and how do they limit conservation decisions?
 
-Share one plan with the group.
+**Your own teaching**
+
+In pairs, pick one topic from today and sketch how you would teach it in a single class:
+
+-   What is the one idea students should leave with?
+-   Which example or dataset would you use?
+-   What would students do: discuss, draw, calculate or code?
+-   How would you check they understood?
+
+## Wrap-up for the day
+
+Today we looked at:
+
+-   [Session 1](session1.qmd): what macroecology is, and why scale matters
+-   [Session 2](session2.qmd): how to move from patterns to processes, and the pitfalls on the way
+-   [Session 3](session3.qmd): testing Bergmann's rule with real data, from grid size to spatial autocorrelation
+-   Session 4: how evolutionary history and conservation connect to these patterns
+
+All slides, readings, data and code are on this site for you to reuse. The [Session 3 script](session3_exercise.R) runs the whole hands-on exercise in RStudio.
+
+*Feedback form link will be added here.*
 
 ## Teaching kit
 
 **Key terms**
 
 | Term | Meaning |
-|------|---------|
+|------------------------------------|------------------------------------|
 | Macroevolution | Evolution above the species level, over long timescales |
 | Phylogeny | A tree showing how species are related |
-| Phylogenetic signal | The degree to which related species resemble each other |
 | Niche conservatism | The tendency of lineages to keep similar ecological niches over time |
+| Phylogenetic non-independence | Related species resemble each other, so they are not independent data points |
 | Knowledge shortfall | A gap in what is known about species |
 
 **Offline activity (no computers)**
 
-Give groups a printed phylogeny of a familiar group with body sizes
-and threat status marked. Ask them to find whether threatened
-species cluster in particular parts of the tree.
-
-## Slides
-
-*Slides will be added here.*
+Give groups a printed phylogeny of a familiar group with body sizes and threat status marked. Ask them to find whether threatened species cluster in particular parts of the tree.
 
 ## Readings
 
-**Start here**
+**Core reading**
 
-- Santini, L., et al. (2021). The interface between macroecology
-  and conservation: existing links and untapped opportunities.
-  *Frontiers of Biogeography*, 13(4), e53025. Open access.
-  [doi:10.21425/F5FBG53025](https://doi.org/10.21425/F5FBG53025)
+-   Santini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. *Frontiers of Biogeography*, 13(4), e53025. Open access. [doi:10.21425/F5FBG53025](https://doi.org/10.21425/F5FBG53025)
 
-**Go deeper**
+**Further reading**
 
-- McGill, B. J., et al. (2019). Unifying macroecology and
-  macroevolution to answer fundamental questions about
-  biodiversity. *Global Ecology and Biogeography*, 28, 1925–1936.
-  [doi:10.1111/geb.13020](https://doi.org/10.1111/geb.13020)
-- Hortal, J., et al. (2015). Seven shortfalls that beset
-  large-scale knowledge of biodiversity. *Annual Review of Ecology,
-  Evolution, and Systematics*, 46, 523–549.
-  [doi:10.1146/annurev-ecolsys-112414-054400](https://doi.org/10.1146/annurev-ecolsys-112414-054400)
+-   McGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. *Global Ecology and Biogeography*, 28, 1925–1936. [doi:10.1111/geb.13020](https://doi.org/10.1111/geb.13020)
+-   Hortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. *Annual Review of Ecology, Evolution, and Systematics*, 46, 523–549. [doi:10.1146/annurev-ecolsys-112414-054400](https://doi.org/10.1146/annurev-ecolsys-112414-054400)
