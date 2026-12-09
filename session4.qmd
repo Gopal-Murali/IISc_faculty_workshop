@@ -5,7 +5,7 @@ subtitle: "16:30–18:30 · Lecture, discussion, Q&A and wrap-up"
 
 ## Overview
 
-The patterns from today have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.
+The patterns we see today were shaped over millions of years. The species in any region are the result of speciation, extinction and dispersal. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.
 
 ::: callout-note
 ## Key idea
