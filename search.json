@@ -1,255 +1,10 @@
 [
   {
-    "objectID": "session4.html",
-    "href": "session4.html",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "",
-    "text": "The patterns from today have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
-  },
-  {
-    "objectID": "session4.html#overview",
-    "href": "session4.html#overview",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "",
-    "text": "The patterns from today have a history. The species in any region are the result of speciation, extinction and dispersal over millions of years. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
-  },
-  {
-    "objectID": "session4.html#learning-goals",
-    "href": "session4.html#learning-goals",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Learning goals",
-    "text": "Learning goals\nBy the end of this session, you will be able to:\n\nExplain how speciation, extinction and dispersal shape regional patterns\nExplain why related species are not independent data points\nDescribe how large-scale patterns and data gaps inform conservation"
-  },
-  {
-    "objectID": "session4.html#plan-for-the-session",
-    "href": "session4.html#plan-for-the-session",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Plan for the session",
-    "text": "Plan for the session\n\n\n\nTime\nActivity\n\n\n\n\n16:30–17:05\nShort lecture: macroevolution and conservation\n\n\n17:05–17:40\nDiscussion and teaching plans\n\n\n17:40–18:30\nWrap-up: open conversation and Q&A"
-  },
-  {
-    "objectID": "session4.html#slides",
-    "href": "session4.html#slides",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Slides",
-    "text": "Slides\nSlides will be added here."
-  },
-  {
-    "objectID": "session4.html#key-ideas",
-    "href": "session4.html#key-ideas",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Key ideas",
-    "text": "Key ideas\nMacroevolution: where patterns come from\n\nThree processes. Only speciation, extinction and dispersal add or remove species from a region.\nNiche conservatism. Lineages tend to stay in climates similar to those of their ancestors, which shapes where they are found today.\nShared ancestry. Closely related species tend to be similar, so they are not independent data points. This is the species-level version of what we saw with neighbouring grid cells in Session 3.\n\nConservation: why patterns matter\n\nWho is at risk. Species with large bodies and small ranges tend to be at higher risk of extinction.\nRange size and the Red List. The size of a species’ geographic range is one of the main criteria the IUCN Red List uses to assess threat.\nData gaps. What we know is uneven across groups and regions, as the amphibian map in Session 3 (Step 8) showed."
-  },
-  {
-    "objectID": "session4.html#methods-in-focus",
-    "href": "session4.html#methods-in-focus",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Methods in focus",
-    "text": "Methods in focus\n\nPhylogenies: evolutionary trees showing how species are related and when lineages split.\nPhylogenetic regression (PGLS): does for species what the spatial model in Session 3 (Step 7) did for grid cells: it accounts for the fact that related species are not independent.\nKnowledge shortfalls: a framework for describing what we don’t know about species, from their names and distributions to their traits and interactions (Hortal et al. 2015).\n\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nShow students a small tree of five species with their body sizes. Ask whether five data points are really five independent observations if three of the species are close relatives."
-  },
-  {
-    "objectID": "session4.html#discussion-and-teaching-plans-35-min",
-    "href": "session4.html#discussion-and-teaching-plans-35-min",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Discussion and teaching plans (35 min)",
-    "text": "Discussion and teaching plans (35 min)\nPatterns and history\n\nIn Session 3 (Step 9), comparing species gave a much weaker pattern than comparing grid cells. How might shared ancestry help explain this?\nBirds and mammals showed Bergmann’s rule; squamates did not. Can ecology alone explain this, or do we need evolutionary history?\n\nConservation\n\nWhy might large-bodied species be more vulnerable to extinction?\nWhich data gaps are largest for your region, and how do they limit conservation decisions?\n\nYour own teaching\nIn pairs, pick one topic from today and sketch how you would teach it in a single class:\n\nWhat is the one idea students should leave with?\nWhich example or dataset would you use?\nWhat would students do: discuss, draw, calculate or code?\nHow would you check they understood?"
-  },
-  {
-    "objectID": "session4.html#wrap-up-for-the-day",
-    "href": "session4.html#wrap-up-for-the-day",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Wrap-up for the day",
-    "text": "Wrap-up for the day\nToday we looked at:\n\nSession 1: what macroecology is, and why scale matters\nSession 2: how to move from patterns to processes, and the pitfalls on the way\nSession 3: testing Bergmann’s rule with real data, from grid size to spatial autocorrelation\nSession 4: how evolutionary history and conservation connect to these patterns\n\nAll slides, readings, data and code are on this site for you to reuse. The Session 3 script runs the whole hands-on exercise in RStudio.\nFeedback form link will be added here."
-  },
-  {
-    "objectID": "session4.html#teaching-kit",
-    "href": "session4.html#teaching-kit",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Teaching kit",
-    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nMacroevolution\nEvolution above the species level, over long timescales\n\n\nPhylogeny\nA tree showing how species are related\n\n\nNiche conservatism\nThe tendency of lineages to keep similar ecological niches over time\n\n\nPhylogenetic non-independence\nRelated species resemble each other, so they are not independent data points\n\n\nKnowledge shortfall\nA gap in what is known about species\n\n\n\nOffline activity (no computers)\nGive groups a printed phylogeny of a familiar group with body sizes and threat status marked. Ask them to find whether threatened species cluster in particular parts of the tree."
-  },
-  {
-    "objectID": "session4.html#readings",
-    "href": "session4.html#readings",
-    "title": "Session 4: Macroevolution and conservation",
-    "section": "Readings",
-    "text": "Readings\nCore reading\n\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. Open access. doi:10.21425/F5FBG53025\n\nFurther reading\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
-  },
-  {
-    "objectID": "session2.html",
-    "href": "session2.html",
-    "title": "Session 2: From pattern to process",
-    "section": "",
-    "text": "Finding a pattern is only the first step. This session follows the steps of a macroecological study, using Brown and Maurer (1989) as the example, and asks how macroecologists move from a pattern to an explanation. It ends with a broad view of the general rules macroecology has described.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nA pattern does not tell you what caused it. Most macroecological “laws” are strong tendencies with exceptions, and explaining them needs more than a correlation."
-  },
-  {
-    "objectID": "session2.html#overview",
-    "href": "session2.html#overview",
-    "title": "Session 2: From pattern to process",
-    "section": "",
-    "text": "Finding a pattern is only the first step. This session follows the steps of a macroecological study, using Brown and Maurer (1989) as the example, and asks how macroecologists move from a pattern to an explanation. It ends with a broad view of the general rules macroecology has described.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nA pattern does not tell you what caused it. Most macroecological “laws” are strong tendencies with exceptions, and explaining them needs more than a correlation."
-  },
-  {
-    "objectID": "session2.html#learning-goals",
-    "href": "session2.html#learning-goals",
-    "title": "Session 2: From pattern to process",
-    "section": "Learning goals",
-    "text": "Learning goals\nBy the end of this session, you will be able to:\n\nOutline the steps of a macroecological study\nExplain why a correlation alone cannot show cause\nRecognise common statistical issues in large-scale data"
-  },
-  {
-    "objectID": "session2.html#slides",
-    "href": "session2.html#slides",
-    "title": "Session 2: From pattern to process",
-    "section": "Slides",
-    "text": "Slides\nSlides will be added here."
-  },
-  {
-    "objectID": "session2.html#key-ideas",
-    "href": "session2.html#key-ideas",
-    "title": "Session 2: From pattern to process",
-    "section": "Key ideas",
-    "text": "Key ideas\n\nThe steps of a study: a measurable question, compiled data, many species, statistical patterns, and comparison across scales.\nCorrelation is not causation: countries that eat more chocolate have more Nobel laureates.\nThe ecological fallacy: patterns in groups don’t tell you about individuals.\nTesting explanations: null models, structural equation models and simulations (such as gen3sis) help move from pattern to process.\nRules, not laws: Bergmann’s, Rapoport’s and the island rule hold widely but have exceptions (Lawton 1999)."
-  },
-  {
-    "objectID": "session2.html#everyday-statistical-issues",
-    "href": "session2.html#everyday-statistical-issues",
-    "title": "Session 2: From pattern to process",
-    "section": "Everyday statistical issues",
-    "text": "Everyday statistical issues\n\nSpatial autocorrelation: nearby places are similar, so grid cells are not independent.\nPhylogenetic non-independence: related species are similar, so species are not independent either.\nSampling bias: some regions and groups are much better recorded than others.\nCorrelated predictors: temperature, rainfall and productivity often vary together.\nSkewed data: body mass and range size are usually log-transformed.\n\nWe practise several of these in Session 3.\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nRun a null model by hand: give students a list of 30 species with body sizes, ask them to draw five at random several times, and compare the random sets with a real local community."
-  },
-  {
-    "objectID": "session2.html#discussion",
-    "href": "session2.html#discussion",
-    "title": "Session 2: From pattern to process",
-    "section": "Discussion",
-    "text": "Discussion\n\nWhat are the risks of drawing conclusions without experiments?\nPick one macroecological rule. What could explain it, and how might you test that explanation?\nWhich statistical issue would be hardest to explain to undergraduates, and how would you try?"
-  },
-  {
-    "objectID": "session2.html#teaching-kit",
-    "href": "session2.html#teaching-kit",
-    "title": "Session 2: From pattern to process",
-    "section": "Teaching kit",
-    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nEcological fallacy\nInferring something about individuals from group-level patterns\n\n\nNull model\nA model of the pattern expected without the process being tested\n\n\nSpatial autocorrelation\nThe tendency for nearby places to have similar values\n\n\nContingent rule\nA pattern that holds under certain conditions but not universally\n\n\n\nOffline activity (no computers)\nGive groups a few real but unrelated correlations, such as chocolate and Nobel prizes. Each group proposes a hidden third variable and a way to test it."
-  },
-  {
-    "objectID": "session2.html#readings",
-    "href": "session2.html#readings",
-    "title": "Session 2: From pattern to process",
-    "section": "Readings",
-    "text": "Readings\nCore reading\n\nLawton, J. H. (1999). Are there general laws in ecology? Oikos, 84, 177–192. doi:10.2307/3546712\n\nFurther reading\n\nGaston, K. J., & Blackburn, T. M. (2000). Pattern and Process in Macroecology. Blackwell Science. Chapter 1: The macroecological perspective.\nGotelli, N. J., & Graves, G. R. (1996). Null Models in Ecology. Smithsonian Institution Press.\nHagen, O., et al. (2021). gen3sis: A general engine for eco-evolutionary simulations of the processes that shape Earth’s biodiversity. PLOS Biology, 19, e3001340. doi:10.1371/journal.pbio.3001340"
-  },
-  {
     "objectID": "schedule.html",
     "href": "schedule.html",
     "title": "Schedule",
     "section": "",
     "text": "Time\nSession\nFormat\n\n\n\n\n10:00–11:30\n1. What is macroecology?\nLecture and discussion\n\n\n11:30–12:00\nTea break\n\n\n\n12:00–13:00\n2. From patterns to process\nLecture and discussion\n\n\n13:00–14:00\nLunch\n\n\n\n14:00–16:00\n3. Hands-on\nExercises in the browser\n\n\n16:00–16:30\nHigh tea\n\n\n\n16:30–18:30\n4. Macroevolution and conservation\nLecture, discussion, Q&A, wrap-up"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Macroecology, Macroevolution and Conservation",
-    "section": "",
-    "text": "Centre for Ecological Sciences (CES), Indian Institute of Science (IISc), Bangalore"
-  },
-  {
-    "objectID": "index.html#about-this-module",
-    "href": "index.html#about-this-module",
-    "title": "Macroecology, Macroevolution and Conservation",
-    "section": "About this module",
-    "text": "About this module\nMany questions in ecology and evolution only make sense at large scales: why some regions hold more species, why body size varies across continents, and where conservation effort matters most. This module introduces macroecology, macroevolution and their use in conservation, with a focus on how to teach them.\nAll material on this site is meant for reuse. Adapt the slides, readings and exercises for your own students."
-  },
-  {
-    "objectID": "index.html#by-the-end-of-the-day-you-will-be-able-to",
-    "href": "index.html#by-the-end-of-the-day-you-will-be-able-to",
-    "title": "Macroecology, Macroevolution and Conservation",
-    "section": "By the end of the day, you will be able to",
-    "text": "By the end of the day, you will be able to\n\nExplain what macroecology is and how it differs from classical ecology\nExplain how macroecologists move from patterns to explanations, and the common pitfalls\nMap species traits on a grid and relate them to the environment\nDiscuss how evolutionary history shapes large-scale patterns\nUse large-scale patterns to think about conservation priorities"
-  },
-  {
-    "objectID": "index.html#sessions-at-a-glance",
-    "href": "index.html#sessions-at-a-glance",
-    "title": "Macroecology, Macroevolution and Conservation",
-    "section": "Sessions at a glance",
-    "text": "Sessions at a glance\n\n\n\nSession\nTopic\n\n\n\n\n1\nWhat is macroecology?\n\n\n2\nFrom pattern to process\n\n\n3\nHands-on: mapping traits and environment\n\n\n4\nMacroevolution and conservation\n\n\n\nSee the schedule for timings."
-  },
-  {
-    "objectID": "index.html#before-the-workshop",
-    "href": "index.html#before-the-workshop",
-    "title": "Macroecology, Macroevolution and Conservation",
-    "section": "Before the workshop",
-    "text": "Before the workshop\nPlease read these two papers before 16 December:\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145"
-  },
-  {
-    "objectID": "index.html#what-you-need",
-    "href": "index.html#what-you-need",
-    "title": "Macroecology, Macroevolution and Conservation",
-    "section": "What you need",
-    "text": "What you need\nA laptop with an up-to-date web browser (Chrome or Firefox works best). The exercises run in the browser, so no software installation is needed."
-  },
-  {
-    "objectID": "index.html#how-to-use-this-site",
-    "href": "index.html#how-to-use-this-site",
-    "title": "Macroecology, Macroevolution and Conservation",
-    "section": "How to use this site",
-    "text": "How to use this site\nEach session page has:\n\nOverview and learning goals\nSlides\nKey ideas: the main takeaways in a few lines\nDiscussion questions\nTeaching kit: key terms, a teaching tip and an offline activity for classes without computers\nReadings: core reading and further reading\n\nThe hands-on session also has exercises that run in your browser."
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "Everything you need to reuse this material with your own students."
-  },
-  {
-    "objectID": "resources.html#downloads",
-    "href": "resources.html#downloads",
-    "title": "Resources",
-    "section": "Downloads",
-    "text": "Downloads\nHands-on exercise (Session 3)\n\nsession3_exercise.R: the whole exercise as one commented script for RStudio\nData: grid_summary.csv, species_traits.csv, local_assemblages.csv, land_cells.csv\nsession3_helpers.R: the functions behind the styled figures on the Session 3 page\nprepare_data.R: how the data files were built from the original database\n\nTo run the script, put it in a folder that also contains a data folder with the four files, then open it in RStudio.\nSlides\nSlides for each session will be added here."
-  },
-  {
-    "objectID": "resources.html#readings",
-    "href": "resources.html#readings",
-    "title": "Resources",
-    "section": "Readings",
-    "text": "Readings\nEach session page lists its own core and further readings: Session 1 · Session 2 · Session 3 · Session 4"
-  },
-  {
-    "objectID": "resources.html#data-used-in-this-workshop",
-    "href": "resources.html#data-used-in-this-workshop",
-    "title": "Resources",
-    "section": "Data used in this workshop",
-    "text": "Data used in this workshop\n\nTetrapodTraits: body size, range, climate and threat status for more than 33,000 amphibians, reptiles, birds and mammals, with species mapped on an equal-area grid. Shared under CC BY 4.0. Moura, M. R., et al. (2024). PLOS Biology, 22, e3002658. doi:10.1371/journal.pbio.3002658\nVertLife: phylogenies for amphibians, reptiles, birds and mammals. vertlife.org"
-  },
-  {
-    "objectID": "resources.html#other-open-data-for-teaching",
-    "href": "resources.html#other-open-data-for-teaching",
-    "title": "Resources",
-    "section": "Other open data for teaching",
-    "text": "Other open data for teaching\nCheck each dataset’s licence and citation requirements before using it in teaching material.\n\n\n\nDataset\nWhat it contains\nLink\n\n\n\n\nGBIF\nSpecies occurrence records worldwide\ngbif.org\n\n\neBird\nBird observations, with good coverage of India\nebird.org\n\n\nWorldClim\nGlobal climate layers\nworldclim.org\n\n\nIUCN Red List\nThreat status and range maps (range maps have reuse restrictions)\niucnredlist.org"
-  },
-  {
-    "objectID": "resources.html#tools",
-    "href": "resources.html#tools",
-    "title": "Resources",
-    "section": "Tools",
-    "text": "Tools\n\nR and RStudio: posit.co/download/rstudio-desktop\nwebR: runs R in the browser, used for the Session 3 exercises. webr.r-wasm.org\nQuarto: the tool used to build this website. quarto.org\nR packages used: spdep (neighbours and Moran’s I), spatialreg (spatial regression), hexbin (hexbin plots), data.table (data preparation)"
-  },
-  {
-    "objectID": "resources.html#learning-more",
-    "href": "resources.html#learning-more",
-    "title": "Resources",
-    "section": "Learning more",
-    "text": "Learning more\nFree, beginner-friendly introductions to spatial data analysis in R:\n\nPebesma, E., & Bivand, R. (2023). Spatial Data Science: With Applications in R. Chapman & Hall/CRC. Free online: r-spatial.org/book\nHijmans, R. J. Spatial Data Analysis with R. Free online: rspatial.org"
-  },
-  {
-    "objectID": "resources.html#reusing-this-material",
-    "href": "resources.html#reusing-this-material",
-    "title": "Resources",
-    "section": "Reusing this material",
-    "text": "Reusing this material\nAll material on this site is shared under CC BY 4.0. You may adapt and share it for your own teaching, with credit. Suggested credit:\n\nMurali, G. (2026). Macroecology, Macroevolution and Conservation: workshop materials. Faculty training workshop, Centre for Ecological Sciences, Indian Institute of Science, Bangalore. https://gopal-murali.github.io/IISc_faculty_workshop/\n\nData from TetrapodTraits should also be credited to Moura et al. (2024), as above."
   },
   {
     "objectID": "session1.html",
@@ -320,6 +75,146 @@
     "title": "Session 1: What is macroecology?",
     "section": "Readings",
     "text": "Readings\nCore reading\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145\n\nFurther reading\n\nLawton, J. H. (1996). Patterns in ecology. Oikos, 75, 145–147. doi:10.2307/3546237\nGaston, K. J., & Blackburn, T. M. (1999). A critique for macroecology. Oikos, 84, 353–368. doi:10.2307/3546417\nBlackburn, T. M., & Gaston, K. J. (2002). Scale in macroecology. Global Ecology and Biogeography, 11, 185–189. doi:10.1046/j.1466-822X.2002.00290.x\nBeck, J., et al. (2012). What’s on the horizon for macroecology? Ecography, 35, 673–683. doi:10.1111/j.1600-0587.2012.07364.x\nCurrie, D. J. (2019). Where Newton might have taken ecology. Global Ecology and Biogeography, 28, 18–27. doi:10.1111/geb.12842"
+  },
+  {
+    "objectID": "session2.html",
+    "href": "session2.html",
+    "title": "Session 2: From pattern to process",
+    "section": "",
+    "text": "Finding a pattern is only the first step. This session follows the steps of a macroecological study, using Brown and Maurer (1989) as the example, and asks how macroecologists move from a pattern to an explanation. It ends with a broad view of the general rules macroecology has described.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nA pattern does not tell you what caused it. Most macroecological “laws” are strong tendencies with exceptions, and explaining them needs more than a correlation."
+  },
+  {
+    "objectID": "session2.html#overview",
+    "href": "session2.html#overview",
+    "title": "Session 2: From pattern to process",
+    "section": "",
+    "text": "Finding a pattern is only the first step. This session follows the steps of a macroecological study, using Brown and Maurer (1989) as the example, and asks how macroecologists move from a pattern to an explanation. It ends with a broad view of the general rules macroecology has described.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nA pattern does not tell you what caused it. Most macroecological “laws” are strong tendencies with exceptions, and explaining them needs more than a correlation."
+  },
+  {
+    "objectID": "session2.html#learning-goals",
+    "href": "session2.html#learning-goals",
+    "title": "Session 2: From pattern to process",
+    "section": "Learning goals",
+    "text": "Learning goals\nBy the end of this session, you will be able to:\n\nOutline the steps of a macroecological study\nExplain why a correlation alone cannot show cause\nRecognise common statistical issues in large-scale data"
+  },
+  {
+    "objectID": "session2.html#slides",
+    "href": "session2.html#slides",
+    "title": "Session 2: From pattern to process",
+    "section": "Slides",
+    "text": "Slides\nSlides will be added here."
+  },
+  {
+    "objectID": "session2.html#key-ideas",
+    "href": "session2.html#key-ideas",
+    "title": "Session 2: From pattern to process",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nThe steps of a study: a measurable question, compiled data, many species, statistical patterns, and comparison across scales.\nCorrelation is not causation: countries that eat more chocolate have more Nobel laureates.\nThe ecological fallacy: patterns in groups don’t tell you about individuals.\nTesting explanations: null models, structural equation models and simulations (such as gen3sis) help move from pattern to process.\nRules, not laws: Bergmann’s, Rapoport’s and the island rule hold widely but have exceptions (Lawton 1999)."
+  },
+  {
+    "objectID": "session2.html#everyday-statistical-issues",
+    "href": "session2.html#everyday-statistical-issues",
+    "title": "Session 2: From pattern to process",
+    "section": "Everyday statistical issues",
+    "text": "Everyday statistical issues\n\nSpatial autocorrelation: nearby places are similar, so grid cells are not independent.\nPhylogenetic non-independence: related species are similar, so species are not independent either.\nSampling bias: some regions and groups are much better recorded than others.\nCorrelated predictors: temperature, rainfall and productivity often vary together.\nSkewed data: body mass and range size are usually log-transformed.\n\nWe practise several of these in Session 3.\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nRun a null model by hand: give students a list of 30 species with body sizes, ask them to draw five at random several times, and compare the random sets with a real local community."
+  },
+  {
+    "objectID": "session2.html#discussion",
+    "href": "session2.html#discussion",
+    "title": "Session 2: From pattern to process",
+    "section": "Discussion",
+    "text": "Discussion\n\nWhat are the risks of drawing conclusions without experiments?\nPick one macroecological rule. What could explain it, and how might you test that explanation?\nWhich statistical issue would be hardest to explain to undergraduates, and how would you try?"
+  },
+  {
+    "objectID": "session2.html#teaching-kit",
+    "href": "session2.html#teaching-kit",
+    "title": "Session 2: From pattern to process",
+    "section": "Teaching kit",
+    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nEcological fallacy\nInferring something about individuals from group-level patterns\n\n\nNull model\nA model of the pattern expected without the process being tested\n\n\nSpatial autocorrelation\nThe tendency for nearby places to have similar values\n\n\nContingent rule\nA pattern that holds under certain conditions but not universally\n\n\n\nOffline activity (no computers)\nGive groups a few real but unrelated correlations, such as chocolate and Nobel prizes. Each group proposes a hidden third variable and a way to test it."
+  },
+  {
+    "objectID": "session2.html#readings",
+    "href": "session2.html#readings",
+    "title": "Session 2: From pattern to process",
+    "section": "Readings",
+    "text": "Readings\nCore reading\n\nLawton, J. H. (1999). Are there general laws in ecology? Oikos, 84, 177–192. doi:10.2307/3546712\n\nFurther reading\n\nGaston, K. J., & Blackburn, T. M. (2000). Pattern and Process in Macroecology. Blackwell Science. Chapter 1: The macroecological perspective.\nGotelli, N. J., & Graves, G. R. (1996). Null Models in Ecology. Smithsonian Institution Press.\nHagen, O., et al. (2021). gen3sis: A general engine for eco-evolutionary simulations of the processes that shape Earth’s biodiversity. PLOS Biology, 19, e3001340. doi:10.1371/journal.pbio.3001340"
+  },
+  {
+    "objectID": "session4.html",
+    "href": "session4.html",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "",
+    "text": "The patterns we see today were shaped over millions of years. The species in any region are the result of speciation, extinction and dispersal. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+  },
+  {
+    "objectID": "session4.html#overview",
+    "href": "session4.html#overview",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "",
+    "text": "The patterns we see today were shaped over millions of years. The species in any region are the result of speciation, extinction and dispersal. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+  },
+  {
+    "objectID": "session4.html#learning-goals",
+    "href": "session4.html#learning-goals",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Learning goals",
+    "text": "Learning goals\nBy the end of this session, you will be able to:\n\nExplain how speciation, extinction and dispersal shape regional patterns\nExplain why related species are not independent data points\nDescribe how large-scale patterns and data gaps inform conservation"
+  },
+  {
+    "objectID": "session4.html#plan-for-the-session",
+    "href": "session4.html#plan-for-the-session",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Plan for the session",
+    "text": "Plan for the session\n\n\n\nTime\nActivity\n\n\n\n\n16:30–17:05\nShort lecture: macroevolution and conservation\n\n\n17:05–17:40\nDiscussion and teaching plans\n\n\n17:40–18:30\nWrap-up: open conversation and Q&A"
+  },
+  {
+    "objectID": "session4.html#slides",
+    "href": "session4.html#slides",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Slides",
+    "text": "Slides\nSlides will be added here."
+  },
+  {
+    "objectID": "session4.html#key-ideas",
+    "href": "session4.html#key-ideas",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Key ideas",
+    "text": "Key ideas\nMacroevolution: where patterns come from\n\nThree processes. Only speciation, extinction and dispersal add or remove species from a region.\nNiche conservatism. Lineages tend to stay in climates similar to those of their ancestors, which shapes where they are found today.\nShared ancestry. Closely related species tend to be similar, so they are not independent data points. This is the species-level version of what we saw with neighbouring grid cells in Session 3.\n\nConservation: why patterns matter\n\nWho is at risk. Species with large bodies and small ranges tend to be at higher risk of extinction.\nRange size and the Red List. The size of a species’ geographic range is one of the main criteria the IUCN Red List uses to assess threat.\nData gaps. What we know is uneven across groups and regions, as the amphibian map in Session 3 (Step 8) showed."
+  },
+  {
+    "objectID": "session4.html#methods-in-focus",
+    "href": "session4.html#methods-in-focus",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Methods in focus",
+    "text": "Methods in focus\n\nPhylogenies: evolutionary trees showing how species are related and when lineages split.\nPhylogenetic regression (PGLS): does for species what the spatial model in Session 3 (Step 7) did for grid cells: it accounts for the fact that related species are not independent.\nKnowledge shortfalls: a framework for describing what we don’t know about species, from their names and distributions to their traits and interactions (Hortal et al. 2015).\n\n\n\n\n\n\n\nTipTeaching tip\n\n\n\nShow students a small tree of five species with their body sizes. Ask whether five data points are really five independent observations if three of the species are close relatives."
+  },
+  {
+    "objectID": "session4.html#discussion-and-teaching-plans-35-min",
+    "href": "session4.html#discussion-and-teaching-plans-35-min",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Discussion and teaching plans (35 min)",
+    "text": "Discussion and teaching plans (35 min)\nPatterns and history\n\nIn Session 3 (Step 9), comparing species gave a much weaker pattern than comparing grid cells. How might shared ancestry help explain this?\nBirds and mammals showed Bergmann’s rule; squamates did not. Can ecology alone explain this, or do we need evolutionary history?\n\nConservation\n\nWhy might large-bodied species be more vulnerable to extinction?\nWhich data gaps are largest for your region, and how do they limit conservation decisions?\n\nYour own teaching\nIn pairs, pick one topic from today and sketch how you would teach it in a single class:\n\nWhat is the one idea students should leave with?\nWhich example or dataset would you use?\nWhat would students do: discuss, draw, calculate or code?\nHow would you check they understood?"
+  },
+  {
+    "objectID": "session4.html#wrap-up-for-the-day",
+    "href": "session4.html#wrap-up-for-the-day",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Wrap-up for the day",
+    "text": "Wrap-up for the day\nToday we looked at:\n\nSession 1: what macroecology is, and why scale matters\nSession 2: how to move from patterns to processes, and the pitfalls on the way\nSession 3: testing Bergmann’s rule with real data, from grid size to spatial autocorrelation\nSession 4: how evolutionary history and conservation connect to these patterns\n\nAll slides, readings, data and code are on this site for you to reuse. The Session 3 script runs the whole hands-on exercise in RStudio.\nFeedback form link will be added here."
+  },
+  {
+    "objectID": "session4.html#teaching-kit",
+    "href": "session4.html#teaching-kit",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Teaching kit",
+    "text": "Teaching kit\nKey terms\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nMacroevolution\nEvolution above the species level, over long timescales\n\n\nPhylogeny\nA tree showing how species are related\n\n\nNiche conservatism\nThe tendency of lineages to keep similar ecological niches over time\n\n\nPhylogenetic non-independence\nRelated species resemble each other, so they are not independent data points\n\n\nKnowledge shortfall\nA gap in what is known about species\n\n\n\nOffline activity (no computers)\nGive groups a printed phylogeny of a familiar group with body sizes and threat status marked. Ask them to find whether threatened species cluster in particular parts of the tree."
+  },
+  {
+    "objectID": "session4.html#readings",
+    "href": "session4.html#readings",
+    "title": "Session 4: Macroevolution and conservation",
+    "section": "Readings",
+    "text": "Readings\nCore reading\n\nSantini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. Frontiers of Biogeography, 13(4), e53025. Open access. doi:10.21425/F5FBG53025\n\nFurther reading\n\nMcGill, B. J., et al. (2019). Unifying macroecology and macroevolution to answer fundamental questions about biodiversity. Global Ecology and Biogeography, 28, 1925–1936. doi:10.1111/geb.13020\nHortal, J., et al. (2015). Seven shortfalls that beset large-scale knowledge of biodiversity. Annual Review of Ecology, Evolution, and Systematics, 46, 523–549. doi:10.1146/annurev-ecolsys-112414-054400"
   },
   {
     "objectID": "session3.html",
@@ -446,5 +341,110 @@
     "title": "Session 3: Hands-on",
     "section": "Take it home",
     "text": "Take it home\n\nData for the exercise: grid_summary.csv, species_traits.csv, local_assemblages.csv, land_cells.csv\nThe exercise as one script: session3_exercise.R. Put it in a folder that also contains a data folder with the four files, and run it line by line in RStudio.\nHelper functions: session3_helpers.R makes the styled figures used on this page.\nHow the data were made: prepare_data.R builds the four files from the original database.\n\nData source. All data come from the TetrapodTraits database, shared under a CC BY 4.0 licence:\n\nMoura, M. R., et al. (2024). A phylogeny-informed characterisation of global tetrapod traits addresses data gaps and biases. PLOS Biology, 22, e3002658. doi:10.1371/journal.pbio.3002658\n\nBody masses are on a log10 scale (1 = 10 g, 2 = 100 g, 3 = 1 kg). Squamates are lizards and snakes only; turtles, crocodilians and the tuatara are not included. Marine-only species, humans and domestic species are excluded. Only grid cells that are mostly land, with at least five species, are used. Seals and some seabirds, such as penguins, breed on land, so they are counted in coastal cells, including Antarctica. For mammals this matters: Antarctic cells are almost all seals, and they raise the correlation at 110 km from 0.36 to 0.43. Try it as a discussion point: should seals count?"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "",
+    "text": "Centre for Ecological Sciences (CES), Indian Institute of Science (IISc), Bangalore"
+  },
+  {
+    "objectID": "index.html#about-this-module",
+    "href": "index.html#about-this-module",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "About this module",
+    "text": "About this module\nMany questions in ecology and evolution only make sense at large scales: why some regions hold more species, why body size varies across continents, and where conservation effort matters most. This module introduces macroecology, macroevolution and their use in conservation, with a focus on how to teach them.\nAll material on this site is meant for reuse. Adapt the slides, readings and exercises for your own students."
+  },
+  {
+    "objectID": "index.html#by-the-end-of-the-day-you-will-be-able-to",
+    "href": "index.html#by-the-end-of-the-day-you-will-be-able-to",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "By the end of the day, you will be able to",
+    "text": "By the end of the day, you will be able to\n\nExplain what macroecology is and how it differs from classical ecology\nExplain how macroecologists move from patterns to explanations, and the common pitfalls\nMap species traits on a grid and relate them to the environment\nDiscuss how evolutionary history shapes large-scale patterns\nUse large-scale patterns to think about conservation priorities"
+  },
+  {
+    "objectID": "index.html#sessions-at-a-glance",
+    "href": "index.html#sessions-at-a-glance",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "Sessions at a glance",
+    "text": "Sessions at a glance\n\n\n\nSession\nTopic\n\n\n\n\n1\nWhat is macroecology?\n\n\n2\nFrom pattern to process\n\n\n3\nHands-on: mapping traits and environment\n\n\n4\nMacroevolution and conservation\n\n\n\nSee the schedule for timings."
+  },
+  {
+    "objectID": "index.html#before-the-workshop",
+    "href": "index.html#before-the-workshop",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "Before the workshop",
+    "text": "Before the workshop\nPlease read these two papers before 16 December:\n\nMcGill, B. J. (2019). The what, how and why of doing macroecology. Global Ecology and Biogeography, 28, 6–17. doi:10.1111/geb.12855\nBrown, J. H., & Maurer, B. A. (1989). Macroecology: the division of food and space among species on continents. Science, 243, 1145–1150. doi:10.1126/science.243.4895.1145"
+  },
+  {
+    "objectID": "index.html#what-you-need",
+    "href": "index.html#what-you-need",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "What you need",
+    "text": "What you need\nA laptop with an up-to-date web browser (Chrome or Firefox works best). The exercises run in the browser, so no software installation is needed."
+  },
+  {
+    "objectID": "index.html#how-to-use-this-site",
+    "href": "index.html#how-to-use-this-site",
+    "title": "Macroecology, Macroevolution and Conservation",
+    "section": "How to use this site",
+    "text": "How to use this site\nEach session page has:\n\nOverview and learning goals\nSlides\nKey ideas: the main takeaways in a few lines\nDiscussion questions\nTeaching kit: key terms, a teaching tip and an offline activity for classes without computers\nReadings: core reading and further reading\n\nThe hands-on session also has exercises that run in your browser."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Everything you need to reuse this material with your own students."
+  },
+  {
+    "objectID": "resources.html#downloads",
+    "href": "resources.html#downloads",
+    "title": "Resources",
+    "section": "Downloads",
+    "text": "Downloads\nHands-on exercise (Session 3)\n\nsession3_exercise.R: the whole exercise as one commented script for RStudio\nData: grid_summary.csv, species_traits.csv, local_assemblages.csv, land_cells.csv\nsession3_helpers.R: the functions behind the styled figures on the Session 3 page\nprepare_data.R: how the data files were built from the original database\n\nTo run the script, put it in a folder that also contains a data folder with the four files, then open it in RStudio.\nSlides\nSlides for each session will be added here."
+  },
+  {
+    "objectID": "resources.html#readings",
+    "href": "resources.html#readings",
+    "title": "Resources",
+    "section": "Readings",
+    "text": "Readings\nEach session page lists its own core and further readings: Session 1 · Session 2 · Session 3 · Session 4"
+  },
+  {
+    "objectID": "resources.html#data-used-in-this-workshop",
+    "href": "resources.html#data-used-in-this-workshop",
+    "title": "Resources",
+    "section": "Data used in this workshop",
+    "text": "Data used in this workshop\n\nTetrapodTraits: body size, range, climate and threat status for more than 33,000 amphibians, reptiles, birds and mammals, with species mapped on an equal-area grid. Shared under CC BY 4.0. Moura, M. R., et al. (2024). PLOS Biology, 22, e3002658. doi:10.1371/journal.pbio.3002658\nVertLife: phylogenies for amphibians, reptiles, birds and mammals. vertlife.org"
+  },
+  {
+    "objectID": "resources.html#other-open-data-for-teaching",
+    "href": "resources.html#other-open-data-for-teaching",
+    "title": "Resources",
+    "section": "Other open data for teaching",
+    "text": "Other open data for teaching\nCheck each dataset’s licence and citation requirements before using it in teaching material.\n\n\n\nDataset\nWhat it contains\nLink\n\n\n\n\nGBIF\nSpecies occurrence records worldwide\ngbif.org\n\n\neBird\nBird observations, with good coverage of India\nebird.org\n\n\nWorldClim\nGlobal climate layers\nworldclim.org\n\n\nIUCN Red List\nThreat status and range maps (range maps have reuse restrictions)\niucnredlist.org"
+  },
+  {
+    "objectID": "resources.html#tools",
+    "href": "resources.html#tools",
+    "title": "Resources",
+    "section": "Tools",
+    "text": "Tools\n\nR and RStudio: posit.co/download/rstudio-desktop\nwebR: runs R in the browser, used for the Session 3 exercises. webr.r-wasm.org\nQuarto: the tool used to build this website. quarto.org\nR packages used: spdep (neighbours and Moran’s I), spatialreg (spatial regression), hexbin (hexbin plots), data.table (data preparation)"
+  },
+  {
+    "objectID": "resources.html#learning-more",
+    "href": "resources.html#learning-more",
+    "title": "Resources",
+    "section": "Learning more",
+    "text": "Learning more\nFree, beginner-friendly introductions to spatial data analysis in R:\n\nPebesma, E., & Bivand, R. (2023). Spatial Data Science: With Applications in R. Chapman & Hall/CRC. Free online: r-spatial.org/book\nHijmans, R. J. Spatial Data Analysis with R. Free online: rspatial.org"
+  },
+  {
+    "objectID": "resources.html#reusing-this-material",
+    "href": "resources.html#reusing-this-material",
+    "title": "Resources",
+    "section": "Reusing this material",
+    "text": "Reusing this material\nAll material on this site is shared under CC BY 4.0. You may adapt and share it for your own teaching, with credit. Suggested credit:\n\nMurali, G. (2026). Macroecology, Macroevolution and Conservation: workshop materials. Faculty training workshop, Centre for Ecological Sciences, Indian Institute of Science, Bangalore. https://gopal-murali.github.io/IISc_faculty_workshop/\n\nData from TetrapodTraits should also be credited to Moura et al. (2024), as above."
   }
 ]
