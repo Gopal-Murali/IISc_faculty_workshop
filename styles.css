@@ -8,7 +8,8 @@
 }
 
 .quarto-title-banner .title,
-.quarto-title-banner .subtitle {
+.quarto-title-banner .subtitle,
+.quarto-title-banner .description {
   color: #1f2d3d !important;
 }
 
@@ -20,7 +21,8 @@ body.quarto-dark .quarto-title-banner {
 }
 
 body.quarto-dark .quarto-title-banner .title,
-body.quarto-dark .quarto-title-banner .subtitle {
+body.quarto-dark .quarto-title-banner .subtitle,
+body.quarto-dark .quarto-title-banner .description {
   color: #f0f0f0 !important;
 }
 
