@@ -1,10 +1,9 @@
 ---
 title: "Macroecology, Macroevolution and Conservation"
 subtitle: "Faculty training workshop for modernizing ecology and evolution education"
+description: "Centre for Ecological Sciences (CES), Indian Institute of Science (IISc), Bangalore"
 title-block-banner: true
 ---
-
-Centre for Ecological Sciences (CES), Indian Institute of Science (IISc), Bangalore
 
 -   **Workshop dates:** 7–16 December 2026
 -   **This module:** 16 December 2026
@@ -17,13 +16,15 @@ Many questions in ecology and evolution only make sense at large scales: why som
 
 All material on this site is meant for reuse. Adapt the slides, readings and exercises for your own students.
 
-## By the end of the day, you will be able to
+## Learning goals
+
+By the end of this module, participants will be able to:
 
 -   Explain what macroecology is and how it differs from classical ecology
 -   Explain how macroecologists move from patterns to explanations, and the common pitfalls
 -   Map species traits on a grid and relate them to the environment
 -   Discuss how evolutionary history shapes large-scale patterns
--   Use large-scale patterns to think about conservation priorities
+-   Use large-scale patterns to think about conservation priorities 
 
 ## Sessions at a glance
 
