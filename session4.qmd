@@ -15,7 +15,7 @@ Ecology explains how species are arranged today. Evolution explains which specie
 
 ## Learning goals
 
-By the end of this session, you will be able to:
+By the end of this session, participants will be able to:
 
 -   Explain how speciation, extinction and dispersal shape regional patterns
 -   Explain why related species are not independent data points

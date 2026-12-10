@@ -30,7 +30,7 @@ nearby places, and related species, are not independent.
 
 ## Learning goals
 
-By the end of this session, you will be able to:
+By the end of this session, participants will be able to:
 
 -   Describe the workflow of a macroecological study, from species
     ranges to a tested pattern

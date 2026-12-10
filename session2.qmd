@@ -15,7 +15,7 @@ A pattern does not tell you what caused it. Most macroecological "laws" are stro
 
 ## Learning goals
 
-By the end of this session, you will be able to:
+By the end of this session, participants will be able to:
 
 -   Outline the steps of a macroecological study
 -   Explain why a correlation alone cannot show cause

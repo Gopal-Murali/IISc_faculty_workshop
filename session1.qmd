@@ -15,7 +15,7 @@ Some patterns only appear when you look at many species over large areas. They c
 
 ## Learning goals
 
-By the end of this session, you will be able to:
+By the end of this session, participants will be able to:
 
 -   Explain what macroecology is and how it differs from classical ecology
 -   Describe the two main views of macroecology
