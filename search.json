@@ -200,7 +200,7 @@
     "href": "session4.html#wrap-up-for-the-day",
     "title": "Session 4: Macroevolution and conservation",
     "section": "Wrap-up for the day",
-    "text": "Wrap-up for the day\nToday we looked at:\n\nSession 1: what macroecology is, and why scale matters\nSession 2: how to move from patterns to processes, and the pitfalls on the way\nSession 3: testing Bergmann’s rule with real data, from grid size to spatial autocorrelation\nSession 4: how evolutionary history and conservation connect to these patterns\n\nAll slides, readings, data and code are on this site for you to reuse. The Session 3 script runs the whole hands-on exercise in RStudio.\nFeedback form link will be added here."
+    "text": "Wrap-up for the day\nToday we looked at:\n\nSession 1: what macroecology is, and why scale matters\nSession 2: how to move from patterns to processes, and the pitfalls on the way\nSession 3: testing Bergmann’s rule with real data, from grid size to spatial autocorrelation\nSession 4:: how evolutionary history and conservation connect to these patterns\n\nAll slides, readings, data and code are on this site for you to reuse. The Session 3 script runs the whole hands-on exercise in RStudio.\nFeedback form link will be added here."
   },
   {
     "objectID": "session4.html#teaching-kit",
