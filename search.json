@@ -144,21 +144,21 @@
     "href": "session4.html",
     "title": "Session 4: Macroevolution and conservation",
     "section": "",
-    "text": "The patterns we see today were shaped over millions of years. The species in any region are the result of speciation, extinction and dispersal. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+    "text": "This session gives a brief introduction to macroevolution: the study of evolution above the species level, over long timescales. It covers how phylogenies and comparative methods are used to study diversification and trait evolution, and how evolutionary history helps explain large-scale patterns. It then looks at how large-scale patterns can inform conservation, and how gaps in the data limit what we can conclude.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nMacroevolution studies how lineages diversify and traits evolve over long timescales. Together with macroecology, it helps identify which species and regions most need protection."
   },
   {
     "objectID": "session4.html#overview",
     "href": "session4.html#overview",
     "title": "Session 4: Macroevolution and conservation",
     "section": "",
-    "text": "The patterns we see today were shaped over millions of years. The species in any region are the result of speciation, extinction and dispersal. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nEcology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both."
+    "text": "This session gives a brief introduction to macroevolution: the study of evolution above the species level, over long timescales. It covers how phylogenies and comparative methods are used to study diversification and trait evolution, and how evolutionary history helps explain large-scale patterns. It then looks at how large-scale patterns can inform conservation, and how gaps in the data limit what we can conclude.\n\n\n\n\n\n\nNoteKey idea\n\n\n\nMacroevolution studies how lineages diversify and traits evolve over long timescales. Together with macroecology, it helps identify which species and regions most need protection."
   },
   {
     "objectID": "session4.html#learning-goals",
     "href": "session4.html#learning-goals",
     "title": "Session 4: Macroevolution and conservation",
     "section": "Learning goals",
-    "text": "Learning goals\nBy the end of this session, participants will be able to:\n\nExplain how speciation, extinction and dispersal shape regional patterns\nExplain why related species are not independent data points\nDescribe how large-scale patterns and data gaps inform conservation"
+    "text": "Learning goals\nBy the end of this session, participants will be able to:\n\nExplain what macroevolution is and how phylogenies are used to study diversification and trait evolution\nExplain why related species are not independent data points\nDescribe how large-scale patterns and data gaps inform conservation"
   },
   {
     "objectID": "session4.html#plan-for-the-session",
@@ -179,7 +179,7 @@
     "href": "session4.html#key-ideas",
     "title": "Session 4: Macroevolution and conservation",
     "section": "Key ideas",
-    "text": "Key ideas\nMacroevolution: where patterns come from\n\nThree processes. Only speciation, extinction and dispersal add or remove species from a region.\nNiche conservatism. Lineages tend to stay in climates similar to those of their ancestors, which shapes where they are found today.\nShared ancestry. Closely related species tend to be similar, so they are not independent data points. This is the species-level version of what we saw with neighbouring grid cells in Session 3.\n\nConservation: why patterns matter\n\nWho is at risk. Species with large bodies and small ranges tend to be at higher risk of extinction.\nRange size and the Red List. The size of a species’ geographic range is one of the main criteria the IUCN Red List uses to assess threat.\nData gaps. What we know is uneven across groups and regions, as the amphibian map in Session 3 (Step 8) showed."
+    "text": "Key ideas\nMacroevolution: where patterns come from\n\nTrait evolution. Traits such as body size change along lineages over time. Phylogenies make it possible to trace how and when these changes happened.\nShared ancestry. Closely related species tend to be similar, so they are not independent data points. This is the species-level version of what we saw with neighbouring grid cells in Session 3. Conservation: why patterns matter\nWhere to act. Large-scale patterns show where species, and threats to them, are concentrated.\nWho is vulnerable. Traits linked to extinction risk, such as large body size or small range, help flag species at risk, even those not yet assessed.\nScale and data limits. Broad-scale results may not transfer to local scales, and data gaps increase uncertainty in conservation assessments."
   },
   {
     "objectID": "session4.html#methods-in-focus",
@@ -193,7 +193,7 @@
     "href": "session4.html#discussion-and-teaching-plans-35-min",
     "title": "Session 4: Macroevolution and conservation",
     "section": "Discussion and teaching plans (35 min)",
-    "text": "Discussion and teaching plans (35 min)\nPatterns and history\n\nIn Session 3 (Step 9), comparing species gave a much weaker pattern than comparing grid cells. How might shared ancestry help explain this?\nBirds and mammals showed Bergmann’s rule; squamates did not. Can ecology alone explain this, or do we need evolutionary history?\n\nConservation\n\nWhy might large-bodied species be more vulnerable to extinction?\nWhich data gaps are largest for your region, and how do they limit conservation decisions?\n\nYour own teaching\nIn pairs, pick one topic from today and sketch how you would teach it in a single class:\n\nWhat is the one idea students should leave with?\nWhich example or dataset would you use?\nWhat would students do: discuss, draw, calculate or code?\nHow would you check they understood?"
+    "text": "Discussion and teaching plans (35 min)\nPatterns and history\n\nIn Session 3 (Step 9), comparing species gave a much weaker pattern than comparing grid cells. How might shared ancestry help explain this?\nBirds and mammals showed Bergmann’s rule; squamates did not. Can ecology alone explain this, or do we need evolutionary history?\n\nConservation\n\nCan a global pattern guide local conservation decisions? What else would be needed?\nShould conservation focus on places with the most species, or on species with no close relatives? Why?\n\nYour own teaching\nIn pairs, pick one topic from today and sketch how you would teach it in a single class:\n\nWhat is the one idea students should leave with?\nWhich example or dataset would you use?\nWhat would students do: discuss, draw, calculate or code?\nHow would you check they understood?"
   },
   {
     "objectID": "session4.html#wrap-up-for-the-day",
