@@ -42,6 +42,7 @@ Macroevolution studies how lineages diversify and traits evolve over long timesc
 -   **Shared ancestry.** Closely related species tend to be similar, so
     they are not independent data points. This is the species-level
     version of what we saw with neighbouring grid cells in Session 3.
+
 **Conservation: why patterns matter**
 
 -   **Where to act.** Large-scale patterns show where species, and threats to them, are concentrated.
