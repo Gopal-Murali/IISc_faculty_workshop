@@ -29,7 +29,7 @@ By the end of this session, participants will be able to:
 
 -   **The steps of a study:** a measurable question, compiled data, many species, statistical patterns, and comparison across scales.
 -   **Correlation is not causation:** a relationship between two variables does not explain why it exists.
--   **The ecological fallacy:** patterns in groups don't tell you about individuals.
+  -   **The ecological fallacy:** patterns in groups don't tell you about individuals.
 -   **Testing explanations:** null models, structural equation models and simulations (such as gen3sis) help move from pattern to process.
 -   **Rules, not laws:** Bergmann's, Rapoport's and the island rule hold widely but have exceptions (Lawton 1999).
 

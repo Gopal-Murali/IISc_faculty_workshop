@@ -5,21 +5,20 @@ subtitle: "16:30–18:30 · Lecture, discussion, Q&A and wrap-up"
 
 ## Overview
 
-The patterns we see today were shaped over millions of years. The species in any region are the result of speciation, extinction and dispersal. This session asks how evolutionary history shapes large-scale patterns, and how those patterns can guide conservation.
+This session gives a brief introduction to macroevolution: the study of evolution above the species level, over long timescales. It covers how phylogenies and comparative methods are used to study diversification and trait evolution, and how evolutionary history helps explain large-scale patterns. It then looks at how large-scale patterns can inform conservation, and how gaps in the data limit what we can conclude.
 
 ::: callout-note
 ## Key idea
-
-Ecology explains how species are arranged today. Evolution explains which species exist to be arranged. Large-scale patterns need both.
+Macroevolution studies how lineages diversify and traits evolve over long timescales. Together with macroecology, it helps identify which species and regions most need protection.
 :::
 
 ## Learning goals
 
-By the end of this session, participants will be able to:
-
--   Explain how speciation, extinction and dispersal shape regional patterns
--   Explain why related species are not independent data points
--   Describe how large-scale patterns and data gaps inform conservation
+  By the end of this session, participants will be able to:
+  
+  -   Explain what macroevolution is and how phylogenies are used to study diversification and trait evolution
+  -   Explain why related species are not independent data points
+  -   Describe how large-scale patterns and data gaps inform conservation
 
 ## Plan for the session
 
@@ -37,15 +36,17 @@ By the end of this session, participants will be able to:
 
 **Macroevolution: where patterns come from**
 
--   **Three processes.** Only speciation, extinction and dispersal add or remove species from a region.
--   **Niche conservatism.** Lineages tend to stay in climates similar to those of their ancestors, which shapes where they are found today.
--   **Shared ancestry.** Closely related species tend to be similar, so they are not independent data points. This is the species-level version of what we saw with neighbouring grid cells in Session 3.
-
+-   **Trait evolution.** Traits such as body size change along lineages
+    over time. Phylogenies make it possible to trace how and when these
+    changes happened.
+-   **Shared ancestry.** Closely related species tend to be similar, so
+    they are not independent data points. This is the species-level
+    version of what we saw with neighbouring grid cells in Session 3.
 **Conservation: why patterns matter**
 
--   **Who is at risk.** Species with large bodies and small ranges tend to be at higher risk of extinction.
--   **Range size and the Red List.** The size of a species' geographic range is one of the main criteria the IUCN Red List uses to assess threat.
--   **Data gaps.** What we know is uneven across groups and regions, as the amphibian map in Session 3 (Step 8) showed.
+-   **Where to act.** Large-scale patterns show where species, and threats to them, are concentrated.
+-   **Who is vulnerable.** Traits linked to extinction risk, such as large body size or small range, help flag species at risk, even those not yet assessed.
+-   **Scale and data limits.** Broad-scale results may not transfer to local scales, and data gaps increase uncertainty in conservation assessments.
 
 ## Methods in focus
 
@@ -68,8 +69,8 @@ Show students a small tree of five species with their body sizes. Ask whether fi
 
 **Conservation**
 
-3.  Why might large-bodied species be more vulnerable to extinction?
-4.  Which data gaps are largest for your region, and how do they limit conservation decisions?
+3.  Can a global pattern guide local conservation decisions? What else would be needed?
+4.  Should conservation focus on places with the most species, or on species with no close relatives? Why?
 
 **Your own teaching**
 
@@ -113,7 +114,7 @@ Give groups a printed phylogeny of a familiar group with body sizes and threat s
 
 **Core reading**
 
--   Santini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. *Frontiers of Biogeography*, 13(4), e53025. Open access. [doi:10.21425/F5FBG53025](https://doi.org/10.21425/F5FBG53025)
+  -   Santini, L., et al. (2021). The interface between macroecology and conservation: existing links and untapped opportunities. *Frontiers of Biogeography*, 13(4), e53025. Open access. [doi:10.21425/F5FBG53025](https://doi.org/10.21425/F5FBG53025)
 
 **Further reading**
 
