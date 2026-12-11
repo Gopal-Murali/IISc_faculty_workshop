@@ -85,7 +85,7 @@ Today we looked at:
 -   [Session 1](session1.qmd): what macroecology is, and why scale matters
 -   [Session 2](session2.qmd): how to move from patterns to processes, and the pitfalls on the way
 -   [Session 3](session3.qmd): testing Bergmann's rule with real data, from grid size to spatial autocorrelation
--   Session 4: how evolutionary history and conservation connect to these patterns
+-   [Session 4](session4.qmd):: how evolutionary history and conservation connect to these patterns
 
 All slides, readings, data and code are on this site for you to reuse. The [Session 3 script](session3_exercise.R) runs the whole hands-on exercise in RStudio.
 
